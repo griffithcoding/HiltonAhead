@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<!--
+  On-Page Report — AI RANKING DASHBOARD TEMPLATE
+  GENERATED FILE. Do not edit inside a skill folder.
+  Edit shared/house-style.css or shared/bodies/*.body.html, then run:
+      python3 shared/build_templates.py
+
+  HOW TO FILL THIS TEMPLATE
+  - Replace every double-brace placeholder with a real value.
+  - Repeatable blocks are marked <!-- BEGIN X --> / <!-- END X -->.
+    Duplicate the inner block once per row. Delete the block if there are no rows
+    and show the .empty state instead.
+  - Do NOT restyle. Do NOT add fonts, colours, or libraries.
+  - Never invent a number. If data is missing write "no data" and say why in
+    Scope: one representative URL per template, chosen because ~110 indexable URLs are generated from 10 templates, so a template-level defect propagates to every page built from it. Audited: / (homepage), /blog/2026-best-places-to-stay-hilton-head, /hilton-head-weather/october, /hilton-head/sea-pines, /vacation-rentals/sea-pines, /local/golf, /stories/fall-golf-weekend, /hilton-head-family-trip-planner (shared TripTypeLanding, 11 pages), /hilton-head-vs-charleston (shared ComparisonLanding, 6 pages), plus /best-time-to-visit-hilton-head audited separately as the bespoke-page data point. Every page returned HTTP 200. Weighting for the /100, impact-ordered per the skill: capsule structure 25, schema 20, source citations 20, author bio 15, topical relevance 10, internal links 5, freshness 5; pass full, warn half, fail zero. 10 + 5 + 2.5 = 17.5, rounded to 18 — identical to the single-page score for /best-time-to-visit-hilton-head, which is itself the finding: that page was not unusual, it was representative. No check was marked n/a — site-brief.md now exists and supplied the author identity, canonical CTA and the retired-vocabulary list. Inbound link counts are still not measured; that needs a crawl, which is internal-link-architect's job. datePublished and dateModified in section 06 are marked FILL rather than guessed. Worth reading twice: DataForSEO's own onpage_score is 98.17–100 on all ten templates, six of them a perfect 100. That score measures technical hygiene, which is genuinely excellent — HTTPS, correct canonicals, CLS 0 everywhere. This report measures citability. The site is extremely well built and very hard to quote..
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>hiltonahead.com · 10 templates · On-Page Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,400..600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   AI RANKING HOUSE STYLE — single source of truth
+   Inherited from local-seo-report/templates/report.html.template.
+   Do not restyle per skill. Edit here, then run shared/build_templates.py
+   to regenerate all five skill templates.
+   ============================================================ */
+:root{
+  --forest:#1c3a2e; --forest-2:#264c3b; --moss:#5b7a63;
+  --cream:#f4efe2; --cream-2:#ece5d3; --paper:#fbf8f0;
+  --gold:#c08a3e; --rust:#b4522f; --ink:#16241d;
+  --pass:#2f7d4e; --warn:#c08a3e; --fail:#b4522f;
+  --line:rgba(28,58,46,.16);
+  --shadow:0 1px 2px rgba(28,58,46,.06),0 12px 36px -12px rgba(28,58,46,.22);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Schibsted Grotesk",system-ui,sans-serif;
+  background:var(--cream); color:var(--ink);
+  line-height:1.55; -webkit-font-smoothing:antialiased;
+  background-image:
+    radial-gradient(1200px 600px at 85% -10%, rgba(192,138,62,.10), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(91,122,99,.14), transparent 55%);
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:9;opacity:.04;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.wrap{max-width:980px;margin:0 auto;padding:0 28px}
+.reveal{opacity:0;transform:translateY(18px);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}}
+
+/* ---------- header ---------- */
+header.top{background:linear-gradient(160deg,var(--forest),var(--forest-2));color:var(--cream);position:relative;overflow:hidden}
+header.top::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle at center, rgba(192,138,62,.45), transparent 65%)}
+.top .wrap{padding:54px 28px 46px;position:relative;z-index:2}
+.brandrow{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(244,239,226,.7)}
+.brandrow b{color:var(--cream);font-weight:600}
+h1{font-family:"Fraunces",serif;font-weight:500;font-size:clamp(2.4rem,6vw,4rem);line-height:1.02;margin:26px 0 6px;letter-spacing:-.01em}
+h1 em{font-style:italic;color:#e7c690}
+.sub{font-size:1.02rem;color:rgba(244,239,226,.82);max-width:52ch}
+.datechip{display:inline-flex;gap:.5rem;align-items:center;margin-top:22px;background:rgba(244,239,226,.12);border:1px solid rgba(244,239,226,.25);padding:.5rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:.04em}
+.datechip span{width:7px;height:7px;border-radius:50%;background:#7bd39a;box-shadow:0 0 0 4px rgba(123,211,154,.18)}
+
+/* ---------- KPI band ---------- */
+.heroband{background:var(--paper);border-bottom:1px solid var(--line)}
+.heroband .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:0}
+.stat{padding:30px 22px;border-right:1px solid var(--line);position:relative}
+.stat:last-child{border-right:none}
+.stat .k{font-family:"Fraunces",serif;font-weight:500;font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1;color:var(--forest);letter-spacing:-.02em}
+.stat .l{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--moss);margin-top:10px}
+.stat .w{font-size:.72rem;color:#9a9684;margin-top:3px}
+.stat.is-fail .k{color:var(--fail)}
+.stat.is-warn .k{color:var(--warn)}
+@media(max-width:720px){.heroband .wrap{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:none}.stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line)}}
+
+/* ---------- sections ---------- */
+main{padding:60px 0 30px}
+section{margin-bottom:58px}
+.seclabel{display:flex;align-items:baseline;gap:14px;margin-bottom:22px}
+.seclabel .num{font-family:"Fraunces",serif;font-style:italic;color:var(--gold);font-size:1.1rem}
+.seclabel h2{font-family:"Fraunces",serif;font-weight:500;font-size:1.85rem;letter-spacing:-.01em;color:var(--forest)}
+.seclabel .win{margin-left:auto;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);border:1px solid var(--line);padding:.3rem .7rem;border-radius:999px}
+.meaning{background:var(--cream-2);border-left:3px solid var(--gold);padding:14px 18px;border-radius:0 10px 10px 0;font-size:.95rem;margin-top:18px;color:#3a4a40}
+.meaning b{color:var(--forest)}
+
+/* ---------- cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:720px){.cards{grid-template-columns:repeat(2,1fr)}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.card .k{font-family:"Fraunces",serif;font-size:2rem;color:var(--forest);line-height:1;letter-spacing:-.02em}
+.card .l{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--moss);margin-top:9px}
+.card.flag{border-color:rgba(180,82,47,.4);background:linear-gradient(180deg,#fbf1ec,var(--paper))}
+.card.flag .k{color:var(--rust)}
+.card.flag .tag{font-size:.68rem;color:var(--rust);font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-top:6px;display:block}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:var(--shadow)}
+
+/* ---------- tables ---------- */
+.tbl{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin-top:6px}
+.tbl th{text-align:left;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);padding:14px 18px;background:var(--cream-2);border-bottom:1px solid var(--line)}
+.tbl td{padding:13px 18px;border-bottom:1px solid var(--line);font-size:.92rem;vertical-align:top}
+.tbl tr:last-child td{border-bottom:none}
+.tbl td.q{font-weight:500;color:var(--ink)}
+.tbl td.num{font-family:"Fraunces",serif;font-weight:600;font-size:1.02rem;white-space:nowrap}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.bar{height:6px;border-radius:3px;background:var(--cream-2);overflow:hidden;min-width:70px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--moss),var(--forest))}
+
+/* ---------- badges + status ---------- */
+.badge{display:inline-flex;align-items:center;gap:.4rem;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;
+  padding:.34rem .72rem;border-radius:999px;border:1px solid var(--line);background:var(--cream-2);color:var(--forest)}
+.badge.solid{background:linear-gradient(150deg,var(--forest),var(--forest-2));color:var(--cream);border-color:transparent}
+.badge.gold{background:rgba(192,138,62,.14);border-color:rgba(192,138,62,.4);color:#8a5f1f}
+.st{display:inline-flex;align-items:center;gap:.4rem;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;white-space:nowrap}
+.st::before{content:"";width:9px;height:9px;border-radius:50%;flex:none}
+.st.pass{color:var(--pass)}      .st.pass::before{background:var(--pass);box-shadow:0 0 0 3px rgba(47,125,78,.15)}
+.st.warn{color:var(--warn)}      .st.warn::before{background:var(--warn);box-shadow:0 0 0 3px rgba(192,138,62,.15)}
+.st.fail{color:var(--fail)}      .st.fail::before{background:var(--fail);box-shadow:0 0 0 3px rgba(180,82,47,.15)}
+.st.na{color:#9a9684}            .st.na::before{background:#c9c4b3}
+.intent{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;padding:.24rem .6rem;border-radius:6px;white-space:nowrap}
+.intent.info{background:rgba(91,122,99,.16);color:#3f5a48}
+.intent.comm{background:rgba(192,138,62,.16);color:#8a5f1f}
+.intent.trans{background:rgba(47,125,78,.16);color:#215a38}
+.intent.nav{background:rgba(28,58,46,.1);color:var(--forest)}
+
+/* ---------- checklist (skill 3) ---------- */
+.checks{list-style:none}
+.checks li{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:16px 0;border-bottom:1px dashed var(--line);align-items:start}
+.checks li:last-child{border-bottom:none}
+.checks .what{font-weight:500;color:var(--forest)}
+.checks .why{display:block;color:#6c7a6f;font-size:.88rem;margin-top:3px}
+.checks .fix{display:block;font-size:.88rem;margin-top:6px;padding:10px 12px;background:var(--cream-2);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;color:#3a4a40}
+
+/* ---------- score dial ---------- */
+.score{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.score .n{font-family:"Fraunces",serif;font-size:4rem;line-height:1;color:var(--forest);letter-spacing:-.03em}
+.score .n small{font-size:1.2rem;color:var(--moss)}
+.score .track{flex:1;min-width:180px;height:10px;border-radius:5px;background:var(--cream-2);overflow:hidden}
+.score .track i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--pass))}
+
+/* ---------- ordered focus / gap list ---------- */
+.focus ol{list-style:none;counter-reset:f;margin-top:8px}
+.focus li{counter-increment:f;display:flex;gap:16px;padding:15px 0;border-bottom:1px dashed var(--line)}
+.focus li:last-child{border-bottom:none}
+.focus li::before{content:counter(f);font-family:"Fraunces",serif;font-style:italic;color:var(--gold);font-size:1.2rem;min-width:26px}
+.focus li b{color:var(--forest)}
+.focus li small{display:block;color:#6c7a6f;font-size:.85rem;margin-top:2px}
+
+/* ---------- dark feature panel (skill 5 / highlights) ---------- */
+.feature{background:linear-gradient(150deg,var(--forest),var(--forest-2));color:var(--cream);border-radius:18px;padding:30px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.feature::after{content:"";position:absolute;right:-80px;bottom:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(231,198,144,.35),transparent 65%)}
+.feature .ey{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#e7c690}
+.feature h3{font-family:"Fraunces",serif;font-weight:500;font-size:1.5rem;margin:8px 0 18px;max-width:34ch}
+.feature .rows{display:flex;gap:30px;flex-wrap:wrap;position:relative;z-index:2}
+.feature .r .n{font-family:"Fraunces",serif;font-size:2.3rem;line-height:1;color:#fff}
+.feature .r .s{font-size:.8rem;color:rgba(244,239,226,.8);margin-top:6px}
+
+/* ---------- draft preview (skill 2) ---------- */
+.draft{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:30px 34px;box-shadow:var(--shadow);max-height:620px;overflow-y:auto}
+.draft h2,.draft h3{font-family:"Fraunces",serif;font-weight:500;color:var(--forest);margin:26px 0 10px}
+.draft h2{font-size:1.4rem}.draft h3{font-size:1.12rem}
+.draft p{margin:0 0 14px}
+.draft a{color:#215a38;text-decoration:underline;text-underline-offset:2px}
+.draft .marker{background:rgba(180,82,47,.14);border:1px dashed rgba(180,82,47,.5);color:var(--rust);font-weight:600;padding:12px 14px;border-radius:8px;display:block;margin:14px 0}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:10px 18px;font-size:.92rem}
+.kv dt{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--moss);padding-top:3px}
+.kv dd{color:var(--ink);word-break:break-word}
+pre.code{background:var(--ink);color:#dfe7df;padding:18px;border-radius:12px;overflow-x:auto;font-size:.8rem;line-height:1.5}
+
+/* ---------- empty state ---------- */
+.empty{background:var(--cream-2);border:1px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:#6c7a6f}
+.empty b{display:block;font-family:"Fraunces",serif;font-size:1.2rem;color:var(--forest);margin-bottom:6px}
+
+/* ---------- footer ---------- */
+footer{padding:40px 0 70px;color:#7d8a7f;font-size:.82rem}
+footer .wrap{border-top:1px solid var(--line);padding-top:26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.note{font-size:.8rem;color:#8a8773;max-width:60ch}
+
+/* ---------- print ---------- */
+@media print{
+  body::before{display:none}
+  .draft{max-height:none;overflow:visible}
+  section{page-break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap reveal">
+    <div class="brandrow"><span>On-Page Report</span><b>AI Ranking</b></div>
+    <h1>Fifty-one H2 headings. Not one is a question.</h1>
+    <p class="sub">Site-wide audit by template. Technical hygiene is near-perfect — six templates score a clean 100 — and the four checks that decide AI citation fail on every one of them.</p>
+    <div class="datechip"><span></span>hiltonahead.com · 10 templates · generated 2 December 2026</div>
+  </div>
+</header>
+
+<div class="heroband">
+  <div class="wrap">
+    <div class="stat"><div class="k" style="font-size:1.5rem;padding-top:.6rem">Blog / informational</div><div class="l">Page type</div><div class="w">9 of 10 templates; local/[industry] is the hybrid</div></div>
+    <div class="stat fail"><div class="k">18<small>/100</small></div><div class="l">On-page score</div><div class="w">four heaviest checks fail site-wide</div></div>
+    <div class="stat"><div class="k">2<small>/7</small></div><div class="l">Checks passed</div><div class="w">Blog / informational checklist</div></div>
+    <div class="stat fail"><div class="k">4</div><div class="l">Critical fixes</div><div class="w">do these first</div></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="reveal">
+    <div class="seclabel"><span class="num">01</span><h2>What we checked, and why</h2><span class="win">Blog / informational</span></div>
+    <div class="panel">
+      <div class="score">
+        <div class="n">18<small>/100</small></div>
+        <div class="track"><i style="width:18%"></i></div>
+      </div>
+      <div class="meaning"><b>This page was assessed as a Blog / informational.</b> Nine of the ten templates grade as informational: explanatory intent, one soft CTA, and no Service, Product or LocalBusiness schema anywhere. The exception is local/[industry], which is a directory hybrid — it carries 10 outbound business links and an ad slot ("Your business here" is its first H3), and reads markedly denser than the rest (Flesch-Kincaid 45.9 against 57–71 elsewhere). It was still graded on this branch because its schema and intent remain informational; a dedicated service-page pass on it would be worthwhile. A service / product page would have been graded on a different checklist, so if this is wrong, say so and re-run.</div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="seclabel"><span class="num">02</span><h2>Blog / informational checklist</h2><span class="win">2/7 passed</span></div>
+    <div class="panel">
+      <ul class="checks">
+      
+        <li>
+          <span class="st pass">PASS</span>
+          <div>
+            <span class="what">Topical relevance</span>
+            <small class="why">Strong on 8 of 10 templates — title-to-content consistency 1.00 on the homepage, blog, month, comparison and best-time templates. Two outliers: the trip-type template scores 0.654 on description-to-content and 0.778 on title-to-content (the lowest on the site), and the homepage scores 0.682 on description. Both describe more than the page delivers.</small>
+            
+            <span class="fix"><b>Fix:</b> Tighten the trip-type and homepage meta descriptions to what the page actually contains.</span>
+          </div>
+        </li>
+      
+        <li>
+          <span class="st pass">PASS</span>
+          <div>
+            <span class="what">Internal links</span>
+            <small class="why">Healthy almost everywhere: 66–79 internal links on 8 of 10 templates. One serious outlier — the vacation-rental template has <b>4</b>, against 79 on the month template. That is a money page with almost no onward path.</small>
+            
+            <span class="fix"><b>Fix:</b> Give the vacation-rental template the same cross-link block the month and neighborhood templates already render.</span>
+          </div>
+        </li>
+      
+        <li>
+          <span class="st warn">WARN</span>
+          <div>
+            <span class="what">Freshness</span>
+            <small class="why">Hardcoded years in titles across several templates — "(2026)" on best-time, local/[industry] and comparison, "2026's Most Exciting…" on the blog post, all of which go stale in 29 days. No template publishes a visible last-updated date.</small>
+            
+            <span class="fix"><b>Fix:</b> Derive the year rather than hardcoding it, or drop it. Render dateModified on content templates.</span>
+          </div>
+        </li>
+      
+        <li>
+          <span class="st fail">FAIL</span>
+          <div>
+            <span class="what">Claims backed by sources</span>
+            <small class="why">Six of ten templates carry <b>one external link or none</b>: best-time 1, blog 1, neighborhood 1, comparison 1, story 0, homepage 0. Where outbound links do exist they are commercial, not evidentiary — the month template's 9 are Amazon products and local/[industry]'s 10 are business listings. Across the site the climate figures, rate percentages and crowd claims are unsourced; the best-time copy names "30-year NOAA climate data" without linking NOAA.</small>
+            
+            <span class="fix"><b>Fix:</b> Link climate figures to NOAA/NWS inline. Label rate percentages as your own booking data and date them. An engine will not quote an unattributed number.</span>
+          </div>
+        </li>
+      
+        <li>
+          <span class="st fail">FAIL</span>
+          <div>
+            <span class="what">Author bio</span>
+            <small class="why">No byline on any of the ten templates. data/founder.ts holds the canonical author entity and getPersonSchema() exists; neither is wired into a single content template. The site's entire competitive claim is resident expertise and no page says who wrote it.</small>
+            
+            <span class="fix"><b>Fix:</b> Render a byline from data/founder.ts in the shared article shell, and add author to Article schema with the /founder#person @id.</span>
+          </div>
+        </li>
+      
+        <li>
+          <span class="st fail">FAIL</span>
+          <div>
+            <span class="what">Schema</span>
+            <small class="why">No template emits Article or BlogPosting — not even app/blog/[slug] or app/stories/[slug]. <b>og:type is "website" on all ten</b>, including the blog post and the story. FAQPage, BreadcrumbList and Speakable are present and valid where used, and the Speakable selector contract is correctly honoured.</small>
+            
+            <span class="fix"><b>Fix:</b> Add Article to the blog, story, month, neighborhood, trip-type and comparison templates. Switch og:type to article on content templates.</span>
+          </div>
+        </li>
+      
+        <li>
+          <span class="st fail">FAIL</span>
+          <div>
+            <span class="what">Content capsule structure</span>
+            <small class="why"><b>51 H2 headings across 10 templates. Zero are questions.</b> WORST — the comparison template (6 pages) uses pure design fragments with no keyword content at all: "The two options.", "Every dimension, compared.", "Pick this if, pick that if.", "What people actually ask." CLOSEST — the month template (12 pages) is one word away: "What October feels like on Hilton Head", "What to pack for Hilton Head in October", "When to book for October". Those only need interrogative form. Telling detail: that template's meta_keywords already contains "is October a good time to visit Hilton Head" — the question is being targeted in a tag Google has ignored since 2009 instead of in an H2.</small>
+            
+            <span class="fix"><b>Fix:</b> Convert H2s to question form with a complete two-sentence answer directly beneath. Start with the month template — 12 pages, smallest edit, questions already implied.</span>
+          </div>
+        </li>
+      
+      </ul>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="seclabel"><span class="num">03</span><h2>Do these first</h2><span class="win">ordered by impact</span></div>
+    <div class="panel focus">
+      <ol>
+      
+        <li><div><b>Convert template H2s to question form</b><small>51 H2s, zero questions, across every template. This is the single thing most blocking AI citation and it is a markup change — the answers already exist beneath the headings. Month template first: 12 pages from one file, and its H2s are already near-interrogative.</small></div></li>
+      
+        <li><div><b>Add Article schema and a byline to the shared content shell</b><small>Two gaps, one cause: no template says who wrote the page, in markup or in schema. data/founder.ts and getPersonSchema() already exist. One edit covers blog, story, month, neighborhood, trip-type and comparison.</small></div></li>
+      
+        <li><div><b>Fix the four site-wide meta defects</b><small>no_favicon, meta_keywords (a no-op since 2009), og:type "website" on article pages, and low_content_rate on all ten. The first three are single-file fixes in app/layout.tsx and the metadata helper.</small></div></li>
+      
+        <li><div><b>Repair malformed HTML on the homepage and story template</b><small>7 parse errors on / at columns 34636–38371 and 2 on /stories/[slug], all "closing tag and the currently open tag do not match". Two pages sharing the fault points at a shared component.</small></div></li>
+      
+        <li><div><b>Sweep the retired vocabulary and the stale service promises</b><small>"curated" appears 74 times including twice in llms-full.txt, against a brand rule naming it the island's most overused word. Separately, 83 matches for concierge/text-line/we-plan promises the pivot switched off — including the live trip-type meta description, which offers "a text line when plans change".</small></div></li>
+      
+        <li><div><b>Thicken the two thinnest templates</b><small>vacation-rental 505 words and neighborhood 543, against 2,440 on the blog. Both are commercially important and both give a crawler very little; the rental template's main content also sits inside a Stay22 iframe, which is not indexed as page content.</small></div></li>
+      
+      </ol>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="seclabel"><span class="num">04</span><h2>Current on-page elements</h2><span class="win">as found</span></div>
+    <div class="panel">
+      <dl class="kv">
+        <dt>URL</dt><dd>10 templates covering ~110 indexable URLs</dd>
+        <dt>Title tag</dt><dd>45–84 chars across templates; title_too_long flagged on 5 (blog 84, best-time 74, trip-type 74, comparison 66, local 65) <small>(45–84 chars)</small></dd>
+        <dt>Meta description</dt><dd>110–200 chars; best-time 200 and trip-type 164 are over, neighborhood 110 is under <small>(110–200 chars)</small></dd>
+        <dt>H1</dt><dd>One H1 per template, correct — but several split by an italic span, leaving a double space</dd>
+        <dt>Schema found</dt><dd>BreadcrumbList, FAQPage, Speakable — no Article or BlogPosting on any template; og:type "website" on all 10</dd>
+        <dt>Internal links</dt><dd>no data in · 4–79 internal (rental 4 is the outlier) · 0–10 external out</dd>
+        <dt>Last updated</dt><dd>not published on any template</dd>
+        <dt>Word count</dt><dd>505–2,440 (rental 505, neighborhood 543, blog 2,440)</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="seclabel"><span class="num">05</span><h2>Rewritten elements</h2><span class="win">ready to paste</span></div>
+    <div class="panel">
+      <dl class="kv">
+        <dt>New title tag</dt><dd><b>Best Time to Visit Hilton Head: Month-by-Month Guide</b> <small>(52 chars)</small></dd>
+        <dt>New meta</dt><dd>Pattern: lead with the direct answer, cut to ~150 chars, drop the hardcoded year <small>(~150 chars)</small></dd>
+        <dt>New H1</dt><dd>Unchanged — H1s are correct; fix the double space from the italic span split</dd>
+      </dl>
+      <p class="note" style="margin-top:18px">Heading structure changes, if any, are listed in the checklist above rather than duplicated here.</p>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="seclabel"><span class="num">06</span><h2>Schema to add</h2><span class="win">Article — add to blog, story, month, neighborhood, trip-type, comparison</span></div>
+    <pre class="code">{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Article&quot;,
+  &quot;@id&quot;: &quot;https://www.hiltonahead.com/{path}#article&quot;,
+  &quot;mainEntityOfPage&quot;: {
+    &quot;@type&quot;: &quot;WebPage&quot;,
+    &quot;@id&quot;: &quot;https://www.hiltonahead.com/{path}&quot;
+  },
+  &quot;headline&quot;: &quot;{page title}&quot;,
+  &quot;description&quot;: &quot;{meta description}&quot;,
+  &quot;image&quot;: &quot;https://www.hiltonahead.com/opengraph-image&quot;,
+  &quot;author&quot;: {
+    &quot;@type&quot;: &quot;Person&quot;,
+    &quot;@id&quot;: &quot;https://www.hiltonahead.com/founder#person&quot;,
+    &quot;name&quot;: &quot;William Griffith&quot;
+  },
+  &quot;publisher&quot;: {
+    &quot;@id&quot;: &quot;https://www.hiltonahead.com/#organization&quot;
+  },
+  &quot;datePublished&quot;: &quot;FILL — real publish date&quot;,
+  &quot;dateModified&quot;: &quot;FILL — real last-modified date&quot;,
+  &quot;inLanguage&quot;: &quot;en-US&quot;
+}</pre>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Data: DataForSEO On-Page · window: live fetches, 1–2 December 2026</span>
+    <span>onpage-optimizer · generated 2 December 2026</span>
+  </div>
+  <div class="wrap" style="border:none;padding-top:14px">
+    <p class="note">Scope: one representative URL per template, chosen because ~110 indexable URLs are generated from 10 templates, so a template-level defect propagates to every page built from it. Audited: / (homepage), /blog/2026-best-places-to-stay-hilton-head, /hilton-head-weather/october, /hilton-head/sea-pines, /vacation-rentals/sea-pines, /local/golf, /stories/fall-golf-weekend, /hilton-head-family-trip-planner (shared TripTypeLanding, 11 pages), /hilton-head-vs-charleston (shared ComparisonLanding, 6 pages), plus /best-time-to-visit-hilton-head audited separately as the bespoke-page data point. Every page returned HTTP 200. Weighting for the /100, impact-ordered per the skill: capsule structure 25, schema 20, source citations 20, author bio 15, topical relevance 10, internal links 5, freshness 5; pass full, warn half, fail zero. 10 + 5 + 2.5 = 17.5, rounded to 18 — identical to the single-page score for /best-time-to-visit-hilton-head, which is itself the finding: that page was not unusual, it was representative. No check was marked n/a — site-brief.md now exists and supplied the author identity, canonical CTA and the retired-vocabulary list. Inbound link counts are still not measured; that needs a crawl, which is internal-link-architect's job. datePublished and dateModified in section 06 are marked FILL rather than guessed. Worth reading twice: DataForSEO's own onpage_score is 98.17–100 on all ten templates, six of them a perfect 100. That score measures technical hygiene, which is genuinely excellent — HTTPS, correct canonicals, CLS 0 everywhere. This report measures citability. The site is extremely well built and very hard to quote.</p>
+  </div>
+</footer>
+
+</body>
+</html>
