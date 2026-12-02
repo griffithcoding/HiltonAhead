@@ -55,17 +55,63 @@
 
 ### Competitors
 
-⚠️ NEEDS INPUT — the DataForSEO SERP endpoint timed out twice at 60s on
-2026-12-01, so the live SERP could not be read. The three below were observed in
-a real web search earlier and are **candidates, not confirmed SERP rivals**:
+Verified against live US-desktop DataForSEO SERP pulls, 2026-12-02. Full
+evidence in `reports/Hilton Head SEO competitor domains.md`.
 
-1. hiltonheadisland.org — official DMO, free vacation planner ⚠️ verify
-2. wanderlog.com / gogaffl.com — free itinerary tools ranking on planning queries ⚠️ verify
-3. ⚠️ NEEDS INPUT — a third, likely an independent HHI guide or TripAdvisor
+1. **hiltonheadisland.com** — the timing monopoly. Organic #1 on "best time to
+   visit hilton head", the "island" variant *and* "cheapest time to visit hilton
+   head", all three from one URL (`/best-time-year-visit-hilton-head-island/`).
+   Absent from all three comparison SERPs.
+2. **hiltonheadisland.org** — broadest footprint. #2 on both advisory stay
+   queries, #1 on "hilton head weather by month", #6–7 on timing, #13 on
+   "hilton head villas". Also the gatekeeper of transactional golf. Ranks on
+   none of the comparison queries.
+3. **reddit.com** — hardest competitor on our best queries. Organic #1 on "best
+   places to stay hilton head", #3 "where to stay", and #1 on *both* "hilton head
+   vs charleston" and "hilton head vs kiawah". Page one on 6 of 7 timing and
+   comparison queries. A platform, not a business rival — but it holds the slots
+   our comparison pages compete for, and better prose will not displace it.
 
-> The real competitive set is **free**: the DMO, free trip-planning apps, and AI
-> assistants answering the query directly. Pricing and positioning are anchored
-> against "why read this at all", not against a paid rival.
+**Near-misses:** `travel.usnews.com` (only large publisher with a durable
+foothold — #2 on all three timing queries) and `facebook.com` Groups (page one
+on 6 of 7, positions #2–6).
+
+**Structural peer worth studying:** `insidehhi.com` — an independent Hilton Head
+guide ranking ~#7 on "best golf courses hilton head" off a single `/golf-guide/`
+URL. And `travellemming.com` is the proof the model works: organic #5 and #6 on
+the two advisory stay queries, above Expedia, TripAdvisor and US News.
+
+> ⚠️ **Do not call any of these "the DMO" yet.** Four Hilton Head domains present
+> as official — hiltonheadisland.org, hiltonheadisland.com, hiltonhead.com
+> (whose own title claims "The Official Travel & Tourism…") and hhi.com — plus a
+> fifth lookalike, hiltonheadsc.org. Outbound fetches to all of them failed with
+> `getaddrinfo ENOTFOUND`; they are outside this session's network allow-list, so
+> every classification is inferred from SERP metadata alone. Needs allowlisting
+> and on-site confirmation before publication.
+
+**Corrected negatives** — named as candidates, rank nowhere on page one (bounded
+by depth: top-10 timing/comparison, top-20 lodging): `wanderlog.com`,
+`gogaffl.com`, `yopki.com`, `southernliving.com`, `travelandleisure.com`,
+`hiltonheadvacation.com`, `explorehiltonhead.com`, `destinationhiltonhead.com`
+(the real operator is `destinationvacationhhi.com`). `vacasa.com` is a
+rental-query competitor only — nowhere on timing or comparison intent.
+
+### Cluster reality, load-bearing for content decisions
+
+- **Transactional lodging is structurally closed.** 0 of 40 editorial results
+  across four page-one rental SERPs. Page one is property managers and booking
+  engines; the #1 is whoever owns the place. Write this off for organic capture —
+  the paid directory, not the affiliate guide, is the instrument there.
+- **Advisory and comparison queries are open.** Comparison is the softest field in
+  the dataset: no major travel publisher ranks on any of the three, UGC takes 13
+  of 30 page-one slots, and much of it is stale — a TripAdvisor thread from 2013,
+  a Fodor's thread from 2002.
+- **Our own baseline:** organic #4 "hilton head vs charleston", #4 "vs kiawah",
+  #9 "vs myrtle beach" — page one on three of three. ~#9 on "hilton head golf
+  courses". AI-cited on 2 of 6 queries, more than the presumptive DMO. Absent
+  from the top 20 of all eight lodging SERPs.
+- **Known defect:** the Charleston position is won by the `/hilton-head-vs-kiawah`
+  URL, not the dedicated Charleston page. Google is conflating the entities.
 
 ### Goals
 
