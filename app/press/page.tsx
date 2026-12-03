@@ -9,6 +9,7 @@ import {
   generatePageMetadata,
   getBreadcrumbSchema,
 } from '@/app/lib/metadata';
+import { founder } from '@/data/founder';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'Press & Media — Hilton Ahead Travel Co.',
@@ -124,7 +125,7 @@ export default function PressPage() {
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
-              href="mailto:hello@hiltonahead.com?subject=Press%20inquiry"
+              href={`mailto:${founder.email}?subject=Press%20inquiry`}
               className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-[12px] font-medium uppercase tracking-[0.18em] text-cream transition hover:bg-sunset"
             >
               Email the founder
@@ -139,6 +140,27 @@ export default function PressPage() {
           </div>
         </section>
 
+        {/* Founder bio and topics come from data/founder.ts. */}
+        <section className="mt-12 max-w-[760px] md:mt-16">
+          <div className="eyebrow text-ink-soft">About the founder</div>
+          <h2 className="display mt-5 text-[24px] leading-[1.15] text-ink md:text-[30px]">
+            {founder.name}, {founder.jobTitle}
+          </h2>
+          <p className="mt-5 text-[15px] leading-[1.75] text-ink-soft md:text-[16px]">
+            {founder.bio}
+          </p>
+          <h3 className="display mt-8 text-[18px] leading-[1.2] text-ink md:text-[20px]">
+            Topics {founder.givenName} can speak to on the record
+          </h3>
+          <ul className="mt-4 grid grid-cols-1 gap-x-8 gap-y-2 text-[14px] leading-[1.65] text-ink-soft sm:grid-cols-2 md:text-[15px]">
+            {founder.knowsAbout.map((topic) => (
+              <li key={topic} className="border-b border-ink/10 pb-2">
+                {topic}
+              </li>
+            ))}
+          </ul>
+        </section>
+
         <section className="mt-12 max-w-[760px] md:mt-16">
           <div className="eyebrow text-ink-soft">Quick facts</div>
           <ul className="mt-6 space-y-4 text-[14px] leading-[1.65] text-ink-soft md:text-[15px]">
@@ -147,8 +169,8 @@ export default function PressPage() {
               Island, SC — full-time local presence.
             </li>
             <li>
-              <strong className="text-ink">Founder:</strong> William
-              Griffith — full-time Hilton Head Island resident.
+              <strong className="text-ink">Founder:</strong> {founder.name}{' '}
+              — full-time Hilton Head Island resident.
             </li>
             <li>
               <strong className="text-ink">Specialties:</strong> Hilton

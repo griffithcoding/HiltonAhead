@@ -16,6 +16,7 @@ import {
   SOUTHWEST_HHI,
   SOUTHWEST_PERKS,
   SOUTHWEST_FAQS,
+  SOUTHWEST_POLICY,
 } from '@/data/southwestToHiltonHead';
 
 export const metadata: Metadata = generatePageMetadata({
@@ -40,6 +41,7 @@ export default function SouthwestToHiltonHeadPage() {
     { name: 'Flying Southwest to Hilton Head', path: '/southwest-airlines-to-hilton-head' },
   ]);
   const faqSchema = getFaqSchema(SOUTHWEST_FAQS);
+  const bagFees = `$${SOUTHWEST_POLICY.firstBagUsd} and $${SOUTHWEST_POLICY.secondBagUsd}`;
 
   return (
     <>
@@ -81,20 +83,23 @@ export default function SouthwestToHiltonHeadPage() {
                 {SOUTHWEST_HHI.airportName} ({SOUTHWEST_HHI.airportCode})
               </strong>
               , about <strong>{SOUTHWEST_HHI.driveMinutesToHhi} minutes</strong>{' '}
-              and {SOUTHWEST_HHI.driveMilesToHhi} miles from the island. You get
-              two free checked bags, no change fees, and a quick drive up US-278.
-              Booking on points? You can top up Rapid Rewards if you&rsquo;re
-              short for the award.
+              and {SOUTHWEST_HHI.driveMilesToHhi} miles from the island. As of{' '}
+              {SOUTHWEST_POLICY.checkedOn}, a carry-on is free on every fare,
+              checked bags cost {bagFees} each way on most fares, and no fare
+              carries a cancellation fee. Booking on points? You can top up
+              Rapid Rewards if you&rsquo;re short for the award.
             </p>
           </aside>
 
           <p className="mt-8 text-[16px] leading-[1.75] text-ink-soft md:text-[17px]">
-            For most travelers, Southwest is the value way into the Lowcountry.
-            It has served Savannah/Hilton Head International (SAV) since{' '}
-            {SOUTHWEST_HHI.serviceSince}, and the airport sits a comfortable
-            45-minute drive from the island&rsquo;s gates. Below: why SAV beats
-            the on-island field for most trips, the perks that actually matter
-            for a beach week, and how to handle an award flight on Rapid Rewards.
+            For many travelers, Southwest is a practical way into the
+            Lowcountry. It has served Savannah/Hilton Head International (SAV)
+            since {SOUTHWEST_HHI.serviceSince}, and the airport sits a
+            comfortable 45-minute drive from the island&rsquo;s gates. Below:
+            why SAV beats the on-island field for most trips, what
+            Southwest&rsquo;s current bag, seat, and cancellation rules mean
+            for a beach week, and how to handle an award flight on Rapid
+            Rewards.
           </p>
         </div>
 
@@ -118,8 +123,8 @@ export default function SouthwestToHiltonHeadPage() {
         {/* Perks */}
         <section className="mt-20">
           <h2 className="display text-[28px] leading-[1.1] text-ink md:text-[36px]">
-            What Southwest gets{' '}
-            <span className="display-italic">a beach week right</span>
+            What to know about Southwest{' '}
+            <span className="display-italic">before a beach week</span>
           </h2>
 
           <div className="mt-10 space-y-10">
@@ -134,6 +139,30 @@ export default function SouthwestToHiltonHeadPage() {
               </article>
             ))}
           </div>
+
+          <p className="mt-10 max-w-[720px] border-t border-rule-soft pt-6 text-[13px] leading-[1.7] text-ink-soft">
+            Bag fees and fare rules were checked against southwest.com in{' '}
+            {SOUTHWEST_POLICY.checkedOn}. Airlines change these often, so
+            confirm on Southwest&rsquo;s{' '}
+            <a
+              href={SOUTHWEST_POLICY.feesUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-ink"
+            >
+              optional travel fees
+            </a>{' '}
+            and{' '}
+            <a
+              href={SOUTHWEST_POLICY.faresUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-ink"
+            >
+              fare information
+            </a>{' '}
+            pages before you book.
+          </p>
         </section>
 
         {/* Rapid Rewards points — the monetized callout (Points.com program
@@ -150,7 +179,7 @@ export default function SouthwestToHiltonHeadPage() {
             programId="southwest"
             placement="southwest-hhi/rapid-rewards"
             headline="Short on Rapid Rewards points for your Hilton Head flight?"
-            description="Southwest award flights into Savannah/Hilton Head (SAV) book with no blackout dates and the same two-free-bags benefit. If you're a little short for the award you want, you can buy, gift, or top up Rapid Rewards points directly."
+            description="Southwest award flights into Savannah/Hilton Head (SAV) book with no blackout dates. If you're a little short for the award you want, you can buy, gift, or top up Rapid Rewards points directly."
             cta="Top up Rapid Rewards →"
           />
         </section>

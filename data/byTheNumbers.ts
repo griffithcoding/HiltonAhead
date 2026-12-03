@@ -676,3 +676,23 @@ export const HERO_FACT_IDS: ReadonlyArray<string> = [
   'activities-bike-paths',
   'hist-fraser',
 ];
+
+/** Facts shown on /move-to-hilton-head: what year-round life on the island looks like. */
+export const RELOCATION_FACT_IDS: ReadonlyArray<string> = [
+  'lodging-residents',
+  'lodging-visitors',
+  'climate-jan-high',
+  'climate-july-high',
+  'climate-sunshine',
+  'climate-hurricane-season',
+  'transport-only-road',
+  'transport-sav',
+  'activities-bike-paths',
+];
+
+/** Look facts up by id, in the order given. Unknown ids are skipped. */
+export function getFactsByIds(ids: ReadonlyArray<string>): Fact[] {
+  return ids
+    .map((id) => FACTS.find((f) => f.id === id))
+    .filter((f): f is Fact => f !== undefined);
+}
