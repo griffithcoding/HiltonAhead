@@ -475,7 +475,7 @@ const post2026Stays: Post = {
     },
     {
       kind: 'p',
-      html: "Where you stay shapes your trip more than any other single decision. For the details, jump to the <a href=\"/hilton-head-oceanfront-villas\">oceanfront villas planner</a>. For timing questions, the <a href=\"/blog/best-time-to-visit-hilton-head\">Hilton Head weather guide</a> walks through all 12 months with rates, crowds, and water temps.",
+      html: "Where you stay shapes your trip more than any other single decision. For the details, jump to the <a href=\"/hilton-head-oceanfront-villas\">oceanfront villas planner</a>. For timing questions, the <a href=\"/best-time-to-visit-hilton-head\">Hilton Head weather guide</a> walks through all 12 months with rates, crowds, and water temps.",
     },
   ],
 };
@@ -764,7 +764,7 @@ const postRestaurantsRanked: Post = {
     },
     {
       kind: 'p',
-      html: "Dinner reservations are the hardest-to-solve piece of a Hilton Head trip. For everyday casual options outside the tier list, browse <a href=\"/local/restaurants\">our restaurants directory</a>. For timing questions, the <a href=\"/blog/best-time-to-visit-hilton-head\">weather and best time guide</a> shows which weeks have the tightest booking windows.",
+      html: "Dinner reservations are the hardest-to-solve piece of a Hilton Head trip. For everyday casual options outside the tier list, browse <a href=\"/local/restaurants\">our restaurants directory</a>. For timing questions, the <a href=\"/best-time-to-visit-hilton-head\">weather and best time guide</a> shows which weeks have the tightest booking windows.",
     },
   ],
 };
@@ -1035,7 +1035,7 @@ const postThingsToDoRanked: Post = {
         },
         {
           q: 'Can you swim in the ocean at Hilton Head?',
-          a: "Yes, from late May through October. Peak water temperature is 84\u00b0F in July-August. October is the sweet spot: water still 73\u00b0F, crowds gone, rates 30-40% below summer. For monthly water temperatures, see the <a href=\"/blog/best-time-to-visit-hilton-head\">Hilton Head weather guide</a>.",
+          a: "Yes, from late May through October. Peak water temperature is 84\u00b0F in July-August. October is the sweet spot: water still 73\u00b0F, crowds gone, rates 30-40% below summer. For monthly water temperatures, see the <a href=\"/best-time-to-visit-hilton-head\">Hilton Head weather guide</a>.",
         },
         {
           q: 'What is the best thing to do when it rains on Hilton Head?',
@@ -1057,7 +1057,7 @@ const postThingsToDoRanked: Post = {
     },
     {
       kind: 'p',
-      html: "A good Hilton Head week balances two or three booked activities with four or five open days. For timing, the <a href=\"/blog/best-time-to-visit-hilton-head\">weather guide</a> maps each activity to its best month, and our <a href=\"/events\">Hilton Head events calendar</a> shows what's on while you're here.",
+      html: "A good Hilton Head week balances two or three booked activities with four or five open days. For timing, the <a href=\"/best-time-to-visit-hilton-head\">weather guide</a> maps each activity to its best month, and our <a href=\"/events\">Hilton Head events calendar</a> shows what's on while you're here.",
     },
   ],
 };
@@ -2385,7 +2385,7 @@ const postHurricaneForecast2026: Post = {
     },
     {
       kind: 'p',
-      html: "If you can move your arrival by 48-72 hours either way, you can almost always dodge a storm. Hurricane tracks become reliable about 4-5 days out. Visitors who lose trips to a storm are usually the ones with locked-in flights and a single arrival day. Drive markets — Atlanta, Charlotte, Charleston, Raleigh — have a structural advantage here. So do guests <a href=\"/blog/best-time-to-visit-hilton-head\">booking shoulder-season weeks</a> with refundable lodging.",
+      html: "If you can move your arrival by 48-72 hours either way, you can almost always dodge a storm. Hurricane tracks become reliable about 4-5 days out. Visitors who lose trips to a storm are usually the ones with locked-in flights and a single arrival day. Drive markets — Atlanta, Charlotte, Charleston, Raleigh — have a structural advantage here. So do guests <a href=\"/best-time-to-visit-hilton-head\">booking shoulder-season weeks</a> with refundable lodging.",
     },
     {
       kind: 'h3',
@@ -2417,7 +2417,7 @@ const postHurricaneForecast2026: Post = {
     {
       kind: 'callout',
       label: "If we were booking right now",
-      html: "We'd book the <strong>second or third week of October</strong>. Water temps still hit 73°F, hurricane risk is sharply lower than September, lodging rates run 35-40% below July, and you can still get dinner reservations the day-of. Couples especially. Pair it with our <a href=\"/blog/best-time-to-visit-hilton-head\">month-by-month weather guide</a> if you want to compare across the calendar.",
+      html: "We'd book the <strong>second or third week of October</strong>. Water temps still hit 73°F, hurricane risk is sharply lower than September, lodging rates run 35-40% below July, and you can still get dinner reservations the day-of. Couples especially. Pair it with our <a href=\"/best-time-to-visit-hilton-head\">month-by-month weather guide</a> if you want to compare across the calendar.",
     },
     {
       kind: 'h2',
@@ -3140,7 +3140,7 @@ const postBestBeaches: Post = {
     },
     {
       kind: 'p',
-      html: "Ocean water temperatures shape beach quality more than air temperature. Peak water temp is 84\u00b0F in July-August. September stays at 80\u00b0F while air temps drop to the 80s. October (73\u00b0F water) is the sweet spot most visitors miss: swimmable water, light crowds, beach rates 30-40% below summer. For the full month-by-month breakdown, see the <a href=\"/blog/best-time-to-visit-hilton-head\">Hilton Head weather guide</a>.",
+      html: "Ocean water temperatures shape beach quality more than air temperature. Peak water temp is 84\u00b0F in July-August. September stays at 80\u00b0F while air temps drop to the 80s. October (73\u00b0F water) is the sweet spot most visitors miss: swimmable water, light crowds, beach rates 30-40% below summer. For the full month-by-month breakdown, see the <a href=\"/best-time-to-visit-hilton-head\">Hilton Head weather guide</a>.",
     },
     {
       kind: 'h2',
@@ -3198,7 +3198,7 @@ const postBestBeaches: Post = {
     },
     {
       kind: 'p',
-      html: "The beach is the reason most people come to Hilton Head, but the wrong address turns a beach-focused week into a drive-to-the-beach week. For oceanfront villa specifics, see the <a href=\"/hilton-head-oceanfront-villas\">oceanfront villas planner</a>; for the broader trip frame, our <a href=\"/hilton-head-beaches\">Hilton Head beach vacation guide</a> covers villa-to-sand logistics. For timing, the <a href=\"/blog/best-time-to-visit-hilton-head\">weather guide</a> walks through water temperatures month by month.",
+      html: "The beach is the reason most people come to Hilton Head, but the wrong address turns a beach-focused week into a drive-to-the-beach week. For oceanfront villa specifics, see the <a href=\"/hilton-head-oceanfront-villas\">oceanfront villas planner</a>; for the broader trip frame, our <a href=\"/hilton-head-beaches\">Hilton Head beach vacation guide</a> covers villa-to-sand logistics. For timing, the <a href=\"/best-time-to-visit-hilton-head\">weather guide</a> walks through water temperatures month by month.",
     },
   ],
 };
@@ -3401,7 +3401,7 @@ const post3DayItinerary: Post = {
         },
         {
           q: "What's the best time of year for a 3-day Hilton Head trip?",
-          a: "Mid-October is the single best weekend of the year (73\u00b0F water, empty beaches, rates 30-40% below summer, reservations walk-in-able). Early May is a close second. Thanksgiving week is an underrated value play. For the full month-by-month, see the <a href=\"/blog/best-time-to-visit-hilton-head\">weather and best time guide</a>.",
+          a: "Mid-October is the single best weekend of the year (73\u00b0F water, empty beaches, rates 30-40% below summer, reservations walk-in-able). Early May is a close second. Thanksgiving week is an underrated value play. For the full month-by-month, see the <a href=\"/best-time-to-visit-hilton-head\">weather and best time guide</a>.",
         },
         {
           q: 'Is 3 days in Hilton Head enough to golf?',
@@ -3815,7 +3815,7 @@ const postHHvsMyrtleBeach: Post = {
         },
         {
           q: 'When is the best time to visit Hilton Head vs Myrtle Beach?',
-          a: "Both have peak summer (June-August) and warm fall (September-October). Hilton Head's shoulder season is noticeably cheaper than Myrtle Beach's in the same windows. Myrtle Beach stays busier longer into October because its spring break season and summer energy draw mid-market families year-round. For Hilton Head specifically, see our <a href=\"/blog/best-time-to-visit-hilton-head\">weather and best time guide</a>.",
+          a: "Both have peak summer (June-August) and warm fall (September-October). Hilton Head's shoulder season is noticeably cheaper than Myrtle Beach's in the same windows. Myrtle Beach stays busier longer into October because its spring break season and summer energy draw mid-market families year-round. For Hilton Head specifically, see our <a href=\"/best-time-to-visit-hilton-head\">weather and best time guide</a>.",
         },
         {
           q: 'Is Hilton Head or Myrtle Beach safer?',
@@ -3829,7 +3829,7 @@ const postHHvsMyrtleBeach: Post = {
     },
     {
       kind: 'p',
-      html: "If you've read this and you're still torn, the deciding question is: <strong>what do you want to do at 4 p.m. on Day 3</strong>? If the answer is \u201Cnap, swim, maybe a bike ride,\u201D Hilton Head. If it's \u201Cride the Ferris wheel, grab funnel cake, walk the pier,\u201D Myrtle Beach. Both are legitimate answers. We just plan one of them. If you picked Hilton Head, start with the <a href=\"/blog/best-time-to-visit-hilton-head\">weather guide</a> or the <a href=\"/blog/hilton-head-3-day-itinerary\">3-day itinerary</a>.",
+      html: "If you've read this and you're still torn, the deciding question is: <strong>what do you want to do at 4 p.m. on Day 3</strong>? If the answer is \u201Cnap, swim, maybe a bike ride,\u201D Hilton Head. If it's \u201Cride the Ferris wheel, grab funnel cake, walk the pier,\u201D Myrtle Beach. Both are legitimate answers. We just plan one of them. If you picked Hilton Head, start with the <a href=\"/best-time-to-visit-hilton-head\">weather guide</a> or the <a href=\"/blog/hilton-head-3-day-itinerary\">3-day itinerary</a>.",
     },
   ],
 };
@@ -4405,7 +4405,7 @@ const postGolfCoursesRanked: Post = {
             },
             {
               q: 'When is the best time of year to golf on Hilton Head?',
-              a: "March through May and October through early November. Course conditioning peaks in March after winter overseeding. October delivers dry, 75\u00b0F afternoons with the greens still dense. Summer golf is playable but the humidity and afternoon storms force morning-only play. Winter golf is the budget play: cooler air, slower greens, 30-40% lower green fees. See the <a href=\"/blog/best-time-to-visit-hilton-head\">weather and best time guide</a>.",
+              a: "March through May and October through early November. Course conditioning peaks in March after winter overseeding. October delivers dry, 75\u00b0F afternoons with the greens still dense. Summer golf is playable but the humidity and afternoon storms force morning-only play. Winter golf is the budget play: cooler air, slower greens, 30-40% lower green fees. See the <a href=\"/best-time-to-visit-hilton-head\">weather and best time guide</a>.",
             },
             {
               q: 'What is a stay-and-play package on Hilton Head?',
@@ -4955,7 +4955,7 @@ const postWinterGuide: Post = {
     },
     {
       kind: 'p',
-      html: "Winter long-stays are the quietest deal on the Hilton Head calendar. For neighborhoods, villas, and length of stay, see the <a href=\"/hilton-head-winter-rental\">Hilton Head winter rental guide</a>. For weather specifics by month, see the <a href=\"/blog/best-time-to-visit-hilton-head\">Hilton Head weather guide</a>.",
+      html: "Winter long-stays are the quietest deal on the Hilton Head calendar. For neighborhoods, villas, and length of stay, see the <a href=\"/hilton-head-winter-rental\">Hilton Head winter rental guide</a>. For weather specifics by month, see the <a href=\"/best-time-to-visit-hilton-head\">Hilton Head weather guide</a>.",
     },
   ],
 };
@@ -6432,7 +6432,7 @@ const postTripCost2026: Post = {
         },
         {
           kind: 'p',
-          html: "This is the trip I plan most for first-time couples. September is the smartest month on Hilton Head — pre-Labor Day rates have dropped, water is still 82°F, and the dinner reservations open up. A 2BR is overkill for two but the rate gap to a 1BR isn't worth it for three nights. See more on couples logistics in the <a href=\"/blog/hilton-head-honeymoon-7-day-itinerary\">7-day honeymoon itinerary</a> or the standalone <a href=\"/hilton-head-honeymoon\">honeymoon page</a>.",
+          html: "This is the trip I plan most for first-time couples. September is the smartest month on Hilton Head — pre-Labor Day rates have dropped, water is still 82°F, and the dinner reservations open up. A 2BR is overkill for two but the rate gap to a 1BR isn't worth it for three nights. See more on couples logistics on the <a href=\"/hilton-head-honeymoon\">honeymoon page</a>, or pick a dinner from the <a href=\"/blog/hilton-head-romantic-restaurants\">best restaurants for a honeymoon, anniversary, or proposal</a>.",
         },
       ],
     },

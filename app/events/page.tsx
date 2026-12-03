@@ -269,7 +269,7 @@ export default function EventsPage() {
               <span aria-hidden="true">→</span>
             </Link>
             <Link
-              href="/blog/best-time-to-visit-hilton-head"
+              href="/best-time-to-visit-hilton-head"
               className="link-underline inline-flex items-center gap-2 px-2 py-3 text-[12px] font-medium uppercase tracking-[0.22em] text-ink"
             >
               See the weather guide ↓

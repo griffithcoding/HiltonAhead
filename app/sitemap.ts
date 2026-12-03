@@ -64,6 +64,13 @@ const STATIC_ROUTES: ReadonlyArray<{
   { path: '/vacation-rentals/shelter-cove', changeFrequency: 'weekly', priority: 0.9 },
   { path: '/vacation-rentals/port-royal', changeFrequency: 'weekly', priority: 0.9 },
   { path: '/vacation-rentals/mid-island', changeFrequency: 'weekly', priority: 0.9 },
+  // Indexable lead and business pages that are linked from the header and
+  // footer but were never listed here.
+  { path: '/hilton-head-wedding-inquiry', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/advertise', changeFrequency: 'monthly', priority: 0.6 },
+  { path: '/local/get-featured', changeFrequency: 'monthly', priority: 0.6 },
+  { path: '/business/apply', changeFrequency: 'monthly', priority: 0.5 },
+  { path: '/sponsor/heritage-2027', changeFrequency: 'monthly', priority: 0.5 },
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {

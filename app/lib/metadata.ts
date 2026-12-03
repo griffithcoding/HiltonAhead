@@ -30,6 +30,22 @@ interface PageMetadataOptions {
 const DEFAULT_OG_IMAGE = `${siteUrl}/opengraph-image`
 const DEFAULT_OG_ALT = 'Hilton Ahead — independent Hilton Head Island travel guide, written by a local'
 
+/** Google cuts a search-result title off at roughly this many characters. */
+const TITLE_MAX_LENGTH = 60
+
+/**
+ * The root layout's title template appends ` | Hilton Ahead` to every page
+ * title. When that suffix would push the title past the truncation point, or
+ * the title already names the brand, emit the title on its own instead.
+ */
+function resolveTitle(title: string): Metadata['title'] {
+  const withBrand = `${title} | ${brand.name}`
+  if (title.includes(brand.name) || withBrand.length > TITLE_MAX_LENGTH) {
+    return { absolute: title }
+  }
+  return title
+}
+
 export function generatePageMetadata({
   title,
   description,
@@ -46,7 +62,7 @@ export function generatePageMetadata({
     { url: ogImage, width: 1200, height: 630, alt: ogImageAlt },
   ]
   return {
-    title,
+    title: resolveTitle(title),
     description,
     keywords,
     ...(noindex
