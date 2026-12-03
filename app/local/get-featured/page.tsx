@@ -7,6 +7,7 @@ import PricingTiers from '@/components/pricing/PricingTiers';
 import { generatePageMetadata, getBreadcrumbSchema } from '@/app/lib/metadata';
 import { B2B_TIERS } from '@/data/pricing';
 import { brand } from '@/data/brand';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 export const metadata: Metadata = generatePageMetadata({
   title: `List Your Hilton Head Business on ${brand.name}`,
@@ -65,7 +66,7 @@ export default function GetFeaturedPage() {
             number="№ 01"
             eyebrow="Local Directory"
             plain="Put your business in front of"
-            italic="travelers already planning a trip."
+            italic="travelers already planning a Hilton Head trip."
           />
           <p className="mt-6 max-w-[620px] text-[17px] leading-[1.7] text-ink-soft md:text-[18px]">
             {brand.name} is where Hilton Head trip planners go to find the best
@@ -168,6 +169,12 @@ export default function GetFeaturedPage() {
             </a>
           </p>
         </section>
+
+        <RelatedLinks
+          path="/local/get-featured"
+          heading="For Hilton Head businesses"
+          className="my-20 md:my-24"
+        />
 
         <Footer />
       </div>

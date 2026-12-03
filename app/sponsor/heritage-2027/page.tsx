@@ -7,6 +7,7 @@ import HeritageRoiCalculator from '@/components/sponsor/HeritageRoiCalculator';
 import HeritageInquiryForm from '@/components/sponsor/HeritageInquiryForm';
 import { generatePageMetadata, getBreadcrumbSchema } from '@/app/lib/metadata';
 import { brand } from '@/data/brand';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 import {
   HERITAGE_AUDIENCE,
   HERITAGE_TOURNAMENT,
@@ -351,6 +352,12 @@ export default function HeritageSponsorPage() {
             </div>
           </div>
         </section>
+
+        <RelatedLinks
+          path="/sponsor/heritage-2027"
+          heading="For Hilton Head businesses"
+          className="my-20 md:my-24"
+        />
       </div>
 
       <Footer />

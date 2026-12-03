@@ -3,6 +3,7 @@ import Header from '@/components/sections/Header';
 import Footer from '@/components/sections/Footer';
 import FinalCta from '@/components/sections/FinalCta';
 import NewsletterSignup from '@/components/NewsletterSignup';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 import CoverChapter from '@/components/stories/CoverChapter';
 import BriefChapter from '@/components/stories/BriefChapter';
 import SettingChapter from '@/components/stories/SettingChapter';
@@ -130,6 +131,12 @@ export default function StoryPage({ story }: Props) {
           </ul>
         </section>
       )}
+
+      <RelatedLinks
+        path={`/stories/${story.slug}`}
+        heading="Plan a trip like this"
+        className="mx-auto mt-20 max-w-[1280px] px-5 md:mt-24"
+      />
 
       <div className="mx-auto mt-28 max-w-[1280px] px-5">
         <NewsletterSignup variant="inline" source={`story_${story.slug}`} />

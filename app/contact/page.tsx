@@ -8,6 +8,7 @@ import { tripPlanningEnabled } from '@/data/features';
 import { brand } from '@/data/brand';
 import { photos } from '@/data/photos';
 import { SectionHead } from '@/components/ui/Ornament';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 import {
   generatePageMetadata,
   getBreadcrumbSchema,
@@ -47,8 +48,8 @@ export default function ContactPage() {
             as="h1"
             number="№ 01"
             eyebrow="Contact"
-            plain="Get in"
-            italic="touch."
+            plain="Get in touch with"
+            italic={`${brand.name}.`}
           />
         </section>
 
@@ -128,6 +129,12 @@ export default function ContactPage() {
             </figcaption>
           </figure>
         </div>
+
+        <RelatedLinks
+          path="/contact"
+          heading="More about the guide"
+          className="my-20 md:my-24"
+        />
       </div>
 
       <Footer />

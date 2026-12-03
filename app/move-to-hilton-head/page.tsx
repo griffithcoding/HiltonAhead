@@ -2,9 +2,10 @@ import type { Metadata } from 'next';
 import LeadInquiryForm, { type LeadField } from '@/components/leads/LeadInquiryForm';
 import { generatePageMetadata, getBreadcrumbSchema } from '@/app/lib/metadata';
 import { brand } from '@/data/brand';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Move to Hilton Head Island — local-vetted relocation help',
+  title: 'Moving to Hilton Head Island: Local-Vetted Relocation Help',
   description:
     'Thinking about moving to Hilton Head? Locals walking you through neighborhoods, schools, taxes, and the right realtor for your situation. Free initial call.',
   path: '/move-to-hilton-head',
@@ -105,7 +106,7 @@ export default function MoveToHiltonHeadPage() {
             },
           ].map(({ h, b }) => (
             <div key={h} className="rounded-2xl border border-rule-soft bg-sand-soft p-5">
-              <h3 className="mb-2 text-sm font-bold uppercase tracking-wider text-coral">{h}</h3>
+              <h2 className="mb-2 text-sm font-bold uppercase tracking-wider text-coral">{h}</h2>
               <p className="text-sm leading-relaxed text-ink-soft">{b}</p>
             </div>
           ))}
@@ -146,6 +147,14 @@ export default function MoveToHiltonHeadPage() {
             with one line about your timeline and we&rsquo;ll reply same business day.
           </p>
         </div>
+      </section>
+
+      <section className="border-t border-rule-soft px-5 py-12 md:py-16">
+        <RelatedLinks
+          path="/move-to-hilton-head"
+          heading="Before you move"
+          className="mx-auto max-w-5xl"
+        />
       </section>
     </>
   );

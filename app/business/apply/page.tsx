@@ -5,6 +5,7 @@ import Footer from '@/components/sections/Footer';
 import { SectionHead, Divider } from '@/components/ui/Ornament';
 import { generatePageMetadata, getBreadcrumbSchema } from '@/app/lib/metadata';
 import BusinessApplyForm from '@/components/business/BusinessApplyForm';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'Apply: Add Your Business to the Hilton Ahead Directory',
@@ -95,6 +96,12 @@ export default function BusinessApplyPage() {
             </div>
           </aside>
         </section>
+
+        <RelatedLinks
+          path="/business/apply"
+          heading="For Hilton Head businesses"
+          className="mt-16"
+        />
 
         <Divider ornament="sailboat" className="my-16" />
 

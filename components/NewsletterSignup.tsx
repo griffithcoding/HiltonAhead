@@ -22,6 +22,11 @@ interface Props {
   heading?: string;
   /** Override the default body line. */
   body?: string;
+  /**
+   * Heading tag for the `card` variant's headline. Use 2 when the card sits
+   * directly under the page h1 with no section h2 above it.
+   */
+  headingLevel?: 2 | 3;
 }
 
 /**
@@ -35,7 +40,9 @@ export default function NewsletterSignup({
   variant = 'card',
   heading,
   body,
+  headingLevel = 3,
 }: Props) {
+  const CardHeadline = headingLevel === 2 ? 'h2' : 'h3';
   const formId = useId();
   const emailId = `${formId}-email`;
   const nameId = `${formId}-name`;
@@ -221,10 +228,10 @@ export default function NewsletterSignup({
       <div className="grid grid-cols-1 gap-12 py-14 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] md:gap-20 md:py-20">
         <div>
           <div className="eyebrow text-sunset">{title}</div>
-          <h3 className="display mt-5 text-balance text-[34px] leading-[1.05] text-ink md:text-[48px]">
+          <CardHeadline className="display mt-5 text-balance text-[34px] leading-[1.05] text-ink md:text-[48px]">
             Intel you won&apos;t find on the{' '}
             <span className="display-italic">first page of Google.</span>
-          </h3>
+          </CardHeadline>
           <p className="mt-5 max-w-[520px] text-[15px] leading-[1.7] text-ink-soft">
             {blurb}
           </p>

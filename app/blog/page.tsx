@@ -67,8 +67,8 @@ export default function BlogIndexPage() {
             as="h1"
             number="№ 01"
             eyebrow="Local Guide"
-            plain="Written by someone who"
-            italic="actually lives here."
+            plain="Hilton Head travel guides,"
+            italic="written by someone who lives here."
           />
           <p className="mt-6 max-w-[620px] text-[15px] leading-[1.7] text-ink-soft md:text-[17px]">
             No SEO-farm junk. No &ldquo;top 25&rdquo; lists copied from the

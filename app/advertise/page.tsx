@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { AD_TIERS, getStripePriceId, type Tier } from '@/data/pricing';
 import { generatePageMetadata } from '@/app/lib/metadata';
 import { brand } from '@/data/brand';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 export const metadata: Metadata = generatePageMetadata({
   title: `Advertise on ${brand.name}: Reach Hilton Head Trip Planners`,
@@ -238,6 +239,14 @@ export default function AdvertisePage() {
             {brand.scheduling.calendly.label}
           </Link>
         </div>
+      </section>
+
+      <section className="border-t border-rule-soft px-5 py-12 md:py-16">
+        <RelatedLinks
+          path="/advertise"
+          heading="For Hilton Head businesses"
+          className="mx-auto max-w-5xl"
+        />
       </section>
     </>
   );

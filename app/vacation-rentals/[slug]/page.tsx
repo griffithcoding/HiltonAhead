@@ -22,6 +22,8 @@ import BestForLinkRow from '@/components/rentals/BestForLinkRow';
 import Stay22Map from '@/components/rentals/Stay22Map';
 import TldrBlock from '@/components/ui/TldrBlock';
 import QuickFact from '@/components/ui/QuickFact';
+import RelatedLinks from '@/components/ui/RelatedLinks';
+import { getRentalAreaLinks } from '@/data/relatedLinks';
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || brand.url;
 
@@ -191,6 +193,12 @@ export default async function NeighborhoodRentalsPage({
             ))}
           </div>
         </section>
+
+        <RelatedLinks
+          links={getRentalAreaLinks(area)}
+          heading={`Plan a ${area.name} stay`}
+          className="mx-auto mb-16 max-w-4xl"
+        />
 
         {/* Cross-links */}
         <section className="border-t border-rule-soft pt-10 text-center">

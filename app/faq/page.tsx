@@ -13,6 +13,7 @@ import {
 import { faqAll, faqClusters } from '@/data/faq';
 import { brand } from '@/data/brand';
 import { tripPlanningEnabled } from '@/data/features';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 const FAQ_PATH = '/faq';
 
@@ -80,8 +81,8 @@ export default function FaqPage() {
             as="h1"
             number="№ 01"
             eyebrow="Frequently Asked"
-            plain="Direct answers to the"
-            italic="questions before you book."
+            plain="Hilton Head FAQ:"
+            italic="direct answers before you book."
           />
 
           <p className="mt-8 max-w-[680px] text-[16px] leading-[1.75] text-ink-soft md:text-[17px]">
@@ -193,6 +194,8 @@ export default function FaqPage() {
             </section>
           ))}
         </div>
+
+        <RelatedLinks path="/faq" className="my-20 md:my-24" />
       </div>
 
       <FinalCta />

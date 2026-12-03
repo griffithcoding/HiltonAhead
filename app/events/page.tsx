@@ -18,6 +18,7 @@ import {
   type EventEntry,
 } from '@/data/events';
 import { events2027 } from '@/data/events2027';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'Hilton Head Events 2026: The Local Calendar',
@@ -277,6 +278,8 @@ export default function EventsPage() {
           </div>
         </section>
         )}
+
+        <RelatedLinks path="/events" className="my-20 md:my-24" />
       </div>
 
       <FinalCta />

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import LeadInquiryForm, { type LeadField } from '@/components/leads/LeadInquiryForm';
 import { generatePageMetadata, getBreadcrumbSchema } from '@/app/lib/metadata';
 import { brand } from '@/data/brand';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'Plan a Hilton Head Wedding: Local Venue & Vendor Matchmaking',
@@ -120,7 +121,7 @@ export default function HiltonHeadWeddingInquiryPage() {
             },
           ].map(({ h, b }) => (
             <div key={h} className="rounded-2xl border border-rule-soft bg-sand-soft p-5">
-              <h3 className="mb-2 text-sm font-bold uppercase tracking-wider text-coral">{h}</h3>
+              <h2 className="mb-2 text-sm font-bold uppercase tracking-wider text-coral">{h}</h2>
               <p className="text-sm leading-relaxed text-ink-soft">{b}</p>
             </div>
           ))}
@@ -169,6 +170,14 @@ export default function HiltonHeadWeddingInquiryPage() {
             to discuss being on that list. We work on per-lead or monthly retainer.
           </p>
         </div>
+      </section>
+
+      <section className="border-t border-rule-soft px-5 py-12 md:py-16">
+        <RelatedLinks
+          path="/hilton-head-wedding-inquiry"
+          heading="Keep planning the wedding"
+          className="mx-auto max-w-5xl"
+        />
       </section>
     </>
   );

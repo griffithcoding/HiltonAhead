@@ -19,13 +19,30 @@ import HurricaneStatus from '@/components/tools/HurricaneStatus';
  */
 export default function PostBody({ blocks }: { blocks: PostBlock[] }) {
   return (
-    <div className="prose-blog">
-      {blocks.map((block, i) => renderBlock(block, i))}
-    </div>
+    <div className="prose-blog">{renderBlocks(blocks, false)}</div>
   );
 }
 
-function renderBlock(block: PostBlock, key: number | string): ReactNode {
+/**
+ * Renders blocks in order. `underH2` records whether an h2 has already opened
+ * a section, so tier blocks can pick heading levels that never skip one
+ * (h1 → h2 → h3 → h4).
+ */
+function renderBlocks(blocks: PostBlock[], startsUnderH2: boolean): ReactNode[] {
+  const nodes: ReactNode[] = [];
+  let underH2 = startsUnderH2;
+  blocks.forEach((block, i) => {
+    nodes.push(renderBlock(block, i, underH2));
+    if (block.kind === 'h2' || block.kind === 'section') underH2 = true;
+  });
+  return nodes;
+}
+
+function renderBlock(
+  block: PostBlock,
+  key: number | string,
+  underH2: boolean,
+): ReactNode {
   switch (block.kind) {
     case 'h2':
       return <h2 key={key}>{block.text}</h2>;
@@ -62,7 +79,7 @@ function renderBlock(block: PostBlock, key: number | string): ReactNode {
     case 'faq':
       return <FaqBlock key={key} block={block} />;
     case 'tier':
-      return <TierBlock key={key} block={block} />;
+      return <TierBlock key={key} block={block} underH2={underH2} />;
     case 'embed':
       return <EmbedBlock key={key} block={block} />;
     case 'section':
@@ -103,7 +120,7 @@ function SectionBlock({
         </span>
       </summary>
       <div className="prose-blog pb-8">
-        {block.blocks.map((child, i) => renderBlock(child, i))}
+        {renderBlocks(block.blocks, true)}
       </div>
     </details>
   );
@@ -346,10 +363,18 @@ const TIER_STYLES = {
 
 function TierBlock({
   block,
+  underH2,
 }: {
   block: Extract<PostBlock, { kind: 'tier' }>;
+  underH2: boolean;
 }) {
   const s = TIER_STYLES[block.accent];
+
+  // The tier label is the heading for its picks. It sits one level under the
+  // section's h2 when there is one, and acts as the h2 itself when the tier
+  // opens the post. `heading-plain` keeps the prose heading styles off both.
+  const LabelTag = underH2 ? 'h3' : 'h2';
+  const PickTag = underH2 ? 'h4' : 'h3';
 
   // When the tier is wired to course slugs, render structured CourseCards
   // instead of the plain numbered list. The `items` array stays in sync
@@ -363,18 +388,18 @@ function TierBlock({
   return (
     <section className="not-prose my-12 border-y border-ink/20 py-10">
       <header className="mb-8 flex flex-wrap items-end justify-between gap-4">
-        <div className="flex items-center gap-5">
+        <LabelTag className="heading-plain flex items-center gap-5">
           <span
             className={`inline-flex items-center px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] ${s.badge}`}
           >
             {block.label}
-          </span>
+          </span>{' '}
           {block.subtitle && (
             <span className="display-italic text-[16px] leading-[1.25] text-ink-soft md:text-[18px]">
               {block.subtitle}
             </span>
           )}
-        </div>
+        </LabelTag>
         <span className={`eyebrow ${s.accent}`}>
           {block.items.length} picks
         </span>
@@ -400,9 +425,9 @@ function TierBlock({
               </span>
               <div>
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="display text-[19px] leading-[1.2] text-ink md:text-[22px]">
+                  <PickTag className="heading-plain display text-[19px] leading-[1.2] text-ink md:text-[22px]">
                     {item.name}
-                  </h4>
+                  </PickTag>
                   {item.meta && (
                     <span className="text-[11px] uppercase tracking-[0.15em] text-ink-soft">
                       {item.meta}

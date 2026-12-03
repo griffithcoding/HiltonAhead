@@ -25,7 +25,13 @@ export default function AffiliateCard({
   cta,
   description,
   className,
+  headingLevel = 3,
 }: {
+  /**
+   * Heading tag for the headline. Use 2 when the card sits directly under the
+   * page h1 with no section h2 above it.
+   */
+  headingLevel?: 2 | 3;
   programId: AffiliateProgramId;
   deeplink?: string;
   placement?: string;
@@ -44,6 +50,7 @@ export default function AffiliateCard({
   const headlineCopy = headline ?? `Book on ${program.shortName}`;
   const ctaCopy = cta ?? `Browse on ${program.shortName} →`;
   const descriptionCopy = description ?? program.pitch;
+  const Headline = headingLevel === 2 ? 'h2' : 'h3';
 
   return (
     <aside
@@ -61,9 +68,9 @@ export default function AffiliateCard({
           via {program.shortName}
         </span>
       </div>
-      <h3 className="display text-lg font-medium leading-snug text-ink md:text-xl">
+      <Headline className="display text-lg font-medium leading-snug text-ink md:text-xl">
         {headlineCopy}
-      </h3>
+      </Headline>
       <p className="mt-2 text-sm leading-relaxed text-ink-soft">
         {descriptionCopy}
       </p>

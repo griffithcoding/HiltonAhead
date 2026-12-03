@@ -17,9 +17,9 @@ export default function CourseMap() {
     <section className="not-prose my-12 overflow-hidden rounded-md border border-ocean-deep/20 bg-cream-deep/30">
       <header className="border-b border-ocean-deep/15 px-5 py-4 md:px-7 md:py-5">
         <div className="eyebrow text-coral">The 12 courses · at a glance</div>
-        <h3 className="display mt-1.5 text-[20px] leading-[1.2] text-ink md:text-[24px]">
+        <h2 className="heading-plain display mt-1.5 text-[20px] leading-[1.2] text-ink md:text-[24px]">
           Where each course sits on the island.
-        </h3>
+        </h2>
       </header>
 
       <div className="grid grid-cols-1 gap-0 md:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]">

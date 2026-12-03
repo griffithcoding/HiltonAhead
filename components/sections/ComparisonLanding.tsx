@@ -6,6 +6,7 @@ import AffiliateCard from '@/components/affiliate/AffiliateCard';
 import AffiliateDisclosure from '@/components/affiliate/AffiliateDisclosure';
 import type { Comparison, ComparisonDimension } from '@/data/comparisons';
 import { COMPARISONS } from '@/data/comparisons';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 /**
  * Shared layout for comparison pages — handles 2-way and 3-way comparisons.
@@ -293,6 +294,11 @@ export default function ComparisonLanding({ comparison }: { comparison: Comparis
           </ul>
         </section>
       )}
+
+      <RelatedLinks
+        path={`/${comparison.slug}`}
+        className="mt-24 md:mt-32"
+      />
 
       {/* Final concierge CTA */}
       {tripPlanningEnabled && (

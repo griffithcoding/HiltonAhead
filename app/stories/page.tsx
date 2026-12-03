@@ -90,7 +90,7 @@ export default function StoriesIndexPage() {
               </span>
             </div>
             <h1 className="display mt-6 text-balance text-[40px] leading-[1.04] tracking-[-0.025em] text-ink sm:text-[52px] md:text-[80px] lg:text-[96px]">
-              Sample itineraries,{' '}
+              Sample Hilton Head itineraries,{' '}
               <span className="display-italic text-coral">told properly.</span>
             </h1>
             <p className="mt-6 max-w-[580px] text-[16px] leading-[1.7] text-ink-soft md:text-[18px]">

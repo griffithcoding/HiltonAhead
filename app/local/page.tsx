@@ -70,7 +70,7 @@ export default function LocalDirectoryPage() {
         <div className="relative mx-auto max-w-3xl">
           <p className="eyebrow mb-4 text-coral">Hilton Head Island</p>
           <h1 className="display mb-5 text-4xl font-medium text-sand md:text-5xl lg:text-6xl">
-            The Local Business{' '}
+            The Hilton Head Local Business{' '}
             <em className="italic text-gold">Directory</em>
           </h1>
           <p className="mx-auto mb-8 max-w-xl text-lg leading-relaxed text-ocean-light">

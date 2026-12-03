@@ -16,6 +16,7 @@ import {
   getSpeakableSchema,
 } from '@/app/lib/metadata';
 import { brand } from '@/data/brand';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 const PATH = '/hilton-head-packing-list';
 const PAGE_URL = `${brand.url}${PATH}`;
@@ -196,6 +197,11 @@ export default function HiltonHeadPackingListPage() {
           </div>
         </section>
         )}
+
+        <RelatedLinks
+          path="/hilton-head-packing-list"
+          className="my-20 md:my-24"
+        />
 
         <Footer />
       </div>

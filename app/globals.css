@@ -542,7 +542,11 @@ body {
 /* ========================================================================
  * Blog prose (sand / ink edition)
  * ======================================================================== */
-.prose-blog h2 {
+/* Component headings rendered inside blog prose (tier labels, tier picks,
+ * embedded tool titles) bring their own utility classes. `.heading-plain`
+ * opts them out of the prose restyle so the tag can change without the look
+ * changing. */
+.prose-blog h2:not(.heading-plain) {
   font-family: var(--font-display);
   font-variation-settings: "opsz" 96, "SOFT" 60;
   font-weight: 500;
@@ -553,7 +557,7 @@ body {
   margin-top: 2.5rem;
   margin-bottom: 0.75rem;
 }
-.prose-blog h3 {
+.prose-blog h3:not(.heading-plain) {
   font-family: var(--font-display);
   font-style: italic;
   font-weight: 400;

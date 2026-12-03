@@ -12,6 +12,8 @@ import {
   getPersonSchema,
 } from '@/app/lib/metadata';
 import { founder } from '@/data/founder';
+import { brand } from '@/data/brand';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'Founder: William Griffith — Hilton Ahead Travel Co.',
@@ -77,8 +79,8 @@ export default function FounderPage() {
             as="h1"
             number="№ 01"
             eyebrow="Bio"
-            plain="HiltonAhead&rsquo;s"
-            italic="Founder:"
+            plain={`${founder.name},`}
+            italic={`founder of ${brand.name}.`}
           />
         </section>
 
@@ -114,6 +116,12 @@ export default function FounderPage() {
 
           <Divider ornament="palmetto" className="my-12 text-gold" />
         </div>
+
+        <RelatedLinks
+          path="/founder"
+          heading="More about the guide"
+          className="mb-20 md:mb-24"
+        />
       </div>
 
       <FinalCta />

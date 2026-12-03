@@ -121,9 +121,9 @@ export default function TripWindowFinder() {
   return (
     <section className="frame p-7 md:p-9">
       <div className="eyebrow-coral eyebrow">Trip-window finder</div>
-      <h3 className="display mt-3 text-[24px] leading-[1.15] text-ink md:text-[32px]">
+      <h2 className="heading-plain display mt-3 text-[24px] leading-[1.15] text-ink md:text-[32px]">
         Find your <span className="display-italic">best week</span> on Hilton Head.
-      </h3>
+      </h2>
       <p className="mt-3 max-w-[560px] text-[13px] leading-[1.6] text-ink-soft">
         Drag the sliders to weight what matters to you. We rank all 12 months
         against your priorities, using 30-year NOAA climate data plus our
@@ -203,9 +203,9 @@ function RankedMonth({ rank, entry }: { rank: number; entry: Scored }) {
         <span className="section-number text-[20px] leading-none">
           {String(rank).padStart(2, '0')}
         </span>
-        <h4 className="display text-[20px] leading-[1.15] text-ink md:text-[22px]">
+        <h3 className="heading-plain display text-[20px] leading-[1.15] text-ink md:text-[22px]">
           {month.name}
-        </h4>
+        </h3>
       </div>
       <div className="mt-2 text-[11px] uppercase tracking-[0.14em] text-ink-soft">
         Match score · {pct}%

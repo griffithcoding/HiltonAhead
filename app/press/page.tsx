@@ -4,6 +4,7 @@ import Header from '@/components/sections/Header';
 import Footer from '@/components/sections/Footer';
 import FinalCta from '@/components/sections/FinalCta';
 import { SectionHead, Divider } from '@/components/ui/Ornament';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 import {
   generatePageMetadata,
   getBreadcrumbSchema,
@@ -160,6 +161,12 @@ export default function PressPage() {
             </li>
           </ul>
         </section>
+
+        <RelatedLinks
+          path="/press"
+          heading="More about the guide"
+          className="my-20 md:my-24"
+        />
       </div>
 
       <FinalCta />

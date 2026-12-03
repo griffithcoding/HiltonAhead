@@ -8,9 +8,10 @@ import { SectionHead, Divider, TravelSeal } from '@/components/ui/Ornament';
 import { generatePageMetadata, getBreadcrumbSchema } from '@/app/lib/metadata';
 import { sponsorshipTiers, partnersMeta } from '@/data/partners';
 import { brand } from '@/data/brand';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Partner With Us: Sponsor Hilton Ahead',
+  title: `Sponsor ${brand.name}: Reach Hilton Head Travelers`,
   description:
     'Sponsorship tiers for Hilton Head businesses that want to reach trip planners: Curated at $400/mo and Signature at $1,000/mo. Limited slots per year.',
   path: '/sponsorships',
@@ -409,6 +410,12 @@ export default function SponsorshipsPage() {
             </div>
           </div>
         </section>
+
+        <RelatedLinks
+          path="/sponsorships"
+          heading="For Hilton Head businesses"
+          className="my-20 md:my-24"
+        />
       </div>
 
       <Footer />

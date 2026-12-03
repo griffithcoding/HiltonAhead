@@ -7765,7 +7765,7 @@ export const POST_RELATIONS: Record<string, PostRelation> = {
     industries: ['vacation-rentals'],
   },
   'hilton-head-restaurants-ranked-2026': {
-    posts: ['hilton-head-romantic-restaurants', 'hilton-head-things-to-do-ranked-2026', 'best-time-to-visit-hilton-head'],
+    posts: ['hilton-head-romantic-restaurants', 'hilton-head-things-to-do-ranked-2026', 'best-pizza-hilton-head-2026'],
     industries: ['restaurants'],
   },
   'hilton-head-things-to-do-ranked-2026': {
@@ -7817,7 +7817,7 @@ export const POST_RELATIONS: Record<string, PostRelation> = {
     industries: ['restaurants', 'water-activities', 'golf'],
   },
   'hilton-head-vs-myrtle-beach': {
-    posts: ['2026-best-places-to-stay-hilton-head', 'best-time-to-visit-hilton-head', 'hilton-head-things-to-do-ranked-2026'],
+    posts: ['2026-best-places-to-stay-hilton-head', 'hilton-head-trip-cost-2026-real-numbers', 'hilton-head-things-to-do-ranked-2026'],
     industries: ['vacation-rentals'],
   },
   'sea-pines-vs-palmetto-dunes': {
@@ -7829,11 +7829,11 @@ export const POST_RELATIONS: Record<string, PostRelation> = {
     industries: ['golf'],
   },
   'hilton-head-romantic-restaurants': {
-    posts: ['hilton-head-restaurants-ranked-2026', 'hilton-head-3-day-itinerary', 'best-time-to-visit-hilton-head'],
+    posts: ['hilton-head-restaurants-ranked-2026', 'hilton-head-3-day-itinerary', 'hilton-head-weekend-getaway'],
     industries: ['restaurants', 'weddings'],
   },
   'hilton-head-winter-guide': {
-    posts: ['best-time-to-visit-hilton-head', '2026-best-places-to-stay-hilton-head', 'hilton-head-romantic-restaurants'],
+    posts: ['hilton-head-weather-month-by-month', '2026-best-places-to-stay-hilton-head', 'hilton-head-romantic-restaurants'],
     industries: ['vacation-rentals', 'restaurants'],
   },
   'hilton-head-fishing-guide': {
@@ -7845,15 +7845,15 @@ export const POST_RELATIONS: Record<string, PostRelation> = {
     industries: ['family-activities', 'restaurants'],
   },
   'hilton-head-2026-hurricane-forecast': {
-    posts: ['best-time-to-visit-hilton-head', 'hilton-head-2026-bridge-construction', '2026-best-places-to-stay-hilton-head'],
+    posts: ['hilton-head-weather-month-by-month', 'hilton-head-2026-bridge-construction', '2026-best-places-to-stay-hilton-head'],
     industries: ['vacation-rentals'],
   },
   'hilton-head-2026-bridge-construction': {
-    posts: ['hilton-head-2026-hurricane-forecast', 'best-time-to-visit-hilton-head', 'hilton-head-weekend-getaway'],
+    posts: ['hilton-head-2026-hurricane-forecast', 'hilton-head-trip-cost-2026-real-numbers', 'hilton-head-weekend-getaway'],
     industries: ['vacation-rentals'],
   },
   'hilton-head-weekend-getaway': {
-    posts: ['hilton-head-3-day-itinerary', 'best-time-to-visit-hilton-head', '2026-best-places-to-stay-hilton-head'],
+    posts: ['hilton-head-3-day-itinerary', 'hilton-head-trip-cost-2026-real-numbers', '2026-best-places-to-stay-hilton-head'],
     industries: ['restaurants', 'vacation-rentals'],
   },
   'hilton-head-dolphin-tours': {
@@ -7863,6 +7863,34 @@ export const POST_RELATIONS: Record<string, PostRelation> = {
   'hilton-head-kayaking-guide': {
     posts: ['hilton-head-dolphin-tours', 'hilton-head-fishing-guide', 'shelter-cove-guide'],
     industries: ['water-activities', 'family-activities'],
+  },
+  'best-pizza-hilton-head-2026': {
+    posts: ['hilton-head-restaurants-ranked-2026', 'hilton-head-romantic-restaurants', 'hilton-head-with-kids'],
+    industries: ['pizza', 'restaurants'],
+  },
+  'hilton-head-trip-cost-2026-real-numbers': {
+    posts: ['2026-best-places-to-stay-hilton-head', 'hilton-head-weekend-getaway', 'hilton-head-7-day-itinerary'],
+    industries: ['vacation-rentals'],
+  },
+  'last-call-july-hilton-head-villa-availability': {
+    posts: ['2026-best-places-to-stay-hilton-head', 'sea-pines-vs-palmetto-dunes-vs-shelter-cove', 'hilton-head-with-kids'],
+    industries: ['vacation-rentals'],
+  },
+  'sea-pines-vs-palmetto-dunes-vs-shelter-cove': {
+    posts: ['sea-pines-guide', 'palmetto-dunes-guide', 'shelter-cove-guide'],
+    industries: ['vacation-rentals'],
+  },
+  'hilton-head-golf-packages-course-tiers': {
+    posts: ['hilton-head-golf-courses-ranked', 'hilton-head-golf-trip', 'rbc-heritage-2026-travel-guide'],
+    industries: ['golf'],
+  },
+  'hilton-head-spring-break-heritage-week-avoid': {
+    posts: ['rbc-heritage-2026-travel-guide', 'hilton-head-with-kids', 'hilton-head-weather-month-by-month'],
+    industries: ['family-activities', 'vacation-rentals'],
+  },
+  'hilton-head-weather-month-by-month': {
+    posts: ['hilton-head-winter-guide', 'hilton-head-2026-hurricane-forecast', 'best-hilton-head-beaches'],
+    industries: ['water-activities'],
   },
 };
 

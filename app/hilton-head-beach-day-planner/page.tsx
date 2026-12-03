@@ -162,7 +162,7 @@ export default async function BeachDayPlannerPage({
         <div className="mt-12 max-w-[760px]">
           <h1 className="display text-[30px] leading-[1.1] text-ink md:text-[40px]">
             Pick a day. Get the{' '}
-            <span className="display-italic">best beach and the best hours</span>{' '}
+            <span className="display-italic">best Hilton Head beach and the best hours</span>{' '}
             for it.
           </h1>
 

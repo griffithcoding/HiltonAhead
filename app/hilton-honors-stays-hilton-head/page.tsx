@@ -218,6 +218,7 @@ export default function HiltonHonorsStaysHiltonHeadPage() {
             <AffiliateCard
               programId="hilton"
               placement="hilton-stays-hhi/hero"
+              headingLevel={2}
               headline="Browse Hilton stays on Hilton Head"
               description="See live rates and award nights across every Hilton-family property on Hilton Head and in Bluffton — Hilton Honors points eligible."
               cta="Browse Hilton on Hilton Head →"

@@ -260,9 +260,9 @@ export default async function NeighborhoodPage({
                   {`0${i + 1}`}
                 </span>
                 <div>
-                  <h4 className="display text-[20px] leading-[1.2] text-ink md:text-[22px]">
+                  <h3 className="display text-[20px] leading-[1.2] text-ink md:text-[22px]">
                     {prop.name}
-                  </h4>
+                  </h3>
                   <p className="mt-2 text-[13px] leading-[1.6] text-ink-soft">
                     {prop.note}
                   </p>

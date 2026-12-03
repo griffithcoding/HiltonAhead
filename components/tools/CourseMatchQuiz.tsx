@@ -120,9 +120,9 @@ export default function CourseMatchQuiz() {
     <section className="not-prose my-12 rounded-md border border-ocean-deep/20 bg-cream-deep/30 p-6 md:p-8">
       <header>
         <div className="eyebrow text-coral">Quiz · 30 seconds</div>
-        <h3 className="display mt-2 text-[24px] leading-[1.15] text-ink md:text-[28px]">
+        <h2 className="heading-plain display mt-2 text-[24px] leading-[1.15] text-ink md:text-[28px]">
           Find your three-course lineup.
-        </h3>
+        </h2>
         <p className="mt-2 max-w-[560px] text-[14px] leading-[1.6] text-ink-soft">
           Five answers. We rank the 12 Hilton Head + Bluffton courses for your
           group and budget.

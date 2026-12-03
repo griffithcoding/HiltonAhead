@@ -268,7 +268,7 @@ const octoberVillaWedding: Story = {
   articleSection: 'Weddings',
 
   title: {
-    plain: 'An October villa wedding,',
+    plain: 'An October villa wedding on Hilton Head,',
     italic: 'planned around the guests.',
   },
   hook:
