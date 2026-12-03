@@ -41,7 +41,7 @@ const seaPines: RentalAreaContent = {
   name: 'Sea Pines',
   seoTitle: 'Sea Pines Vacation Rentals: Villas & Homes',
   metaDescription:
-    'Browse curated Sea Pines vacation rentals on Hilton Head: oceanfront villas, walkable South Beach condos, and golf homes — with a live map, price bands, and local picks.',
+    'Browse curated Sea Pines vacation rentals on Hilton Head: oceanfront villas, walkable South Beach condos, and golf homes, with a live map and price bands.',
   h1: 'Sea Pines Vacation Rentals',
   heroImage: { src: photos.beachAerial.src, alt: 'Sea Pines oceanfront villas at golden hour' },
   // lat/lng from data/neighborhoods.ts sea-pines entry
@@ -101,7 +101,7 @@ const palmettoDunes: RentalAreaContent = {
   name: 'Palmetto Dunes',
   seoTitle: 'Palmetto Dunes Vacation Rentals: Villas & Condos',
   metaDescription:
-    'Curated Palmetto Dunes vacation rentals on Hilton Head: lagoon-view condos, oceanfront villas, three golf courses, and the free resort trolley — with a live map and price bands.',
+    'Curated Palmetto Dunes vacation rentals on Hilton Head: lagoon-view condos, oceanfront villas, and the free resort trolley, with a live map and price bands.',
   h1: 'Palmetto Dunes Vacation Rentals',
   heroImage: { src: photos.lagoonAerial.src, alt: 'Palmetto Dunes lagoon and villas' },
   // lat/lng from data/neighborhoods.ts palmetto-dunes entry

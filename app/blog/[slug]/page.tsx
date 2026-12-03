@@ -68,7 +68,8 @@ export async function generateMetadata({
       path: `/blog/${slug}`,
     });
   return generatePageMetadata({
-    title: post.title,
+    title: post.seoTitle ?? post.title,
+    ogTitle: post.title,
     description: post.description,
     path: `/blog/${post.slug}`,
     keywords: post.keywords,

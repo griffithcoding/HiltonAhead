@@ -374,7 +374,7 @@ export const industries: Industry[] = [
     name: 'Shopping & Boutiques',
     icon: '🛍️',
     tagline: 'Local boutiques, art galleries, and the island\'s best shopping corridors.',
-    seoTitle: 'Best Shopping on Hilton Head Island: Boutiques & Local Stores (2026)',
+    seoTitle: 'Hilton Head Shopping: Best Boutiques & Local Stores (2026)',
     metaDescription:
       'The best shopping on Hilton Head Island — local boutiques, art galleries, surf shops, and specialty stores across Coligny Plaza, Harbour Town, and Shelter Cove.',
     h1: 'Best Shopping on Hilton Head Island',
@@ -460,7 +460,7 @@ export const industries: Industry[] = [
     tagline: "Wood-fired Neapolitan to NY-style slices, ranked.",
     seoTitle: 'Best Pizza on Hilton Head Island & Bluffton (2026)',
     metaDescription:
-      "The 13 best pizza spots on Hilton Head Island and in Bluffton, ranked S to Skip. Wood-fired Neapolitan, NY-style, late-night, and the only Detroit-square pop-up.",
+      "Pizza on Hilton Head Island and in Bluffton: 13 local spots ranked S to Skip, from wood-fired Neapolitan and NY-style to the only Detroit-square pop-up.",
     h1: 'Best Pizza on Hilton Head Island & Bluffton',
     description:
       "Pizza on Hilton Head used to mean a flabby NY slice from a strip mall, but the last five years brought wood-fired Neapolitan, a Calabrian-Italian thin crust, and a Detroit-square pop-up. This is the working tier list — 13 spots ranked S to Skip — built from local-blog reviews, tripadvisor, and what we actually order on a Friday night.",
@@ -505,7 +505,7 @@ export const industries: Industry[] = [
     name: 'Transportation',
     icon: '🚐',
     tagline: 'Limos, taxis, bikes, golf carts, ferries — getting around the island.',
-    seoTitle: 'Hilton Head Transportation: Limos, Bikes, Golf Carts & More (2026)',
+    seoTitle: 'Hilton Head Transportation: Limos, Bikes & Golf Carts (2026)',
     metaDescription:
       'Hilton Head transportation directory — airport limos, local taxis, bike rentals with delivery, golf carts, water taxis to Daufuskie, and free seasonal trolleys.',
     h1: 'Transportation on Hilton Head Island',
@@ -553,9 +553,9 @@ export const industries: Industry[] = [
     name: 'Home Services',
     icon: '🏠',
     tagline: 'Property managers, cleaners, landscapers, and the rest of the trades.',
-    seoTitle: 'Hilton Head Home Services: Property Managers, Cleaning & Trades (2026)',
+    seoTitle: 'Hilton Head Home Services: Property Managers & Trades (2026)',
     metaDescription:
-      'Hilton Head Island home services directory: vacation rental property managers, turnover cleaning crews, lawn care, pest control, pool maintenance, and licensed handymen.',
+      'Hilton Head Island home services directory: vacation rental property managers, turnover cleaning crews, lawn care, pest control, pool care, and handymen.',
     h1: 'Hilton Head Home & Property Services',
     description:
       "Owning a second home on Hilton Head means managing a list of vendors — the property manager, the turnover cleaner, the lawn crew, the pest spray, the pool guy, the handyman who fixes everything else. This is our working list of the operators we recommend to clients: long-tenured locals, well-reviewed franchises, and a few specialty firms worth knowing.",
@@ -599,7 +599,7 @@ export const industries: Industry[] = [
       'Inshore fly, nearshore reef, and Gulf Stream offshore — the captains we send clients to.',
     seoTitle: 'Best Fishing Charters on Hilton Head Island (2026)',
     metaDescription:
-      "Hilton Head fishing charters ranked by a local. Inshore fly fishing for redfish, nearshore reefs for snapper, Gulf Stream offshore for marlin. 14 captains, S to Specialty.",
+      "Hilton Head fishing charters ranked by a local: inshore fly fishing for redfish, nearshore reefs for snapper, Gulf Stream offshore for marlin. 14 captains.",
     h1: 'Best Fishing Charters on Hilton Head Island',
     description:
       "Hilton Head's fishing charter scene runs from $375 half-day flats trips for redfish and trout to $3,000 Gulf Stream runs for marlin and tuna. The captain matters more than the boat — three of these guys have been guiding Calibogue Sound for 30+ years.",
@@ -752,7 +752,7 @@ export const industries: Industry[] = [
     tagline: 'Buying, selling, and investing in Hilton Head Island property.',
     seoTitle: 'Best Real Estate Agents on Hilton Head Island, SC (2026)',
     metaDescription:
-      'Top real estate agents on Hilton Head Island for buying, selling, and vacation rental investment. Specialists in Sea Pines, Palmetto Dunes, and island-wide properties.',
+      'Top real estate agents on Hilton Head Island for buying, selling, and vacation rental investment, with specialists in Sea Pines and Palmetto Dunes.',
     h1: 'Best Real Estate Agents on Hilton Head Island',
     description:
       "Hilton Head Island's real estate market moves differently than the mainland — HOA structures, gate-access communities, resort overlay rules, and vacation rental licensing vary street by street. These are the agents and firms we refer clients to when a vacation turns into a serious conversation about buying property on the island.",

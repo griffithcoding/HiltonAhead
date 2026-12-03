@@ -22,7 +22,7 @@ const PATH = '/hilton-head-tides';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Hilton Head Tides: 7-Day Tide Chart',
   description:
-    'Live Hilton Head Island tide chart — high and low tide times for the next 7 days from NOAA, plus when to hit the beach, find shells, and book dolphin tours around the tide.',
+    'Live Hilton Head Island tide chart: high and low tide times for the next 7 days from NOAA, plus when to hit the beach, find shells, and book dolphin tours.',
   path: PATH,
   keywords: [
     'hilton head tides',

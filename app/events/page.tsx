@@ -22,7 +22,7 @@ import { events2027 } from '@/data/events2027';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Hilton Head Events 2026: The Local Calendar',
   description:
-    "A local's calendar of Hilton Head Island events for 2026. RBC Heritage, Wine & Food Festival, Concours d'Elegance, holiday lights, and the recurring weekly programs.",
+    "A local's calendar of Hilton Head Island events for 2026: RBC Heritage, Wine & Food Festival, Concours d'Elegance, holiday lights, and weekly programs.",
   path: '/events',
   keywords: [
     'Hilton Head events 2026',

@@ -11,7 +11,7 @@ import { brand } from '@/data/brand';
 export const metadata: Metadata = generatePageMetadata({
   title: `List Your Hilton Head Business on ${brand.name}`,
   description:
-    'Get your restaurant, villa company, charter, or local service in front of active Hilton Head trip planners. Three tiers — from a verified listing to full editorial placement. 14-day free trial on self-serve plans.',
+    'Get your restaurant, villa company, charter, or local service in front of Hilton Head trip planners. Three tiers, from verified listing to editorial placement.',
   path: '/local/get-featured',
   keywords: [
     'advertise hilton head business',

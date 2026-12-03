@@ -17,7 +17,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = generatePageMetadata({
   title: 'Local Guide: Hilton Head Island Travel Tips for 2026',
   description:
-    'Local guides to Hilton Head neighborhoods, restaurants, golf, beaches, and 2026 travel tips. Ranked tier lists and honest reviews from someone who actually lives here.',
+    'Local guides to Hilton Head neighborhoods, restaurants, golf, and beaches. Ranked tier lists and honest reviews from someone who actually lives here.',
   path: '/blog',
   keywords: [
     'Hilton Head travel guide',

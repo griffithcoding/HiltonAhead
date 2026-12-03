@@ -5,7 +5,7 @@ import { generatePageMetadata, getBreadcrumbSchema } from '@/app/lib/metadata';
 import { brand } from '@/data/brand';
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Plan a Hilton Head Wedding — local-vetted venue + vendor matchmaking',
+  title: 'Plan a Hilton Head Wedding: Local Venue & Vendor Matchmaking',
   description:
     'Planning a Hilton Head Island wedding? One inquiry, three curated venue + vendor introductions. We know who delivers and who doesn’t. No spam.',
   path: '/hilton-head-wedding-inquiry',

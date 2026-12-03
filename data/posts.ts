@@ -134,6 +134,11 @@ export function flattenBlocks(blocks: PostBlock[]): PostBlock[] {
 export type Post = {
   slug: string;
   title: string;
+  /**
+   * Shorter title for the `<title>` tag, used when `title` (the on-page
+   * headline) runs past the ~60 characters a search result shows.
+   */
+  seoTitle?: string;
   excerpt: string;
   description: string;
   category:
@@ -182,6 +187,7 @@ const post2026Stays: Post = {
   slug: '2026-best-places-to-stay-hilton-head',
   title:
     "2026's Most Exciting Places to Stay on Hilton Head. Ranked by a Local",
+  seoTitle: '2026 Best Places to Stay on Hilton Head, Ranked by a Local',
   excerpt:
     "The newly-renovated resorts, the villa buildings locals actually book, and the one property you should avoid in 2026. An insider's ranking.",
   description:
@@ -1069,6 +1075,7 @@ const postThingsToDoRanked: Post = {
 const postSeaPines: Post = {
   slug: 'sea-pines-guide',
   title: "The Sea Pines Guide: Villas, Bike Paths, and the Best Sunsets",
+  seoTitle: 'Sea Pines Guide: Villas, Bike Paths, and the Best Sunsets',
   excerpt:
     "Sea Pines is the largest and most famous neighborhood on Hilton Head. Here's how to pick the right pocket of it for your trip.",
   description:
@@ -1739,6 +1746,7 @@ const postShelterCove: Post = {
 const postGolfTrip: Post = {
   slug: 'hilton-head-golf-trip',
   title: "Planning a Hilton Head Golf Trip: Tee Times, Lodging, Logistics",
+  seoTitle: 'Hilton Head Golf Trip: Tee Times, Lodging & Logistics',
   excerpt:
     "Four-guy golf trips, ten-guy corporate outings, once-in-a-lifetime Harbour Town pilgrimages. Here's how to book each one.",
   description:
@@ -2282,10 +2290,11 @@ const postHurricaneForecast2026: Post = {
   slug: 'hilton-head-2026-hurricane-forecast',
   title:
     "The 2026 Hurricane Forecast: Why This Is a Smart Year to Book Hilton Head",
+  seoTitle: '2026 Hurricane Forecast: A Smart Year to Book Hilton Head',
   excerpt:
     "Below-average season expected. Colorado State and Tropical Storm Risk both call for fewer storms than the 30-year norm thanks to a strong El Niño. Here's how to read it, and how to book around it.",
   description:
-    "The 2026 Atlantic hurricane forecast is below-average. CSU and TSR call for ~75% of normal activity. What that means for booking Hilton Head Aug-Oct, and the four logistics every visitor should plan for anyway.",
+    "What the 2026 Atlantic hurricane forecast means for a Hilton Head trip: below-average, with CSU and TSR calling for ~75% of normal activity August to October.",
   category: 'Planning',
   readTime: '8 min',
   publishedAt: '2026-04-30',
@@ -2472,10 +2481,11 @@ const postBridge2026Debunker: Post = {
   slug: 'hilton-head-2026-bridge-construction',
   title:
     "Will the US 278 Bridge Project Affect Your 2026 Hilton Head Trip? No.",
+  seoTitle: 'Will the US 278 Bridge Project Affect Your Hilton Head Trip?',
   excerpt:
     "The Mackay Creek bridge replacement is real, the funding gap is real, but construction won't start until 2028. Here's what's actually happening in 2026, and the one logistics note worth knowing.",
   description:
-    "The US 278 / William Hilton Parkway bridge replacement is in design phase only. No construction in 2026. Current geotech work is barge-based, zero traffic impact. Full breakdown of the project status.",
+    "Hilton Head's US 278 bridge replacement is in design phase only: no construction in 2026 and zero traffic impact on your trip. Full project status breakdown.",
   category: 'Planning',
   readTime: '6 min',
   publishedAt: '2026-04-30',
@@ -3638,6 +3648,7 @@ const post7DayItinerary: Post = {
 const postHHvsMyrtleBeach: Post = {
   slug: 'hilton-head-vs-myrtle-beach',
   title: "Hilton Head vs Myrtle Beach: Which South Carolina Coast Is Right for You",
+  seoTitle: 'Hilton Head vs Myrtle Beach: Which SC Coast Is Right for You',
   excerpt:
     "Both sit on the South Carolina coast. They could not be more different. A local-side breakdown of who each one is actually for.",
   description:
@@ -3841,6 +3852,7 @@ const postHHvsMyrtleBeach: Post = {
 const postSeaPinesVsPalmettoDunes: Post = {
   slug: 'sea-pines-vs-palmetto-dunes',
   title: "Sea Pines vs Palmetto Dunes: Which Hilton Head Neighborhood Is Right for You",
+  seoTitle: 'Sea Pines vs Palmetto Dunes: Which Neighborhood Fits You',
   excerpt:
     "The two biggest gated plantations on Hilton Head. Same price point, completely different trip. Here is who each one is actually for.",
   description:
@@ -4445,6 +4457,7 @@ const postGolfCoursesRanked: Post = {
 const postRomanticRestaurants: Post = {
   slug: 'hilton-head-romantic-restaurants',
   title: "The Best Hilton Head Restaurants for a Honeymoon, Anniversary, or Proposal",
+  seoTitle: 'Best Hilton Head Restaurants for a Honeymoon or Anniversary',
   excerpt:
     "Where to book the big dinner. Romantic restaurants on Hilton Head and in Bluffton, sorted by occasion and booked by a local.",
   description:
@@ -4967,10 +4980,11 @@ const postWinterGuide: Post = {
 const postFishingGuide: Post = {
   slug: 'hilton-head-fishing-guide',
   title: 'Hilton Head Fishing Guide: Inshore, Offshore & Charters in 2026',
+  seoTitle: 'Hilton Head Fishing Guide: Inshore, Offshore & Charters',
   excerpt:
     'Bull redfish in October, mahi offshore in July, sharks all summer. A local breakdown of what to fish, when, how to book a charter, and what it costs.',
   description:
-    'The complete guide to fishing on Hilton Head Island: inshore redfish and trout, offshore mahi and tuna, shark fishing season, best charter operators, prices, and tips from people who live here.',
+    'The complete guide to fishing on Hilton Head Island: inshore redfish and trout, offshore mahi and tuna, shark season, the best charter operators, and prices.',
   category: 'Activities',
   readTime: '10 min',
   publishedAt: '2026-04-24',
@@ -5187,7 +5201,7 @@ const postDogFriendly: Post = {
   excerpt:
     'Yes, you can bring your dog — but the rules vary by season and most visitors get them wrong. Here\'s the honest guide: beach hours, dog parks, pet-friendly villas, and where to eat with your dog.',
   description:
-    'Everything you need to know about bringing your dog to Hilton Head Island: seasonal beach rules, off-leash parks, pet-friendly restaurants and villas, and tips from people who live here year-round.',
+    'Bringing your dog to Hilton Head Island: seasonal beach rules, off-leash parks, pet-friendly restaurants and villas, and tips from year-round residents.',
   category: 'Activities',
   readTime: '8 min',
   publishedAt: '2026-04-24',
@@ -5405,10 +5419,11 @@ const postDogFriendly: Post = {
 const postWeekendGetaway: Post = {
   slug: 'hilton-head-weekend-getaway',
   title: 'The Perfect Hilton Head Weekend Getaway: Charlotte, Atlanta & Savannah',
+  seoTitle: 'Hilton Head Weekend Getaway: Charlotte, Atlanta & Savannah',
   excerpt:
     'Four hours from Charlotte, four hours from Atlanta, 45 minutes from Savannah. Here\'s the exact route, a 2-night and 3-night itinerary, and what to do with the time you have.',
   description:
-    'Planning a weekend trip to Hilton Head from Charlotte, Atlanta, or Savannah? Drive times, exact routes, 2-night and 3-night itineraries, where to stay, and what to eat. A local\'s guide for the drive market.',
+    'Planning a weekend trip to Hilton Head from Charlotte, Atlanta, or Savannah? Drive times, routes, 2-night and 3-night itineraries, where to stay and eat.',
   category: 'Planning',
   readTime: '9 min',
   publishedAt: '2026-04-24',
@@ -5631,7 +5646,7 @@ const postDolphinTours: Post = {
   excerpt:
     "Calibogue Sound is one of the most reliable dolphin-watching spots on the East Coast. Here's which tour to book, when to go, and the one quirky behavior locals know that visitors miss.",
   description:
-    "Hilton Head dolphin tours, ranked: catamaran cruises, zodiac speedboats, sunset trips, and kayak encounters. Prices, operators, best times of year, and tips for spotting dolphins from a local.",
+    "Hilton Head dolphin tours, ranked: catamaran cruises, zodiac speedboats, sunset trips, and kayak encounters. Prices, operators, and the best times of year.",
   category: 'Activities',
   readTime: '8 min',
   publishedAt: '2026-04-25',
@@ -5880,10 +5895,11 @@ const postDolphinTours: Post = {
 const postKayakingGuide: Post = {
   slug: 'hilton-head-kayaking-guide',
   title: 'Hilton Head Kayaking Guide: Where to Paddle, Bioluminescence Tours & Operators',
+  seoTitle: 'Hilton Head Kayaking Guide: Routes, Bioluminescence & Tours',
   excerpt:
     "Calibogue Sound at sunrise, the Sea Pines lagoon system in the morning, bioluminescent paddle tours in summer. A local breakdown of every kayak option on the island.",
   description:
-    "The complete guide to kayaking on Hilton Head Island: best paddle routes (Broad Creek, Sea Pines lagoons, Calibogue Sound), bioluminescence kayaking in summer, tour operators, prices, and a tour-vs-rental decision guide.",
+    "The complete guide to kayaking on Hilton Head Island: the best paddle routes, summer bioluminescence tours, operators, prices, and a tour-vs-rental guide.",
   category: 'Activities',
   readTime: '8 min',
   publishedAt: '2026-04-25',
@@ -6143,10 +6159,11 @@ const postBestPizza: Post = {
   slug: 'best-pizza-hilton-head-2026',
   title:
     'The Best Pizza on Hilton Head Island & Bluffton: Ranked S to Skip',
+  seoTitle: 'Best Pizza on Hilton Head & Bluffton: Ranked S to Skip',
   excerpt:
     "Wood-fired Neapolitan, NY-style slices, late-night takeout, and the only Detroit-square pop-up on the island. 13 spots ranked by a local.",
   description:
-    "The 13 best pizza spots on Hilton Head Island and in Bluffton, ranked S to Skip. Wood-fired Neapolitan, NY-style, late-night, Detroit-square, and the takeout standards.",
+    "The 13 best pizza spots on Hilton Head Island and in Bluffton, ranked S to Skip: wood-fired Neapolitan, NY-style, late-night slices, and Detroit-square.",
   category: 'Dining',
   readTime: '6 min',
   publishedAt: '2026-04-26',
@@ -6356,6 +6373,7 @@ const postBestPizza: Post = {
 const postTripCost2026: Post = {
   slug: 'hilton-head-trip-cost-2026-real-numbers',
   title: 'What a Hilton Head Trip Actually Costs in 2026 (Real Numbers)',
+  seoTitle: 'What a Hilton Head Trip Costs in 2026 (Real Numbers)',
   excerpt:
     'Four real Hilton Head 2026 trip budgets: couples weekend, family week, golf trip, and snowbird month. Actual villa, golf, food, and bridge numbers.',
   description:
@@ -6614,6 +6632,7 @@ const postTripCost2026: Post = {
 const postLastCallJuly: Post = {
   slug: 'last-call-july-hilton-head-villa-availability',
   title: "Last-Call July 2026: What's Left for Hilton Head Villa Availability",
+  seoTitle: 'Last-Call July 2026: Hilton Head Villa Availability',
   excerpt:
     "Updated weekly: the Hilton Head villas still open for July 2026, by neighborhood. Real inventory honesty, real prices, and the weeks to pivot to.",
   description:
@@ -6993,6 +7012,7 @@ const postThreeWayCompare: Post = {
 const postGolfTiers: Post = {
   slug: 'hilton-head-golf-packages-course-tiers',
   title: "Hilton Head Golf Packages: Which Course Tier Is Right for Your Group",
+  seoTitle: 'Hilton Head Golf Packages: Which Course Tier Fits Your Group',
   excerpt:
     "Real golf-package math by tier. Harbour Town at the top, the workhorse mid-tier rounds, and the smart fourth-round picks that punch above price.",
   description:
@@ -7695,6 +7715,16 @@ export const posts: Post[] = [
   postSpringBreakHeritage,
   postWeatherMonthByMonth,
 ].sort((a, b) => a.featuredOrder - b.featuredOrder);
+
+/**
+ * Path to link to for a post slug. The best-time guide moved out of /blog to
+ * its own page and the old URL redirects, so links must use the new path.
+ */
+export function getPostPath(slug: string): string {
+  return slug === 'best-time-to-visit-hilton-head'
+    ? '/best-time-to-visit-hilton-head'
+    : `/blog/${slug}`;
+}
 
 export function getPostBySlug(slug: string): Post | undefined {
   return posts.find((p) => p.slug === slug);

@@ -21,7 +21,7 @@ const PATH = '/best-time-to-visit-hilton-head';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Best Time to Visit Hilton Head: Month-by-Month Guide (2026)',
   description:
-    "The best time to visit Hilton Head is mid-October — 73°F water, empty beaches, lodging 30-40% off summer peak. Rank all 12 months by what matters to you and read the honest season-by-season breakdown.",
+    "The best time to visit Hilton Head is mid-October: 73°F water, empty beaches, lodging 30-40% off summer peak. Rank all 12 months by what matters to you.",
   path: PATH,
   keywords: [
     'best time to visit hilton head',

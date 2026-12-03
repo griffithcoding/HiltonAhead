@@ -14,9 +14,9 @@ import {
 } from '@/app/lib/metadata';
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Contact Hilton Ahead Travel',
+  title: 'Contact Hilton Ahead: Hilton Head Island Travel Guide',
   description:
-    'Get in touch with Hilton Ahead. Based on Hilton Head Island, SC. We respond within one business day.',
+    'Get in touch with Hilton Ahead, the independent travel guide based on Hilton Head Island, SC. Send a question or a tip; we respond within one business day.',
   path: '/contact',
   keywords: [
     'contact Hilton Ahead',

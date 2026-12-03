@@ -15,9 +15,29 @@ import {
   getBreadcrumbSchema,
   getFaqSchema,
 } from '@/app/lib/metadata';
-import { months, getMonthBySlug } from '@/data/months';
+import { months, getMonthBySlug, type MonthData } from '@/data/months';
 
 export const revalidate = 3600;
+
+/** Search results cut a meta description off at roughly this length. */
+const DESCRIPTION_MAX_LENGTH = 160;
+
+/**
+ * Crowd notes vary a lot in length from month to month, so the closing
+ * line is only added when the whole description still fits.
+ */
+function buildMonthDescription(m: MonthData): string {
+  const crowds = m.crowdLevel.charAt(0).toLowerCase() + m.crowdLevel.slice(1);
+  const lead = `Hilton Head Island weather in ${m.name}: ${m.avgHigh}°F days, ${m.avgLow}°F nights, ${m.waterTemp}°F ocean water. Crowds: ${crowds}.`;
+  const closers = [
+    " Rates, what's open, packing tips & local advice.",
+    " Rates, what's open and packing tips.",
+  ];
+  const closer = closers.find(
+    (c) => lead.length + c.length <= DESCRIPTION_MAX_LENGTH,
+  );
+  return lead + (closer ?? '');
+}
 
 type Params = { month: string };
 
@@ -41,7 +61,7 @@ export async function generateMetadata({
 
   return generatePageMetadata({
     title: `Hilton Head Weather in ${m.name}`,
-    description: `Hilton Head Island weather in ${m.name}: ${m.avgHigh}°F days, ${m.avgLow}°F nights, ${m.waterTemp}°F ocean water, ${m.crowdLevel} crowds. Rates, what's open, packing tips & local advice.`,
+    description: buildMonthDescription(m),
     path: `/hilton-head-weather/${m.slug}`,
     keywords: [
       `Hilton Head weather ${m.name}`,

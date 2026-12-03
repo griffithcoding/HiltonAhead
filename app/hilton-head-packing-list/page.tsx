@@ -23,7 +23,7 @@ const PAGE_URL = `${brand.url}${PATH}`;
 export const metadata: Metadata = generatePageMetadata({
   title: 'Hilton Head Packing List: 10 Mistakes First-Timers Make',
   description:
-    "The 10 things first-time Hilton Head visitors get wrong — and what to bring instead. Written by an island local. Wind-rated umbrella, wide-tire beach cart, reef-safe sunscreen, and seven more.",
+    "The 10 things first-time Hilton Head visitors get wrong, and what to bring instead: wind-rated umbrella, wide-tire beach cart, reef-safe sunscreen, and more.",
   path: PATH,
   keywords: [
     'Hilton Head packing list',

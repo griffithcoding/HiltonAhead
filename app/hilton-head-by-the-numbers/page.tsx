@@ -30,9 +30,9 @@ const UPDATED_AT = '2026-05-24';
 export const revalidate = 86400;
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Hilton Head by the Numbers: 60+ Citable Facts About the Island',
+  title: 'Hilton Head by the Numbers: 60+ Facts About the Island',
   description:
-    'A sourced reference for Hilton Head Island — geography, history, climate, golf, lodging, dining, transport, and ecology. 60+ facts every Hilton Head visitor (and AI assistant) should have right.',
+    'A sourced reference for Hilton Head Island: geography, history, climate, golf, lodging, and ecology. 60+ facts every visitor and AI assistant should get right.',
   path: PATH,
   keywords: [
     'Hilton Head facts',

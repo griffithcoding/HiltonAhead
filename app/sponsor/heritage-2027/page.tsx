@@ -17,7 +17,7 @@ import {
 export const metadata: Metadata = generatePageMetadata({
   title: '2027 RBC Heritage Partner SKU — Hilton Ahead',
   description:
-    'A category-exclusive sponsor SKU tied to the 2027 RBC Heritage. $5,000 · 4 slots · April 2027. Featured in the free Heritage Kit, the guide page, and the Heritage-week newsletter.',
+    'A category-exclusive sponsorship tied to the 2027 RBC Heritage: $5,000, 4 slots, April 2027. Featured in the free Heritage Kit and the Heritage-week newsletter.',
   path: '/sponsor/heritage-2027',
   keywords: [
     'RBC Heritage 2027 sponsor',

@@ -19,9 +19,9 @@ import {
 } from '@/data/southwestToHiltonHead';
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Flying Southwest to Hilton Head (via Savannah/SAV) — 2026 Guide',
+  title: 'Flying Southwest Airlines to Hilton Head via Savannah (SAV)',
   description:
-    'How to fly Southwest Airlines to Hilton Head Island: SAV is the gateway (45 minutes from the island), two free checked bags, no change fees, and how to use Rapid Rewards points for an award flight.',
+    'How to fly Southwest Airlines to Hilton Head Island: Savannah (SAV) is the gateway, 45 minutes from the island. Bag fees, change rules, and Rapid Rewards tips.',
   path: '/southwest-airlines-to-hilton-head',
   keywords: [
     'Southwest to Hilton Head',

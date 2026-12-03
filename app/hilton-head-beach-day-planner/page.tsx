@@ -27,9 +27,9 @@ const HHI_TZ = 'America/New_York';
 
 export const metadata: Metadata = generatePageMetadata({
   title:
-    'Hilton Head Beach Day Planner — Best Beach + Best Hours for Your Trip',
+    'Hilton Head Beach Day Planner: Best Beach & Best Hours',
   description:
-    'Pick any date and get a custom Hilton Head beach plan: the best beach and hours for that day, live tides, sun and golden-hour times, the weather, and tide-keyed activities. Free, no signup.',
+    'Pick any date and get a custom Hilton Head beach plan: the best beach and hours for that day, live tides, golden-hour times, and weather. Free, no signup.',
   path: PATH,
   keywords: [
     'hilton head beach day planner',

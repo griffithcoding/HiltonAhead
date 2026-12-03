@@ -34,7 +34,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || brand.url;
 export const metadata: Metadata = generatePageMetadata({
   title: 'Hilton Head Events 2027: Festivals, 5Ks, Parades & More',
   description:
-    'Hilton Head event dates for 2027: RBC Heritage, Wine & Food Festival, St. Patrick’s parade, Gullah Celebration, 5Ks, art shows and Restaurant Week. Updated as dates post.',
+    'Hilton Head event dates for 2027: RBC Heritage, Wine & Food Festival, St. Patrick’s parade, Gullah Celebration and Restaurant Week. Updated as dates post.',
   path: PATH,
   keywords: [
     'Hilton Head events 2027',

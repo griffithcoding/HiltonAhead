@@ -5,7 +5,7 @@ import { generatePageMetadata } from '@/app/lib/metadata';
 import { brand } from '@/data/brand';
 
 export const metadata: Metadata = generatePageMetadata({
-  title: `Advertise on ${brand.name} — display ads for Hilton Head operators`,
+  title: `Advertise on ${brand.name}: Reach Hilton Head Trip Planners`,
   description:
     'Reach travelers actively planning a Hilton Head trip. Self-serve display ad slots, monthly billing, full impression and click reporting. From $249/mo.',
   path: '/advertise',

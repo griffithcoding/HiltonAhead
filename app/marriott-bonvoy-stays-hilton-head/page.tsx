@@ -26,9 +26,9 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || brand.url;
 // ───────────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'The Marriott Bonvoy Map of Hilton Head — 7 Properties, Honestly Ranked',
+  title: 'Marriott Bonvoy Hotels on Hilton Head: 7 Properties, Ranked',
   description:
-    'A local-insider breakdown of every Marriott Bonvoy property on Hilton Head Island — six MVC villas plus the Westin. Cash vs points tradeoffs, neighborhood honesty, best-for picks.',
+    'Every Marriott Bonvoy property on Hilton Head Island, ranked by a local: six MVC villas plus the Westin. Cash vs points tradeoffs and best-for picks.',
   path: PATH,
   keywords: [
     'Marriott Hilton Head',

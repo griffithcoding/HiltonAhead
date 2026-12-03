@@ -12,7 +12,7 @@ import {
 export const metadata: Metadata = generatePageMetadata({
   title: 'Press & Media — Hilton Ahead Travel Co.',
   description:
-    'Hilton Ahead in the press. Editor inquiries, source requests, and partnership opportunities welcome.',
+    'Hilton Ahead press and media: a local Hilton Head Island source for editors and reporters. Source requests, interviews, and partnership inquiries welcome.',
   path: '/press',
   keywords: [
     'Hilton Ahead press',

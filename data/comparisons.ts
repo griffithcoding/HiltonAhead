@@ -465,7 +465,7 @@ export const COMPARISONS: ReadonlyArray<Comparison> = [
     slug: 'sea-pines-vs-palmetto-dunes',
     metaTitle: 'Sea Pines vs Palmetto Dunes: Honest 2026 Comparison',
     metaDescription:
-      'Sea Pines vs Palmetto Dunes — the two largest gated communities on Hilton Head, compared by a local. Beach access, golf, dining, gate fees, and which fits which trip.',
+      'Sea Pines vs Palmetto Dunes: the two largest gated communities on Hilton Head, compared by a local. Beach access, golf, dining, gate fees, and who each fits.',
     h1Plain: 'Sea Pines',
     h1Italic: 'vs. Palmetto Dunes.',
     h1: 'Sea Pines vs. Palmetto Dunes',

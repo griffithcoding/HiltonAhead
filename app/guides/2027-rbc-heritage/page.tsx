@@ -16,7 +16,7 @@ import {
 export const metadata: Metadata = generatePageMetadata({
   title: 'The 2027 RBC Heritage Survival Kit (Free) — Hilton Ahead',
   description:
-    'A local-built planning kit for the 2027 RBC Heritage tournament at Harbour Town. Tickets, hospitality, parking, dinner reservations, lodging strategy. Free, dropped to your inbox in February 2027.',
+    'A local-built planning kit for the 2027 RBC Heritage at Harbour Town: tickets, hospitality, parking, dinner reservations, lodging. Free, by email in February.',
   path: '/guides/2027-rbc-heritage',
   keywords: [
     'RBC Heritage 2027',

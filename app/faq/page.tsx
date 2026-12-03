@@ -19,11 +19,11 @@ const FAQ_PATH = '/faq';
 export const metadata: Metadata = generatePageMetadata({
   title: tripPlanningEnabled
     ? 'Hilton Head Travel FAQ — Pricing, Timing, Lodging, Golf'
-    : 'Hilton Head Travel FAQ — Timing, Lodging, Golf, Getting Around',
+    : 'Hilton Head FAQ: Timing, Lodging, Golf & Getting Around',
   description:
   tripPlanningEnabled
-    ? 'Direct answers to the questions travelers ask before booking a Hilton Head trip. Pricing, booking windows, neighborhood differences, golf access, family travel, and how Hilton Ahead works.'
-    : 'Direct answers to the questions travelers ask before booking a Hilton Head trip. Booking windows, neighborhood differences, golf access, family travel, and how Hilton Ahead works.',
+    ? 'Direct answers to the questions travelers ask before booking a Hilton Head trip: pricing, booking windows, neighborhoods, golf access, and family travel.'
+    : 'Direct answers to the questions travelers ask before booking a Hilton Head trip: booking windows, neighborhoods, golf access, family travel, and getting around.',
   path: FAQ_PATH,
   keywords: [
     'Hilton Head FAQ',
