@@ -27,8 +27,15 @@ interface PageMetadataOptions {
   noindex?: boolean
 }
 
-const DEFAULT_OG_IMAGE = `${siteUrl}/opengraph-image`
-const DEFAULT_OG_ALT = 'Hilton Ahead — independent Hilton Head Island travel guide, written by a local'
+/** Site-wide share image. Also the fallback `image` for Article JSON-LD. */
+export const DEFAULT_OG_IMAGE = `${siteUrl}/opengraph-image`
+
+/** Absolute URL of a blog post's own share card (app/blog/[slug]/opengraph-image.tsx). */
+export function getBlogShareImageUrl(slug: string): string {
+  return `${siteUrl}/blog/${slug}/opengraph-image`
+}
+
+const DEFAULT_OG_ALT ='Hilton Ahead — independent Hilton Head Island travel guide, written by a local'
 
 /** Google cuts a search-result title off at roughly this many characters. */
 const TITLE_MAX_LENGTH = 60
@@ -181,6 +188,12 @@ export function getBlogPostingSchema(post: {
     description: post.description,
     datePublished: post.publishedAt,
     dateModified: post.updatedAt || post.publishedAt,
+    image: {
+      '@type': 'ImageObject',
+      url: getBlogShareImageUrl(post.slug),
+      width: 1200,
+      height: 630,
+    },
     author: { '@type': 'Organization', name: post.author, url: siteUrl },
     publisher: {
       '@type': 'Organization',
@@ -420,15 +433,12 @@ export function getStoryArticleSchema(story: {
     description: story.description,
     datePublished: story.publishedAt,
     dateModified: story.updatedAt || story.publishedAt,
-    ...(story.imageUrl
-      ? {
-          image: {
-            '@type': 'ImageObject',
-            url: story.imageUrl,
-            ...(story.imageAlt ? { caption: story.imageAlt } : {}),
-          },
-        }
-      : {}),
+    // Articles without their own image fall back to the site-wide share image.
+    image: {
+      '@type': 'ImageObject',
+      url: story.imageUrl || DEFAULT_OG_IMAGE,
+      ...(story.imageUrl && story.imageAlt ? { caption: story.imageAlt } : {}),
+    },
     author: { '@type': 'Organization', name: brand.name, url: siteUrl },
     publisher: {
       '@type': 'Organization',

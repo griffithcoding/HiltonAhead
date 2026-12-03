@@ -85,9 +85,10 @@ export default function SouthwestToHiltonHeadPage() {
               , about <strong>{SOUTHWEST_HHI.driveMinutesToHhi} minutes</strong>{' '}
               and {SOUTHWEST_HHI.driveMilesToHhi} miles from the island. As of{' '}
               {SOUTHWEST_POLICY.checkedOn}, a carry-on is free on every fare,
-              checked bags cost {bagFees} each way on most fares, and no fare
-              carries a cancellation fee. Booking on points? You can top up
-              Rapid Rewards if you&rsquo;re short for the award.
+              checked bags cost {bagFees}{' '}
+              each way on most fares, and no fare carries a cancellation fee.
+              Booking on points? You can top up Rapid Rewards if you&rsquo;re
+              short for the award.
             </p>
           </aside>
 

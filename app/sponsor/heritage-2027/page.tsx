@@ -331,8 +331,11 @@ export default function HeritageSponsorPage() {
                 away.
               </h2>
               <p className="mt-5 max-w-[560px] text-[15px] leading-[1.7] text-ink-soft md:text-[16px]">
-                We pitch this once. {heritageSlots.filter((s) => s.status === 'open').length} of {heritageSlots.length} slots are open.
-                We&rsquo;ll close the window when the kit ships, no exceptions.
+                We pitch this once.{' '}
+                {heritageSlots.filter((s) => s.status === 'open').length} of{' '}
+                {heritageSlots.length}{' '}
+                slots are open. We&rsquo;ll close the window when the kit
+                ships, no exceptions.
               </p>
             </div>
             <div className="flex flex-col gap-3 self-start md:self-center">

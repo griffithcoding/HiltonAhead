@@ -1,11 +1,10 @@
 import type { MetadataRoute } from 'next'
 import { brand } from '@/data/brand'
-import { services } from '@/data/services'
 import { posts } from '@/data/posts'
 import { neighborhoods } from '@/data/neighborhoods'
 import { tripTypes } from '@/data/tripTypes'
 import { stories } from '@/data/stories'
-import { months } from '@/data/months'
+import { months, MONTHS_UPDATED_AT } from '@/data/months'
 import { industries } from '@/data/localBusinesses'
 import { COMPARISONS } from '@/data/comparisons'
 import { itineraryPacks } from '@/data/itineraryPacks'
@@ -21,61 +20,80 @@ type ChangeFrequency = NonNullable<MetadataRoute.Sitemap[number]['changeFrequenc
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || brand.url
 
+/**
+ * About `lastModified`: search engines only trust lastmod when it tracks real
+ * changes, so nothing in this file uses the build time (that stamped every
+ * URL as "changed" on every deploy). Each date is the day the page last
+ * changed in a way a reader or crawler would notice: copy, links, or
+ * structured data. Bump the date when you make such a change.
+ */
 const STATIC_ROUTES: ReadonlyArray<{
   path: string
   changeFrequency: ChangeFrequency
   priority: number
+  lastModified: string
 }> = [
-  { path: '/', changeFrequency: 'weekly', priority: 1.0 },
-  { path: '/services', changeFrequency: 'monthly', priority: 0.9 },
-  { path: '/about', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/faq', changeFrequency: 'monthly', priority: 0.85 },
-  { path: '/itinerary', changeFrequency: 'monthly', priority: 0.9 },
-  { path: '/contact', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/cost-of-hilton-head-trip', changeFrequency: 'monthly', priority: 0.9 },
-  { path: '/southwest-airlines-to-hilton-head', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/hilton-head-by-the-numbers', changeFrequency: 'monthly', priority: 0.95 },
-  { path: '/marriott-bonvoy-stays-hilton-head', changeFrequency: 'monthly', priority: 0.85 },
-  { path: '/hilton-honors-stays-hilton-head', changeFrequency: 'monthly', priority: 0.85 },
-  { path: '/blog', changeFrequency: 'weekly', priority: 0.8 },
-  { path: '/stories', changeFrequency: 'monthly', priority: 0.85 },
-  { path: '/events', changeFrequency: 'weekly', priority: 0.85 },
-  { path: '/hilton-head-weather', changeFrequency: 'monthly', priority: 0.85 },
-  { path: '/hilton-head-tides', changeFrequency: 'weekly', priority: 0.9 },
-  { path: '/hilton-head-beach-day-planner', changeFrequency: 'weekly', priority: 0.9 },
-  { path: '/hilton-head-tee-times', changeFrequency: 'weekly', priority: 0.9 },
-  { path: '/hilton-head-golf-courses', changeFrequency: 'monthly', priority: 0.9 },
-  { path: '/hilton-head-stay-and-play', changeFrequency: 'monthly', priority: 0.9 },
-  { path: '/hilton-head-hurricane-season', changeFrequency: 'monthly', priority: 0.85 },
-  { path: '/best-time-to-visit-hilton-head', changeFrequency: 'monthly', priority: 0.92 },
-  { path: '/partners', changeFrequency: 'monthly', priority: 0.7 },
-  { path: '/sponsorships', changeFrequency: 'monthly', priority: 0.7 },
-  { path: '/founder', changeFrequency: 'monthly', priority: 0.7 },
-  { path: '/press', changeFrequency: 'monthly', priority: 0.6 },
-  { path: '/guides/2027-rbc-heritage', changeFrequency: 'monthly', priority: 0.85 },
-  { path: '/guides/2027-events', changeFrequency: 'weekly', priority: 0.85 },
-  { path: '/hilton-head-packing-list', changeFrequency: 'monthly', priority: 0.9 },
-  { path: '/move-to-hilton-head', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/sell-or-rent-your-villa', changeFrequency: 'monthly', priority: 0.7 },
-  { path: '/vacation-rentals', changeFrequency: 'weekly', priority: 0.95 },
-  { path: '/vacation-rentals/sea-pines', changeFrequency: 'weekly', priority: 0.9 },
-  { path: '/vacation-rentals/palmetto-dunes', changeFrequency: 'weekly', priority: 0.9 },
-  { path: '/vacation-rentals/forest-beach', changeFrequency: 'weekly', priority: 0.9 },
-  { path: '/vacation-rentals/shelter-cove', changeFrequency: 'weekly', priority: 0.9 },
-  { path: '/vacation-rentals/port-royal', changeFrequency: 'weekly', priority: 0.9 },
-  { path: '/vacation-rentals/mid-island', changeFrequency: 'weekly', priority: 0.9 },
+  { path: '/', changeFrequency: 'weekly', priority: 1.0, lastModified: '2026-11-17' },
+  { path: '/services', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-11-15' },
+  { path: '/about', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-03' },
+  { path: '/faq', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-03' },
+  { path: '/itinerary', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-11-15' },
+  { path: '/contact', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-03' },
+  { path: '/cost-of-hilton-head-trip', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-03' },
+  { path: '/southwest-airlines-to-hilton-head', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-03' },
+  { path: '/hilton-head-by-the-numbers', changeFrequency: 'monthly', priority: 0.95, lastModified: '2026-12-03' },
+  { path: '/marriott-bonvoy-stays-hilton-head', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-03' },
+  { path: '/hilton-honors-stays-hilton-head', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-03' },
+  { path: '/blog', changeFrequency: 'weekly', priority: 0.8, lastModified: '2026-12-03' },
+  { path: '/stories', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-03' },
+  { path: '/events', changeFrequency: 'weekly', priority: 0.85, lastModified: '2026-12-03' },
+  { path: '/hilton-head-weather', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-06-07' },
+  { path: '/hilton-head-tides', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-03' },
+  { path: '/hilton-head-beach-day-planner', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-03' },
+  { path: '/hilton-head-tee-times', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-03' },
+  { path: '/hilton-head-golf-courses', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-03' },
+  { path: '/hilton-head-stay-and-play', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-11-17' },
+  { path: '/hilton-head-hurricane-season', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-03' },
+  { path: '/best-time-to-visit-hilton-head', changeFrequency: 'monthly', priority: 0.92, lastModified: '2026-12-03' },
+  { path: '/partners', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-12-03' },
+  { path: '/sponsorships', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-12-03' },
+  { path: '/founder', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-12-03' },
+  { path: '/press', changeFrequency: 'monthly', priority: 0.6, lastModified: '2026-12-03' },
+  { path: '/guides/2027-rbc-heritage', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-03' },
+  { path: '/guides/2027-events', changeFrequency: 'weekly', priority: 0.85, lastModified: '2026-12-03' },
+  { path: '/hilton-head-packing-list', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-03' },
+  { path: '/move-to-hilton-head', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-03' },
+  { path: '/sell-or-rent-your-villa', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-11-15' },
+  { path: '/vacation-rentals', changeFrequency: 'weekly', priority: 0.95, lastModified: '2026-12-03' },
+  { path: '/vacation-rentals/sea-pines', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-03' },
+  { path: '/vacation-rentals/palmetto-dunes', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-03' },
+  { path: '/vacation-rentals/forest-beach', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-03' },
+  { path: '/vacation-rentals/shelter-cove', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-03' },
+  { path: '/vacation-rentals/port-royal', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-03' },
+  { path: '/vacation-rentals/mid-island', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-03' },
   // Indexable lead and business pages that are linked from the header and
   // footer but were never listed here.
-  { path: '/hilton-head-wedding-inquiry', changeFrequency: 'monthly', priority: 0.7 },
-  { path: '/advertise', changeFrequency: 'monthly', priority: 0.6 },
-  { path: '/local/get-featured', changeFrequency: 'monthly', priority: 0.6 },
-  { path: '/business/apply', changeFrequency: 'monthly', priority: 0.5 },
-  { path: '/sponsor/heritage-2027', changeFrequency: 'monthly', priority: 0.5 },
+  { path: '/hilton-head-wedding-inquiry', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-12-03' },
+  { path: '/advertise', changeFrequency: 'monthly', priority: 0.6, lastModified: '2026-12-03' },
+  { path: '/local/get-featured', changeFrequency: 'monthly', priority: 0.6, lastModified: '2026-12-03' },
+  { path: '/business/apply', changeFrequency: 'monthly', priority: 0.5, lastModified: '2026-12-03' },
+  { path: '/sponsor/heritage-2027', changeFrequency: 'monthly', priority: 0.5, lastModified: '2026-12-03' },
 ]
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date()
+/**
+ * lastmod for pages generated from a data file: the day that file (or the
+ * template that renders it) last changed. Same rule as above.
+ */
+const DATASET_UPDATED = {
+  neighborhoods: '2026-12-03',
+  tripTypes: '2026-12-03',
+  months: MONTHS_UPDATED_AT,
+  local: '2026-12-03',
+  comparisons: '2026-12-03',
+  itineraryPacks: '2026-05-25',
+} as const
 
+export default function sitemap(): MetadataRoute.Sitemap {
   const staticEntries: MetadataRoute.Sitemap = STATIC_ROUTES.filter(
     (r) =>
       (servicesEnabled || r.path !== '/services') &&
@@ -83,7 +101,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       (sellOrRentPageEnabled || r.path !== '/sell-or-rent-your-villa'),
   ).map((r) => ({
     url: `${BASE_URL}${r.path === '/' ? '' : r.path}`,
-    lastModified: now,
+    lastModified: new Date(r.lastModified),
     changeFrequency: r.changeFrequency,
     priority: r.priority,
   }))
@@ -102,7 +120,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const neighborhoodEntries: MetadataRoute.Sitemap = neighborhoods.map((n) => ({
     url: `${BASE_URL}/hilton-head/${n.slug}`,
-    lastModified: now,
+    lastModified: new Date(DATASET_UPDATED.neighborhoods),
     changeFrequency: 'monthly' as const,
     priority: 0.95, // high — these are conversion-focused SEO landing pages
   }))
@@ -111,7 +129,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter((t) => golfPackagesPageEnabled || t.slug !== 'golf-packages')
     .map((t) => ({
     url: `${BASE_URL}${t.path}`,
-    lastModified: now,
+    lastModified: new Date(DATASET_UPDATED.tripTypes),
     changeFrequency: 'monthly' as const,
     priority: 0.9, // keyword-rich trip-intent pages
   }))
@@ -128,25 +146,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // queries like "Hilton Head weather October" vs head term.
   const monthEntries: MetadataRoute.Sitemap = months.map((m) => ({
     url: `${BASE_URL}/hilton-head-weather/${m.slug}`,
-    lastModified: now,
+    lastModified: new Date(DATASET_UPDATED.months),
     changeFrequency: 'monthly' as const,
     priority: 0.8,
   }))
 
-  const serviceEntries: MetadataRoute.Sitemap = servicesEnabled
-    ? services.items.map((s) => ({
-        url: `${BASE_URL}/services#${s.slug}`,
-        lastModified: now,
-        changeFrequency: 'monthly' as const,
-        priority: 0.6,
-      }))
-    : []
+  // No per-service entries: they were `/services#slug` fragment URLs, which
+  // search engines read as duplicates of /services (already listed above).
 
   // Local business directory
   const localIndexEntry: MetadataRoute.Sitemap = [
     {
       url: `${BASE_URL}/local`,
-      lastModified: now,
+      lastModified: new Date(DATASET_UPDATED.local),
       changeFrequency: 'weekly' as const,
       priority: 0.85,
     },
@@ -154,7 +166,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const localIndustryEntries: MetadataRoute.Sitemap = industries.map((i) => ({
     url: `${BASE_URL}/local/${i.slug}`,
-    lastModified: now,
+    lastModified: new Date(DATASET_UPDATED.local),
     changeFrequency: 'weekly' as const,
     priority: 0.88, // high — commercial intent destination pages
   }))
@@ -163,7 +175,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // format for travel buyers choosing between destinations or resorts.
   const comparisonEntries: MetadataRoute.Sitemap = COMPARISONS.map((c) => ({
     url: `${BASE_URL}/${c.slug}`,
-    lastModified: now,
+    lastModified: new Date(DATASET_UPDATED.comparisons),
     changeFrequency: 'monthly' as const,
     priority: 0.92,
   }))
@@ -174,7 +186,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const itineraryPackEntries: MetadataRoute.Sitemap = consumerProductsEnabled
     ? itineraryPacks.map((p) => ({
         url: `${BASE_URL}/itinerary-packs/${p.urlSlug}`,
-        lastModified: now,
+        lastModified: new Date(DATASET_UPDATED.itineraryPacks),
         changeFrequency: 'monthly' as const,
         priority: 0.85,
       }))
@@ -187,7 +199,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...tripTypeEntries,
     ...storyEntries,
     ...monthEntries,
-    ...serviceEntries,
     ...localIndexEntry,
     ...localIndustryEntries,
     ...comparisonEntries,

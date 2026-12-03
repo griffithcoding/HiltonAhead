@@ -11,11 +11,18 @@ import AmazonProductGrid from '@/components/affiliate/AmazonProductGrid';
 import { Divider, SectionHead } from '@/components/ui/Ornament';
 import { photos } from '@/data/photos';
 import {
+  DEFAULT_OG_IMAGE,
   generatePageMetadata,
   getBreadcrumbSchema,
   getFaqSchema,
 } from '@/app/lib/metadata';
-import { months, getMonthBySlug, type MonthData } from '@/data/months';
+import { brand } from '@/data/brand';
+import {
+  months,
+  getMonthBySlug,
+  MONTHS_UPDATED_AT,
+  type MonthData,
+} from '@/data/months';
 
 export const revalidate = 3600;
 
@@ -98,8 +105,9 @@ export default async function MonthPage({
     headline: `Hilton Head Weather in ${m.name}`,
     description: `Hilton Head Island weather in ${m.name}: averages, crowds, and travel tips.`,
     datePublished: '2026-04-24',
-    dateModified: '2026-04-24',
-    author: { '@type': 'Organization', name: 'Hilton Ahead' },
+    dateModified: MONTHS_UPDATED_AT,
+    image: DEFAULT_OG_IMAGE,
+    author: { '@type': 'Organization', name: brand.name },
     about: {
       '@type': 'Place',
       name: 'Hilton Head Island',
