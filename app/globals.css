@@ -181,29 +181,33 @@ body {
 /* ——— Photo glass surfaces ———
    .glass       light glass, blurred: panels on the sand page
    .glass-tint  ink-tinted glass, blurred: panels on a photograph
-   .glass-card  light surface, no blur: for cards that repeat in a grid */
-.glass,
-.glass-tint,
-.glass-card {
-  border-radius: var(--glass-radius);
-}
-.glass {
-  background: var(--glass-light-bg);
-  border: 1px solid var(--glass-light-border);
-  box-shadow: var(--glass-light-shadow);
-  -webkit-backdrop-filter: var(--glass-blur);
-  backdrop-filter: var(--glass-blur);
-}
-.glass-tint {
-  background: var(--glass-tint-bg);
-  border: 1px solid var(--glass-tint-border);
-  -webkit-backdrop-filter: var(--glass-blur);
-  backdrop-filter: var(--glass-blur);
-}
-.glass-card {
-  background: rgba(255, 255, 255, 0.72);
-  border: 1px solid var(--glass-light-border);
-  box-shadow: var(--glass-light-shadow);
+   .glass-card  light surface, no blur: for cards that repeat in a grid
+   These sit in the components layer so a Tailwind utility on the same
+   element (a hover border, a different radius) still wins. */
+@layer components {
+  .glass,
+  .glass-tint,
+  .glass-card {
+    border-radius: var(--glass-radius);
+  }
+  .glass {
+    background: var(--glass-light-bg);
+    border: 1px solid var(--glass-light-border);
+    box-shadow: var(--glass-light-shadow);
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+  }
+  .glass-tint {
+    background: var(--glass-tint-bg);
+    border: 1px solid var(--glass-tint-border);
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+  }
+  .glass-card {
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid var(--glass-light-border);
+    box-shadow: var(--glass-light-shadow);
+  }
 }
 
 /* Text on a photograph or on tinted glass. These rules are unlayered on

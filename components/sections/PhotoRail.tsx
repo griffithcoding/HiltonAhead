@@ -17,7 +17,9 @@ export default function PhotoRail() {
       className="bleed mt-28 bg-ocean-deep py-20 text-sand md:py-28"
     >
       <div className="mx-auto max-w-[1680px] px-5">
-        <div className="mb-14 flex flex-col items-center justify-center text-center">
+        {/* on-photo: `.display` and `.eyebrow` set their own ink colours and
+            ignore `text-sand`; this turns both light on the dark field. */}
+        <div className="on-photo mb-14 flex flex-col items-center justify-center text-center">
           <div className="text-sand"><WaveLine width={80} /></div>
           <div className="eyebrow eyebrow-coral mt-5">Paradise in every pixel</div>
           <h2 className="display mt-5 max-w-[680px] text-[32px] leading-[1.08] text-sand md:text-[48px]">

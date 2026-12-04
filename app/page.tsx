@@ -7,6 +7,7 @@ import IslandFlyover from '@/components/sections/IslandFlyover';
 import InsiderProof from '@/components/sections/InsiderProof';
 import LatestPosts from '@/components/sections/LatestPosts';
 import LocalDirectoryPreview from '@/components/sections/LocalDirectoryPreview';
+import BusinessBand from '@/components/business/BusinessBand';
 import Faq from '@/components/sections/Faq';
 import FinalCta from '@/components/sections/FinalCta';
 import Footer from '@/components/sections/Footer';
@@ -81,6 +82,7 @@ export default function Home() {
         <InsiderProof />
         <LatestPosts />
         <LocalDirectoryPreview />
+        <BusinessBand />
         <Faq />
       </div>
 
