@@ -7,6 +7,7 @@ import HeritageRoiCalculator from '@/components/sponsor/HeritageRoiCalculator';
 import HeritageInquiryForm from '@/components/sponsor/HeritageInquiryForm';
 import { generatePageMetadata, getBreadcrumbSchema } from '@/app/lib/metadata';
 import { brand } from '@/data/brand';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 import {
   HERITAGE_AUDIENCE,
   HERITAGE_TOURNAMENT,
@@ -17,7 +18,7 @@ import {
 export const metadata: Metadata = generatePageMetadata({
   title: '2027 RBC Heritage Partner SKU — Hilton Ahead',
   description:
-    'A category-exclusive sponsor SKU tied to the 2027 RBC Heritage. $5,000 · 4 slots · April 2027. Featured in the free Heritage Kit, the guide page, and the Heritage-week newsletter.',
+    'A category-exclusive sponsorship tied to the 2027 RBC Heritage: $5,000, 4 slots, April 2027. Featured in the free Heritage Kit and the Heritage-week newsletter.',
   path: '/sponsor/heritage-2027',
   keywords: [
     'RBC Heritage 2027 sponsor',
@@ -330,8 +331,11 @@ export default function HeritageSponsorPage() {
                 away.
               </h2>
               <p className="mt-5 max-w-[560px] text-[15px] leading-[1.7] text-ink-soft md:text-[16px]">
-                We pitch this once. {heritageSlots.filter((s) => s.status === 'open').length} of {heritageSlots.length} slots are open.
-                We&rsquo;ll close the window when the kit ships, no exceptions.
+                We pitch this once.{' '}
+                {heritageSlots.filter((s) => s.status === 'open').length} of{' '}
+                {heritageSlots.length}{' '}
+                slots are open. We&rsquo;ll close the window when the kit
+                ships, no exceptions.
               </p>
             </div>
             <div className="flex flex-col gap-3 self-start md:self-center">
@@ -351,6 +355,12 @@ export default function HeritageSponsorPage() {
             </div>
           </div>
         </section>
+
+        <RelatedLinks
+          path="/sponsor/heritage-2027"
+          heading="For Hilton Head businesses"
+          className="my-20 md:my-24"
+        />
       </div>
 
       <Footer />

@@ -8,15 +8,16 @@ import { tripPlanningEnabled } from '@/data/features';
 import { brand } from '@/data/brand';
 import { photos } from '@/data/photos';
 import { SectionHead } from '@/components/ui/Ornament';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 import {
   generatePageMetadata,
   getBreadcrumbSchema,
 } from '@/app/lib/metadata';
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Contact Hilton Ahead Travel',
+  title: 'Contact Hilton Ahead: Hilton Head Island Travel Guide',
   description:
-    'Get in touch with Hilton Ahead. Based on Hilton Head Island, SC. We respond within one business day.',
+    'Get in touch with Hilton Ahead, the independent travel guide based on Hilton Head Island, SC. Send a question or a tip; we respond within one business day.',
   path: '/contact',
   keywords: [
     'contact Hilton Ahead',
@@ -47,8 +48,8 @@ export default function ContactPage() {
             as="h1"
             number="№ 01"
             eyebrow="Contact"
-            plain="Get in"
-            italic="touch."
+            plain="Get in touch with"
+            italic={`${brand.name}.`}
           />
         </section>
 
@@ -128,6 +129,12 @@ export default function ContactPage() {
             </figcaption>
           </figure>
         </div>
+
+        <RelatedLinks
+          path="/contact"
+          heading="More about the guide"
+          className="my-20 md:my-24"
+        />
       </div>
 
       <Footer />

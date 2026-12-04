@@ -7,7 +7,7 @@ import { getBreadcrumbSchema, getFaqSchema } from '@/app/lib/metadata'
 export const metadata: Metadata = generatePageMetadata({
   title: 'Hilton Head Local Business Directory',
   description:
-    "The curated guide to Hilton Head Island's top local businesses — restaurants, golf courses, spas, water activities, wedding vendors, and more. Expertly reviewed by locals.",
+    "The curated guide to Hilton Head Island's local businesses: restaurants, golf courses, spas, water activities, wedding vendors, and more, reviewed by locals.",
   path: '/local',
   keywords: [
     'hilton head local businesses',
@@ -70,7 +70,7 @@ export default function LocalDirectoryPage() {
         <div className="relative mx-auto max-w-3xl">
           <p className="eyebrow mb-4 text-coral">Hilton Head Island</p>
           <h1 className="display mb-5 text-4xl font-medium text-sand md:text-5xl lg:text-6xl">
-            The Local Business{' '}
+            The Hilton Head Local Business{' '}
             <em className="italic text-gold">Directory</em>
           </h1>
           <p className="mx-auto mb-8 max-w-xl text-lg leading-relaxed text-ocean-light">

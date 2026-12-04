@@ -22,14 +22,39 @@ export const SOUTHWEST_HHI = {
   driveMilesToHhi: 32,
 } as const;
 
+/**
+ * Southwest's bag, seat, and fare rules. Southwest no longer checks two bags
+ * free on every fare and no longer has open seating, so nothing on the page
+ * may say otherwise. Every figure below was read from the two southwest.com
+ * pages linked here on the `checkedOn` date. Fees change: re-read both pages
+ * and update `checkedOn` whenever you touch this block.
+ */
+export const SOUTHWEST_POLICY = {
+  checkedOn: 'December 2026',
+  feesUrl: 'https://www.southwest.com/html/customer-service/travel-fees.html',
+  faresUrl: 'https://www.southwest.com/fare-information/',
+  /** Each way, on Basic, Choice, and Choice Preferred fares. */
+  firstBagUsd: 45,
+  secondBagUsd: 55,
+} as const;
+
+const { checkedOn, firstBagUsd, secondBagUsd } = SOUTHWEST_POLICY;
+
+/** One checked bag each, both directions, for a family of four. */
+const familyOfFourOneBagEachRoundTripUsd = firstBagUsd * 4 * 2;
+
 export const SOUTHWEST_PERKS: ReadonlyArray<{ title: string; body: string }> = [
   {
-    title: 'Two bags fly free',
-    body: "Southwest is the only major US airline that still checks two bags per passenger at no charge. For a beach week — beach chairs, a pack-and-play, a cooler of low-country provisions — that alone can save a family of four $140–$280 round-trip versus a bag-fee carrier.",
+    title: 'Checked bags are no longer free on every fare',
+    body: `Southwest used to check two bags free for everyone. It no longer does. As of ${checkedOn}, a first checked bag costs $${firstBagUsd} and a second costs $${secondBagUsd}, each way, on Basic, Choice, and Choice Preferred fares. Two checked bags are still included on Choice Extra fares and for A-List Preferred members, and A-List members and Rapid Rewards credit cardmembers get the first bag free. A carry-on and a personal item are free on every fare. For a beach week, price the bags before you compare fares: a family of four checking one bag each pays $${familyOfFourOneBagEachRoundTripUsd} round-trip.`,
   },
   {
-    title: 'No change or cancellation fees',
-    body: 'Plans shift. Southwest lets you change or cancel and keep the difference as travel funds — useful when a hurricane-season forecast wobbles or a wedding date moves. Pair it with travel insurance for non-refundable lodging.',
+    title: 'No cancellation fee on any fare',
+    body: 'Plans shift. Southwest does not charge a cancellation fee on any fare if you cancel at least 10 minutes before departure. What comes back depends on the fare: Choice Preferred and Choice Extra refund to your original payment, while Basic and Choice return a flight credit (Basic credits expire six months after booking, Choice credits after twelve). That helps when a hurricane-season forecast wobbles or a wedding date moves. Pair it with travel insurance for non-refundable lodging.',
+  },
+  {
+    title: 'Seats are assigned now, and the fare decides when you pick',
+    body: 'Southwest has ended open seating. Choice, Choice Preferred, and Choice Extra fares let you choose a seat. Basic fares get a seat assigned at check-in and board last. If your group needs to sit together, compare Choice against Basic before you book the cheapest fare.',
   },
   {
     title: 'Nonstop into SAV from major hubs',
@@ -54,13 +79,21 @@ export const SOUTHWEST_FAQS: ReadonlyArray<{ question: string; answer: string }>
       'It is a straightforward 45-minute, ~32-mile drive up US-278. A rental car is the most flexible option — the island is 12 miles long and most beaches, restaurants, and golf courses are not walkable from a single base. Car services and rideshares also run the route if you would rather not drive.',
   },
   {
+    question: 'Does Southwest still have free checked bags?',
+    answer: `Not on every fare. As of ${checkedOn}, Southwest charges $${firstBagUsd} for a first checked bag and $${secondBagUsd} for a second, each way, on Basic, Choice, and Choice Preferred fares. Two checked bags are included on Choice Extra fares and for A-List Preferred members, and A-List members and Rapid Rewards credit cardmembers get the first bag free. A carry-on and a personal item are free on all fares. Confirm current fees on southwest.com before you book.`,
+  },
+  {
+    question: 'Does Southwest still have open seating?',
+    answer:
+      'No. Southwest now assigns seats. Choice, Choice Preferred, and Choice Extra fares let you choose a seat, while Basic fares get a seat assigned at check-in and board last.',
+  },
+  {
     question: 'Can I use Rapid Rewards points to fly to Hilton Head?',
     answer:
-      "Yes. Southwest award flights to SAV book through Rapid Rewards like any other route, with no blackout dates and the same two-free-bags benefit. If you're a little short on points for the award you want, you can buy, gift, or transfer Rapid Rewards points to top off your balance.",
+      "Yes. Southwest award flights to SAV book through Rapid Rewards like any other route, with no blackout dates. If you're a little short on points for the award you want, you can buy, gift, or transfer Rapid Rewards points to top off your balance.",
   },
   {
     question: 'Is it cheaper to fly or drive to Hilton Head?',
-    answer:
-      'It depends on origin. From within the Southeast (Atlanta, Charlotte, Raleigh), driving usually wins on cost. From farther out, a Southwest fare into SAV plus a rental car is often competitive once you factor in two free checked bags and no change fees. See our full cost breakdown to model your trip.',
+    answer: `It depends on origin. From within the Southeast (Atlanta, Charlotte, Raleigh), driving usually wins on cost. From farther out, a Southwest fare into SAV plus a rental car is often competitive, but add checked-bag fees ($${firstBagUsd} and $${secondBagUsd} each way on most fares, as of ${checkedOn}) before you compare. See our full cost breakdown to model your trip.`,
   },
 ];

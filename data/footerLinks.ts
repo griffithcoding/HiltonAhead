@@ -74,6 +74,7 @@ const baseFooterLinks = {
         { href: '/about', label: 'About' },
         { href: '/founder', label: 'Founder' },
         { href: '/faq', label: 'FAQ' },
+        { href: '/hilton-head-by-the-numbers', label: 'Hilton Head by the Numbers' },
         { href: '/blog', label: 'Local Guide' },
         { href: '/local', label: 'Business Directory' },
         { href: '/itinerary', label: 'Request Itinerary' },

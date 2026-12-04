@@ -16,6 +16,7 @@ import {
   getSpeakableSchema,
 } from '@/app/lib/metadata';
 import { brand } from '@/data/brand';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 const PATH = '/hilton-head-packing-list';
 const PAGE_URL = `${brand.url}${PATH}`;
@@ -23,7 +24,7 @@ const PAGE_URL = `${brand.url}${PATH}`;
 export const metadata: Metadata = generatePageMetadata({
   title: 'Hilton Head Packing List: 10 Mistakes First-Timers Make',
   description:
-    "The 10 things first-time Hilton Head visitors get wrong — and what to bring instead. Written by an island local. Wind-rated umbrella, wide-tire beach cart, reef-safe sunscreen, and seven more.",
+    "The 10 things first-time Hilton Head visitors get wrong, and what to bring instead: wind-rated umbrella, wide-tire beach cart, reef-safe sunscreen, and more.",
   path: PATH,
   keywords: [
     'Hilton Head packing list',
@@ -196,6 +197,11 @@ export default function HiltonHeadPackingListPage() {
           </div>
         </section>
         )}
+
+        <RelatedLinks
+          path="/hilton-head-packing-list"
+          className="my-20 md:my-24"
+        />
 
         <Footer />
       </div>

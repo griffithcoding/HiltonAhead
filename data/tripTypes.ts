@@ -321,7 +321,7 @@ export const tripTypes: TripTypeLanding[] = [
     },
     seoTitle: 'Hilton Head Family Vacation Guide: Villas, Camps, Logistics',
     metaDescription:
-      'Hilton Head family trip planning. Villa picks by age range, kids\u2019 camp intel, dinner reservations that actually welcome children, and a text line when plans change.',
+      'Hilton Head family trip planning. Villa picks by age range, kids\u2019 camp intel, and dinner reservations that actually welcome children.',
     keywords: [
       'Hilton Head family vacation',
       'Hilton Head family trip planner',
@@ -396,7 +396,7 @@ export const tripTypes: TripTypeLanding[] = [
     },
     seoTitle: 'Hilton Head Spring Break: Villa Picks, Weather, Timing',
     metaDescription:
-      'Hilton Head spring break from the local side. Peak-week timing, best mid-March vs April tradeoffs, kid-friendly villa picks, and Heritage-tournament overlap warnings.',
+      'Hilton Head spring break from the local side: peak-week timing, mid-March vs April tradeoffs, kid-friendly villa picks, and Heritage-week overlap warnings.',
     keywords: [
       'Hilton Head spring break',
       'Hilton Head spring vacation',
@@ -690,7 +690,7 @@ export const tripTypes: TripTypeLanding[] = [
     },
     seoTitle: 'Hilton Head Beaches: Access, Parking & Picks',
     metaDescription:
-      "A local's guide to Hilton Head beaches. Coligny, Alder Lane, Folly Field, Burkes, and Driessen. Parking, access, and which beach for which trip.",
+      "Planning a Hilton Head beach vacation? Coligny, Alder Lane, Folly Field, Burkes, and Driessen compared, with parking, access, and which beach fits which trip.",
     keywords: [
       'Hilton Head beaches',
       'best Hilton Head beach',

@@ -4,6 +4,7 @@ import Header from '@/components/sections/Header';
 import Footer from '@/components/sections/Footer';
 import FinalCta from '@/components/sections/FinalCta';
 import { SectionHead, Divider } from '@/components/ui/Ornament';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 import { generatePageMetadata, getBreadcrumbSchema } from '@/app/lib/metadata';
 import {
   partnersMeta,
@@ -57,7 +58,7 @@ export default function PartnersPage() {
             as="h1"
             number="№ 01"
             eyebrow="Partners"
-            plain="The local businesses we"
+            plain="The Hilton Head businesses we"
             italic="actually recommend."
           />
           <p className="mt-6 max-w-[640px] text-[17px] leading-[1.7] text-ink-soft md:text-[18px]">
@@ -160,6 +161,11 @@ export default function PartnersPage() {
           </div>
         </section>
 
+        <RelatedLinks
+          path="/partners"
+          heading="For Hilton Head businesses"
+          className="my-20 md:my-24"
+        />
       </div>
 
       <FinalCta />

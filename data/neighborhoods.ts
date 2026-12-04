@@ -51,7 +51,7 @@ export const neighborhoods: NeighborhoodLanding[] = [
       italic: 'as it was designed to be.',
     },
     metaDescription:
-      'Sea Pines villas, Harbour Town Golf Links, and locals-only advice for the largest neighborhood on Hilton Head.',
+      'Sea Pines villas, Harbour Town Golf Links, South Beach, and locals-only advice for staying in the largest neighborhood on Hilton Head Island.',
     keywords: [
       'Sea Pines villas',
       'Sea Pines Resort Hilton Head',

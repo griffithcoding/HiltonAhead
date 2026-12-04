@@ -25,9 +25,9 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || brand.url;
 
 export const metadata: Metadata = generatePageMetadata({
   title:
-    'Hilton Honors Hotels on Hilton Head Island — Every Hilton-Family Stay + How Honors Pays Off Here',
+    'Hilton Honors Hotels on Hilton Head: Every Stay Compared',
   description:
-    'A local-insider breakdown of every Hilton-family property on Hilton Head and in Bluffton — Hilton Grand Vacations villas, Hampton Inn, Home2 Suites, Hilton Garden Inn, Spark, DoubleTree. Cash vs points math, fifth-night-free tradeoffs, and how Honors actually plays here.',
+    'Every Hilton-family stay on Hilton Head and in Bluffton, from Hilton Grand Vacations villas to Hampton Inn and DoubleTree. Cash vs points math from a local.',
   path: PATH,
   keywords: [
     'Hilton Hilton Head',
@@ -218,6 +218,7 @@ export default function HiltonHonorsStaysHiltonHeadPage() {
             <AffiliateCard
               programId="hilton"
               placement="hilton-stays-hhi/hero"
+              headingLevel={2}
               headline="Browse Hilton stays on Hilton Head"
               description="See live rates and award nights across every Hilton-family property on Hilton Head and in Bluffton — Hilton Honors points eligible."
               cta="Browse Hilton on Hilton Head →"

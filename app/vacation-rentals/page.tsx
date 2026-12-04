@@ -44,7 +44,7 @@ const HUB_FAQ = [
 export const metadata: Metadata = generatePageMetadata({
   title: 'Hilton Head Vacation Rentals by Neighborhood',
   description:
-    'Browse Hilton Head Island vacation rentals by neighborhood: Sea Pines, Palmetto Dunes, Forest Beach, Shelter Cove, Port Royal, and mid-island. Curated picks, a live map, price bands, amenities, and reviews.',
+    'Browse Hilton Head vacation rentals by neighborhood: Sea Pines, Palmetto Dunes, Forest Beach, Shelter Cove, and more. Curated picks, a live map, price bands.',
   path: '/vacation-rentals',
   keywords: [
     'Hilton Head vacation rentals',

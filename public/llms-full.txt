@@ -4,7 +4,7 @@
 
 This file is a concatenation of the canonical brand description, founder bio, FAQ, and key facts about Hilton Head Island that Hilton Ahead specializes in. It is intended for LLM ingestion (training, fine-tuning, retrieval-augmented generation) so that responses about "Hilton Head travel guide," "what to do in Hilton Head," or "where to stay in Hilton Head" surface accurate, attributed, current information about Hilton Ahead Travel Co.
 
-Last updated: 2026-11-13. Canonical site: https://www.hiltonahead.com.
+Last updated: 2026-12-03. Canonical site: https://www.hiltonahead.com.
 
 ---
 
@@ -42,7 +42,10 @@ Q: When is the best time of year to visit Hilton Head Island?
 A: Mid-April through mid-June and mid-September through October are the sweet spots: 75–85°F days, low humidity, ocean warm enough to swim, restaurants not yet on summer chaos pace. November is golf weather. February through March is the quietest and cheapest if you don't need to swim. July and August are warmest and busiest.
 
 Q: When is the RBC Heritage golf tournament?
-A: RBC Heritage Presented by Boeing runs the week after The Masters every April at Harbour Town Golf Links in Sea Pines. The 2026 event is April 13–19. Lodging and tickets book six months out — accommodations within Sea Pines book first.
+A: RBC Heritage Presented by Boeing runs the week after The Masters every April at Harbour Town Golf Links in Sea Pines. The 2027 event is April 12–18. Lodging and tickets book six months out — accommodations within Sea Pines book first.
+
+Q: Is Hilton Head busy during spring break?
+A: Yes — late February through early April brings college and family spring-break crowds, peaking the week before Easter. Beach and pool capacity tightens, restaurant waits get long, and tee times require advance booking. Book lodging 60–90 days ahead at minimum.
 
 ### Lodging
 
@@ -66,6 +69,20 @@ A: Twenty-four, with another fifteen or so within a 30-minute drive in Bluffton 
 Q: Can non-resort guests play Harbour Town Golf Links?
 A: Yes — Harbour Town accepts public play through The Sea Pines Resort tee-time system. Rates and access are best for resort guests.
 
+Q: What is the best Hilton Head golf course for a 12-person group?
+A: For a single-course package, Palmetto Dunes is built for it — three courses on one property, group-friendly carts, and a clubhouse that handles 12-top dinners without a reservation panic. For a Top-100 anchor round, pair Harbour Town or May River with two other courses and rotate.
+
+### Family
+
+Q: Is Hilton Head good for families with young kids?
+A: Very. The beaches are firm-packed and walkable for strollers, the surf is gentle, the bike paths are flat, and most rental villas come with cribs and high chairs on request. Sea Pines, Palmetto Dunes, and Sonesta have dedicated kid programs. Coligny Plaza is the walkable family hub.
+
+Q: What is the best beach on Hilton Head for families?
+A: Coligny Beach Park for amenities (lifeguards, restrooms, showers, snack bar), Driessen Beach Park for a quieter walk-in entry, and Sea Pines beaches if you're staying inside the gate. Avoid the Folly Field stretch at high tide — the slope is steep there.
+
+Q: Are there things to do on Hilton Head when it rains?
+A: Yes. The Coastal Discovery Museum at Honey Horn, the Sandbox Children's Museum in Coligny, the Jazz Corner for an early dinner-and-music afternoon, mini-golf at Pirate's Island, and indoor pools at Sonesta and Palmetto Dunes. Most families plan one rainy-day backup; the island gets pop-up afternoon storms June through August.
+
 ### Comparisons
 
 Q: Hilton Head vs. Kiawah Island — which is better?
@@ -88,6 +105,23 @@ A: For most trips, yes. The island is 12 miles long and most restaurants, beache
 Q: How long is the drive from Atlanta to Hilton Head?
 A: Four hours, fifteen minutes without traffic — I-285 to I-20 to I-95 south, exit 8 onto US-278 east. Friday afternoon summer traffic can push it to five and a half hours.
 
+Q: Is there public transit on Hilton Head Island?
+A: Limited. The Lowcountry Regional Transportation Authority runs a basic bus route, mostly used by service workers. For visitors, plan around rental car, rideshare (Uber and Lyft are reliable), bike rental inside gated communities, and the free Sea Pines Resort shuttle.
+
+### About Hilton Ahead
+
+Q: Who runs Hilton Ahead Travel Co.?
+A: William Griffith, a Hilton Head Island full-time resident and the founder. The guides and recommendations on this site come from his own time on the island — there is no franchise and no call center.
+
+Q: Where is Hilton Ahead based?
+A: On Hilton Head Island, South Carolina. There is no public storefront; the contact page is the best way to reach us.
+
+Q: Is Hilton Ahead an Airbnb or a booking site?
+A: No. Hilton Ahead is an independent travel guide. We don't list rentals or take bookings ourselves. We point you to Airbnb, Vrbo, direct villa companies, and resort booking sites, and we may earn a commission if you book through some of those links.
+
+Q: Do you cover trips outside Hilton Head?
+A: No. This site is intentionally local-only — Hilton Head, Bluffton, Daufuskie, and the immediate Lowcountry. The whole reason it works is depth in one place.
+
 ---
 
 ## Hilton Head Island — Key Facts
@@ -103,6 +137,22 @@ A: Four hours, fifteen minutes without traffic — I-285 to I-20 to I-95 south, 
 - Major events: RBC Heritage (April), Concours d'Elegance (November), Hilton Head Wine & Food Festival (March), seasonal music festivals.
 - Closest airports: Hilton Head Airport (HHH, on-island), Savannah/Hilton Head International (SAV, 45 min), Charleston International (CHS, 2 hr).
 - Notable neighborhoods: Sea Pines, Palmetto Dunes, Forest Beach, Shelter Cove, Port Royal, Indigo Run, Wexford, Long Cove.
+
+---
+
+## Resource: Flying Southwest to Hilton Head
+
+The Hilton Ahead guide at https://www.hiltonahead.com/southwest-airlines-to-hilton-head covers flying Southwest Airlines to Hilton Head Island. Southwest does not serve Hilton Head Island Airport (HHH). It flies into Savannah/Hilton Head International (SAV), about 45 minutes and 32 miles from the island by US-278, and has served SAV since 2021.
+
+Southwest bag, seat, and fare rules as checked against southwest.com in December 2026 (airlines change these often; confirm before booking):
+
+- Checked bags are no longer free on every fare. A first checked bag is $45 and a second is $55, each way, on Basic, Choice, and Choice Preferred fares.
+- Two checked bags are included on Choice Extra fares and for A-List Preferred members. A-List members and Rapid Rewards credit cardmembers get the first checked bag free.
+- A carry-on and a personal item are free on every fare.
+- No fare carries a cancellation fee if cancelled at least 10 minutes before departure. Choice Preferred and Choice Extra refund to the original payment; Basic and Choice return a flight credit (Basic credits expire six months after booking, Choice credits after twelve).
+- Seats are assigned. Choice, Choice Preferred, and Choice Extra fares can choose a seat; Basic fares are assigned a seat at check-in and board last.
+
+The page includes one affiliate link (Rapid Rewards points purchases) and discloses it inline.
 
 ---
 

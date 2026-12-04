@@ -27,9 +27,9 @@ const HHI_TZ = 'America/New_York';
 
 export const metadata: Metadata = generatePageMetadata({
   title:
-    'Hilton Head Beach Day Planner — Best Beach + Best Hours for Your Trip',
+    'Hilton Head Beach Day Planner: Best Beach & Best Hours',
   description:
-    'Pick any date and get a custom Hilton Head beach plan: the best beach and hours for that day, live tides, sun and golden-hour times, the weather, and tide-keyed activities. Free, no signup.',
+    'Pick any date and get a custom Hilton Head beach plan: the best beach and hours for that day, live tides, golden-hour times, and weather. Free, no signup.',
   path: PATH,
   keywords: [
     'hilton head beach day planner',
@@ -162,7 +162,7 @@ export default async function BeachDayPlannerPage({
         <div className="mt-12 max-w-[760px]">
           <h1 className="display text-[30px] leading-[1.1] text-ink md:text-[40px]">
             Pick a day. Get the{' '}
-            <span className="display-italic">best beach and the best hours</span>{' '}
+            <span className="display-italic">best Hilton Head beach and the best hours</span>{' '}
             for it.
           </h1>
 

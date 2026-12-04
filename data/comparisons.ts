@@ -465,7 +465,7 @@ export const COMPARISONS: ReadonlyArray<Comparison> = [
     slug: 'sea-pines-vs-palmetto-dunes',
     metaTitle: 'Sea Pines vs Palmetto Dunes: Honest 2026 Comparison',
     metaDescription:
-      'Sea Pines vs Palmetto Dunes — the two largest gated communities on Hilton Head, compared by a local. Beach access, golf, dining, gate fees, and which fits which trip.',
+      'Sea Pines vs Palmetto Dunes: the two largest gated communities on Hilton Head, compared by a local. Beach access, golf, dining, gate fees, and who each fits.',
     h1Plain: 'Sea Pines',
     h1Italic: 'vs. Palmetto Dunes.',
     h1: 'Sea Pines vs. Palmetto Dunes',
@@ -599,7 +599,7 @@ export const COMPARISONS: ReadonlyArray<Comparison> = [
     metaDescription:
       'The Westin vs Omni Hilton Head Oceanfront Resort — a local\'s honest comparison of rooms, beach, pools, dining, and which floors actually got renovated.',
     h1Plain: 'The Westin',
-    h1Italic: 'vs. the Omni.',
+    h1Italic: 'vs. the Omni on Hilton Head.',
     h1: 'The Westin vs. the Omni',
     eyebrow: 'Comparison · 2026 · written by a Hilton Head local',
     tldr:
@@ -728,7 +728,7 @@ export const COMPARISONS: ReadonlyArray<Comparison> = [
     metaTitle: 'Omni vs Sonesta vs Marriott Hilton Head: 3-Way Compare',
     metaDescription:
       'The three biggest mid-island Hilton Head resorts compared — Omni, Sonesta, and Marriott Grande Ocean. Beach, pools, rooms, dining, family fit, and how to pick.',
-    h1Plain: 'Omni, Sonesta,',
+    h1Plain: 'Hilton Head resorts: Omni, Sonesta,',
     h1Italic: 'or Marriott.',
     h1: 'Omni, Sonesta, or Marriott',
     eyebrow: 'Comparison · 2026 · 3 resorts · Hilton Head local',

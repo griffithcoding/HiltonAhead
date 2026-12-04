@@ -4,6 +4,7 @@ import { consumerProductsEnabled, servicesEnabled, tripPlanningEnabled } from '@
 import Header from '@/components/sections/Header';
 import Footer from '@/components/sections/Footer';
 import NewsletterSignup from '@/components/NewsletterSignup';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 import { SectionHead, Divider } from '@/components/ui/Ornament';
 import AffiliateCard from '@/components/affiliate/AffiliateCard';
 import AffiliateDisclosure from '@/components/affiliate/AffiliateDisclosure';
@@ -16,7 +17,7 @@ import {
 export const metadata: Metadata = generatePageMetadata({
   title: 'The 2027 RBC Heritage Survival Kit (Free) — Hilton Ahead',
   description:
-    'A local-built planning kit for the 2027 RBC Heritage tournament at Harbour Town. Tickets, hospitality, parking, dinner reservations, lodging strategy. Free, dropped to your inbox in February 2027.',
+    'A local-built planning kit for the 2027 RBC Heritage at Harbour Town: tickets, hospitality, parking, dinner reservations, lodging. Free, by email in February.',
   path: '/guides/2027-rbc-heritage',
   keywords: [
     'RBC Heritage 2027',
@@ -136,6 +137,7 @@ export default function Heritage2027KitPage() {
               <NewsletterSignup
                 source="heritage_2027_lead_magnet"
                 variant="card"
+                headingLevel={2}
                 heading="Reserve your copy"
                 body="One email when the 2027 kit drops. We&rsquo;ll also send the monthly Insider Letter (villas the booking sites miss, restaurant openings, hurricane-season intel). Unsubscribe in two clicks."
               />
@@ -343,6 +345,12 @@ export default function Heritage2027KitPage() {
             </aside>
           </div>
         </section>
+
+        <RelatedLinks
+          path="/guides/2027-rbc-heritage"
+          heading="Plan your Heritage week"
+          className="my-20 md:my-24"
+        />
 
         {/* ========== CRED FOOTER ========== */}
         <div className="border-t border-ink/15 pb-16 pt-8">

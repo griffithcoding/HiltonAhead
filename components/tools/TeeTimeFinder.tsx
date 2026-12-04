@@ -99,15 +99,15 @@ export default function TeeTimeFinder() {
     >
       <header className="flex flex-col gap-2 border-b border-ink/10 bg-ocean/15 px-5 py-5 md:px-7 md:py-6">
         <span className="eyebrow text-ocean-deep">Tee Time Finder</span>
-        <h3
+        <h2
           id="tee-time-finder-heading"
-          className="display text-[24px] leading-[1.1] text-ink md:text-[28px]"
+          className="heading-plain display text-[24px] leading-[1.1] text-ink md:text-[28px]"
         >
           Pick a course. Pick a date.{' '}
           <span className="display-italic">
             We&rsquo;ll send you to the right page.
           </span>
-        </h3>
+        </h2>
         <p className="max-w-[640px] text-[13px] leading-[1.6] text-ink-soft md:text-[14px]">
           12 courses, 12 different booking systems. Use this to land on the
           right one — your selections come with you so you can re-enter on the

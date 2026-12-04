@@ -22,7 +22,7 @@ const PATH = '/hilton-head-hurricane-season';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Hilton Head Hurricane Season: Dates, Risk & Trip Tips (2026)',
   description:
-    'When is hurricane season on Hilton Head Island, how real is the risk, and how to protect a trip booked June–November. Live Atlantic storm status, plus refundable-booking and travel-insurance guidance.',
+    'When is hurricane season on Hilton Head Island, how real is the risk, and how do you protect a trip booked June–November? Live storm status and insurance tips.',
   path: PATH,
   keywords: [
     'hilton head hurricane season',

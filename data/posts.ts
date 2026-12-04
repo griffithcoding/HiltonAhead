@@ -134,6 +134,11 @@ export function flattenBlocks(blocks: PostBlock[]): PostBlock[] {
 export type Post = {
   slug: string;
   title: string;
+  /**
+   * Shorter title for the `<title>` tag, used when `title` (the on-page
+   * headline) runs past the ~60 characters a search result shows.
+   */
+  seoTitle?: string;
   excerpt: string;
   description: string;
   category:
@@ -182,6 +187,7 @@ const post2026Stays: Post = {
   slug: '2026-best-places-to-stay-hilton-head',
   title:
     "2026's Most Exciting Places to Stay on Hilton Head. Ranked by a Local",
+  seoTitle: '2026 Best Places to Stay on Hilton Head, Ranked by a Local',
   excerpt:
     "The newly-renovated resorts, the villa buildings locals actually book, and the one property you should avoid in 2026. An insider's ranking.",
   description:
@@ -475,7 +481,7 @@ const post2026Stays: Post = {
     },
     {
       kind: 'p',
-      html: "Where you stay shapes your trip more than any other single decision. For the details, jump to the <a href=\"/hilton-head-oceanfront-villas\">oceanfront villas planner</a>. For timing questions, the <a href=\"/blog/best-time-to-visit-hilton-head\">Hilton Head weather guide</a> walks through all 12 months with rates, crowds, and water temps.",
+      html: "Where you stay shapes your trip more than any other single decision. For the details, jump to the <a href=\"/hilton-head-oceanfront-villas\">oceanfront villas planner</a>. For timing questions, the <a href=\"/best-time-to-visit-hilton-head\">Hilton Head weather guide</a> walks through all 12 months with rates, crowds, and water temps.",
     },
   ],
 };
@@ -764,7 +770,7 @@ const postRestaurantsRanked: Post = {
     },
     {
       kind: 'p',
-      html: "Dinner reservations are the hardest-to-solve piece of a Hilton Head trip. For everyday casual options outside the tier list, browse <a href=\"/local/restaurants\">our restaurants directory</a>. For timing questions, the <a href=\"/blog/best-time-to-visit-hilton-head\">weather and best time guide</a> shows which weeks have the tightest booking windows.",
+      html: "Dinner reservations are the hardest-to-solve piece of a Hilton Head trip. For everyday casual options outside the tier list, browse <a href=\"/local/restaurants\">our restaurants directory</a>. For timing questions, the <a href=\"/best-time-to-visit-hilton-head\">weather and best time guide</a> shows which weeks have the tightest booking windows.",
     },
   ],
 };
@@ -1035,7 +1041,7 @@ const postThingsToDoRanked: Post = {
         },
         {
           q: 'Can you swim in the ocean at Hilton Head?',
-          a: "Yes, from late May through October. Peak water temperature is 84\u00b0F in July-August. October is the sweet spot: water still 73\u00b0F, crowds gone, rates 30-40% below summer. For monthly water temperatures, see the <a href=\"/blog/best-time-to-visit-hilton-head\">Hilton Head weather guide</a>.",
+          a: "Yes, from late May through October. Peak water temperature is 84\u00b0F in July-August. October is the sweet spot: water still 73\u00b0F, crowds gone, rates 30-40% below summer. For monthly water temperatures, see the <a href=\"/best-time-to-visit-hilton-head\">Hilton Head weather guide</a>.",
         },
         {
           q: 'What is the best thing to do when it rains on Hilton Head?',
@@ -1057,7 +1063,7 @@ const postThingsToDoRanked: Post = {
     },
     {
       kind: 'p',
-      html: "A good Hilton Head week balances two or three booked activities with four or five open days. For timing, the <a href=\"/blog/best-time-to-visit-hilton-head\">weather guide</a> maps each activity to its best month, and our <a href=\"/events\">Hilton Head events calendar</a> shows what's on while you're here.",
+      html: "A good Hilton Head week balances two or three booked activities with four or five open days. For timing, the <a href=\"/best-time-to-visit-hilton-head\">weather guide</a> maps each activity to its best month, and our <a href=\"/events\">Hilton Head events calendar</a> shows what's on while you're here.",
     },
   ],
 };
@@ -1069,6 +1075,7 @@ const postThingsToDoRanked: Post = {
 const postSeaPines: Post = {
   slug: 'sea-pines-guide',
   title: "The Sea Pines Guide: Villas, Bike Paths, and the Best Sunsets",
+  seoTitle: 'Sea Pines Guide: Villas, Bike Paths, and the Best Sunsets',
   excerpt:
     "Sea Pines is the largest and most famous neighborhood on Hilton Head. Here's how to pick the right pocket of it for your trip.",
   description:
@@ -1739,6 +1746,7 @@ const postShelterCove: Post = {
 const postGolfTrip: Post = {
   slug: 'hilton-head-golf-trip',
   title: "Planning a Hilton Head Golf Trip: Tee Times, Lodging, Logistics",
+  seoTitle: 'Hilton Head Golf Trip: Tee Times, Lodging & Logistics',
   excerpt:
     "Four-guy golf trips, ten-guy corporate outings, once-in-a-lifetime Harbour Town pilgrimages. Here's how to book each one.",
   description:
@@ -2282,10 +2290,11 @@ const postHurricaneForecast2026: Post = {
   slug: 'hilton-head-2026-hurricane-forecast',
   title:
     "The 2026 Hurricane Forecast: Why This Is a Smart Year to Book Hilton Head",
+  seoTitle: '2026 Hurricane Forecast: A Smart Year to Book Hilton Head',
   excerpt:
     "Below-average season expected. Colorado State and Tropical Storm Risk both call for fewer storms than the 30-year norm thanks to a strong El Niño. Here's how to read it, and how to book around it.",
   description:
-    "The 2026 Atlantic hurricane forecast is below-average. CSU and TSR call for ~75% of normal activity. What that means for booking Hilton Head Aug-Oct, and the four logistics every visitor should plan for anyway.",
+    "What the 2026 Atlantic hurricane forecast means for a Hilton Head trip: below-average, with CSU and TSR calling for ~75% of normal activity August to October.",
   category: 'Planning',
   readTime: '8 min',
   publishedAt: '2026-04-30',
@@ -2385,7 +2394,7 @@ const postHurricaneForecast2026: Post = {
     },
     {
       kind: 'p',
-      html: "If you can move your arrival by 48-72 hours either way, you can almost always dodge a storm. Hurricane tracks become reliable about 4-5 days out. Visitors who lose trips to a storm are usually the ones with locked-in flights and a single arrival day. Drive markets — Atlanta, Charlotte, Charleston, Raleigh — have a structural advantage here. So do guests <a href=\"/blog/best-time-to-visit-hilton-head\">booking shoulder-season weeks</a> with refundable lodging.",
+      html: "If you can move your arrival by 48-72 hours either way, you can almost always dodge a storm. Hurricane tracks become reliable about 4-5 days out. Visitors who lose trips to a storm are usually the ones with locked-in flights and a single arrival day. Drive markets — Atlanta, Charlotte, Charleston, Raleigh — have a structural advantage here. So do guests <a href=\"/best-time-to-visit-hilton-head\">booking shoulder-season weeks</a> with refundable lodging.",
     },
     {
       kind: 'h3',
@@ -2417,7 +2426,7 @@ const postHurricaneForecast2026: Post = {
     {
       kind: 'callout',
       label: "If we were booking right now",
-      html: "We'd book the <strong>second or third week of October</strong>. Water temps still hit 73°F, hurricane risk is sharply lower than September, lodging rates run 35-40% below July, and you can still get dinner reservations the day-of. Couples especially. Pair it with our <a href=\"/blog/best-time-to-visit-hilton-head\">month-by-month weather guide</a> if you want to compare across the calendar.",
+      html: "We'd book the <strong>second or third week of October</strong>. Water temps still hit 73°F, hurricane risk is sharply lower than September, lodging rates run 35-40% below July, and you can still get dinner reservations the day-of. Couples especially. Pair it with our <a href=\"/best-time-to-visit-hilton-head\">month-by-month weather guide</a> if you want to compare across the calendar.",
     },
     {
       kind: 'h2',
@@ -2472,10 +2481,11 @@ const postBridge2026Debunker: Post = {
   slug: 'hilton-head-2026-bridge-construction',
   title:
     "Will the US 278 Bridge Project Affect Your 2026 Hilton Head Trip? No.",
+  seoTitle: 'Will the US 278 Bridge Project Affect Your Hilton Head Trip?',
   excerpt:
     "The Mackay Creek bridge replacement is real, the funding gap is real, but construction won't start until 2028. Here's what's actually happening in 2026, and the one logistics note worth knowing.",
   description:
-    "The US 278 / William Hilton Parkway bridge replacement is in design phase only. No construction in 2026. Current geotech work is barge-based, zero traffic impact. Full breakdown of the project status.",
+    "Hilton Head's US 278 bridge replacement is in design phase only: no construction in 2026 and zero traffic impact on your trip. Full project status breakdown.",
   category: 'Planning',
   readTime: '6 min',
   publishedAt: '2026-04-30',
@@ -3140,7 +3150,7 @@ const postBestBeaches: Post = {
     },
     {
       kind: 'p',
-      html: "Ocean water temperatures shape beach quality more than air temperature. Peak water temp is 84\u00b0F in July-August. September stays at 80\u00b0F while air temps drop to the 80s. October (73\u00b0F water) is the sweet spot most visitors miss: swimmable water, light crowds, beach rates 30-40% below summer. For the full month-by-month breakdown, see the <a href=\"/blog/best-time-to-visit-hilton-head\">Hilton Head weather guide</a>.",
+      html: "Ocean water temperatures shape beach quality more than air temperature. Peak water temp is 84\u00b0F in July-August. September stays at 80\u00b0F while air temps drop to the 80s. October (73\u00b0F water) is the sweet spot most visitors miss: swimmable water, light crowds, beach rates 30-40% below summer. For the full month-by-month breakdown, see the <a href=\"/best-time-to-visit-hilton-head\">Hilton Head weather guide</a>.",
     },
     {
       kind: 'h2',
@@ -3198,7 +3208,7 @@ const postBestBeaches: Post = {
     },
     {
       kind: 'p',
-      html: "The beach is the reason most people come to Hilton Head, but the wrong address turns a beach-focused week into a drive-to-the-beach week. For oceanfront villa specifics, see the <a href=\"/hilton-head-oceanfront-villas\">oceanfront villas planner</a>; for the broader trip frame, our <a href=\"/hilton-head-beaches\">Hilton Head beach vacation guide</a> covers villa-to-sand logistics. For timing, the <a href=\"/blog/best-time-to-visit-hilton-head\">weather guide</a> walks through water temperatures month by month.",
+      html: "The beach is the reason most people come to Hilton Head, but the wrong address turns a beach-focused week into a drive-to-the-beach week. For oceanfront villa specifics, see the <a href=\"/hilton-head-oceanfront-villas\">oceanfront villas planner</a>; for the broader trip frame, our <a href=\"/hilton-head-beaches\">Hilton Head beach vacation guide</a> covers villa-to-sand logistics. For timing, the <a href=\"/best-time-to-visit-hilton-head\">weather guide</a> walks through water temperatures month by month.",
     },
   ],
 };
@@ -3401,7 +3411,7 @@ const post3DayItinerary: Post = {
         },
         {
           q: "What's the best time of year for a 3-day Hilton Head trip?",
-          a: "Mid-October is the single best weekend of the year (73\u00b0F water, empty beaches, rates 30-40% below summer, reservations walk-in-able). Early May is a close second. Thanksgiving week is an underrated value play. For the full month-by-month, see the <a href=\"/blog/best-time-to-visit-hilton-head\">weather and best time guide</a>.",
+          a: "Mid-October is the single best weekend of the year (73\u00b0F water, empty beaches, rates 30-40% below summer, reservations walk-in-able). Early May is a close second. Thanksgiving week is an underrated value play. For the full month-by-month, see the <a href=\"/best-time-to-visit-hilton-head\">weather and best time guide</a>.",
         },
         {
           q: 'Is 3 days in Hilton Head enough to golf?',
@@ -3638,6 +3648,7 @@ const post7DayItinerary: Post = {
 const postHHvsMyrtleBeach: Post = {
   slug: 'hilton-head-vs-myrtle-beach',
   title: "Hilton Head vs Myrtle Beach: Which South Carolina Coast Is Right for You",
+  seoTitle: 'Hilton Head vs Myrtle Beach: Which SC Coast Is Right for You',
   excerpt:
     "Both sit on the South Carolina coast. They could not be more different. A local-side breakdown of who each one is actually for.",
   description:
@@ -3815,7 +3826,7 @@ const postHHvsMyrtleBeach: Post = {
         },
         {
           q: 'When is the best time to visit Hilton Head vs Myrtle Beach?',
-          a: "Both have peak summer (June-August) and warm fall (September-October). Hilton Head's shoulder season is noticeably cheaper than Myrtle Beach's in the same windows. Myrtle Beach stays busier longer into October because its spring break season and summer energy draw mid-market families year-round. For Hilton Head specifically, see our <a href=\"/blog/best-time-to-visit-hilton-head\">weather and best time guide</a>.",
+          a: "Both have peak summer (June-August) and warm fall (September-October). Hilton Head's shoulder season is noticeably cheaper than Myrtle Beach's in the same windows. Myrtle Beach stays busier longer into October because its spring break season and summer energy draw mid-market families year-round. For Hilton Head specifically, see our <a href=\"/best-time-to-visit-hilton-head\">weather and best time guide</a>.",
         },
         {
           q: 'Is Hilton Head or Myrtle Beach safer?',
@@ -3829,7 +3840,7 @@ const postHHvsMyrtleBeach: Post = {
     },
     {
       kind: 'p',
-      html: "If you've read this and you're still torn, the deciding question is: <strong>what do you want to do at 4 p.m. on Day 3</strong>? If the answer is \u201Cnap, swim, maybe a bike ride,\u201D Hilton Head. If it's \u201Cride the Ferris wheel, grab funnel cake, walk the pier,\u201D Myrtle Beach. Both are legitimate answers. We just plan one of them. If you picked Hilton Head, start with the <a href=\"/blog/best-time-to-visit-hilton-head\">weather guide</a> or the <a href=\"/blog/hilton-head-3-day-itinerary\">3-day itinerary</a>.",
+      html: "If you've read this and you're still torn, the deciding question is: <strong>what do you want to do at 4 p.m. on Day 3</strong>? If the answer is \u201Cnap, swim, maybe a bike ride,\u201D Hilton Head. If it's \u201Cride the Ferris wheel, grab funnel cake, walk the pier,\u201D Myrtle Beach. Both are legitimate answers. We just plan one of them. If you picked Hilton Head, start with the <a href=\"/best-time-to-visit-hilton-head\">weather guide</a> or the <a href=\"/blog/hilton-head-3-day-itinerary\">3-day itinerary</a>.",
     },
   ],
 };
@@ -3841,6 +3852,7 @@ const postHHvsMyrtleBeach: Post = {
 const postSeaPinesVsPalmettoDunes: Post = {
   slug: 'sea-pines-vs-palmetto-dunes',
   title: "Sea Pines vs Palmetto Dunes: Which Hilton Head Neighborhood Is Right for You",
+  seoTitle: 'Sea Pines vs Palmetto Dunes: Which Neighborhood Fits You',
   excerpt:
     "The two biggest gated plantations on Hilton Head. Same price point, completely different trip. Here is who each one is actually for.",
   description:
@@ -4405,7 +4417,7 @@ const postGolfCoursesRanked: Post = {
             },
             {
               q: 'When is the best time of year to golf on Hilton Head?',
-              a: "March through May and October through early November. Course conditioning peaks in March after winter overseeding. October delivers dry, 75\u00b0F afternoons with the greens still dense. Summer golf is playable but the humidity and afternoon storms force morning-only play. Winter golf is the budget play: cooler air, slower greens, 30-40% lower green fees. See the <a href=\"/blog/best-time-to-visit-hilton-head\">weather and best time guide</a>.",
+              a: "March through May and October through early November. Course conditioning peaks in March after winter overseeding. October delivers dry, 75\u00b0F afternoons with the greens still dense. Summer golf is playable but the humidity and afternoon storms force morning-only play. Winter golf is the budget play: cooler air, slower greens, 30-40% lower green fees. See the <a href=\"/best-time-to-visit-hilton-head\">weather and best time guide</a>.",
             },
             {
               q: 'What is a stay-and-play package on Hilton Head?',
@@ -4445,6 +4457,7 @@ const postGolfCoursesRanked: Post = {
 const postRomanticRestaurants: Post = {
   slug: 'hilton-head-romantic-restaurants',
   title: "The Best Hilton Head Restaurants for a Honeymoon, Anniversary, or Proposal",
+  seoTitle: 'Best Hilton Head Restaurants for a Honeymoon or Anniversary',
   excerpt:
     "Where to book the big dinner. Romantic restaurants on Hilton Head and in Bluffton, sorted by occasion and booked by a local.",
   description:
@@ -4955,7 +4968,7 @@ const postWinterGuide: Post = {
     },
     {
       kind: 'p',
-      html: "Winter long-stays are the quietest deal on the Hilton Head calendar. For neighborhoods, villas, and length of stay, see the <a href=\"/hilton-head-winter-rental\">Hilton Head winter rental guide</a>. For weather specifics by month, see the <a href=\"/blog/best-time-to-visit-hilton-head\">Hilton Head weather guide</a>.",
+      html: "Winter long-stays are the quietest deal on the Hilton Head calendar. For neighborhoods, villas, and length of stay, see the <a href=\"/hilton-head-winter-rental\">Hilton Head winter rental guide</a>. For weather specifics by month, see the <a href=\"/best-time-to-visit-hilton-head\">Hilton Head weather guide</a>.",
     },
   ],
 };
@@ -4967,10 +4980,11 @@ const postWinterGuide: Post = {
 const postFishingGuide: Post = {
   slug: 'hilton-head-fishing-guide',
   title: 'Hilton Head Fishing Guide: Inshore, Offshore & Charters in 2026',
+  seoTitle: 'Hilton Head Fishing Guide: Inshore, Offshore & Charters',
   excerpt:
     'Bull redfish in October, mahi offshore in July, sharks all summer. A local breakdown of what to fish, when, how to book a charter, and what it costs.',
   description:
-    'The complete guide to fishing on Hilton Head Island: inshore redfish and trout, offshore mahi and tuna, shark fishing season, best charter operators, prices, and tips from people who live here.',
+    'The complete guide to fishing on Hilton Head Island: inshore redfish and trout, offshore mahi and tuna, shark season, the best charter operators, and prices.',
   category: 'Activities',
   readTime: '10 min',
   publishedAt: '2026-04-24',
@@ -5187,7 +5201,7 @@ const postDogFriendly: Post = {
   excerpt:
     'Yes, you can bring your dog — but the rules vary by season and most visitors get them wrong. Here\'s the honest guide: beach hours, dog parks, pet-friendly villas, and where to eat with your dog.',
   description:
-    'Everything you need to know about bringing your dog to Hilton Head Island: seasonal beach rules, off-leash parks, pet-friendly restaurants and villas, and tips from people who live here year-round.',
+    'Bringing your dog to Hilton Head Island: seasonal beach rules, off-leash parks, pet-friendly restaurants and villas, and tips from year-round residents.',
   category: 'Activities',
   readTime: '8 min',
   publishedAt: '2026-04-24',
@@ -5405,10 +5419,11 @@ const postDogFriendly: Post = {
 const postWeekendGetaway: Post = {
   slug: 'hilton-head-weekend-getaway',
   title: 'The Perfect Hilton Head Weekend Getaway: Charlotte, Atlanta & Savannah',
+  seoTitle: 'Hilton Head Weekend Getaway: Charlotte, Atlanta & Savannah',
   excerpt:
     'Four hours from Charlotte, four hours from Atlanta, 45 minutes from Savannah. Here\'s the exact route, a 2-night and 3-night itinerary, and what to do with the time you have.',
   description:
-    'Planning a weekend trip to Hilton Head from Charlotte, Atlanta, or Savannah? Drive times, exact routes, 2-night and 3-night itineraries, where to stay, and what to eat. A local\'s guide for the drive market.',
+    'Planning a weekend trip to Hilton Head from Charlotte, Atlanta, or Savannah? Drive times, routes, 2-night and 3-night itineraries, where to stay and eat.',
   category: 'Planning',
   readTime: '9 min',
   publishedAt: '2026-04-24',
@@ -5631,7 +5646,7 @@ const postDolphinTours: Post = {
   excerpt:
     "Calibogue Sound is one of the most reliable dolphin-watching spots on the East Coast. Here's which tour to book, when to go, and the one quirky behavior locals know that visitors miss.",
   description:
-    "Hilton Head dolphin tours, ranked: catamaran cruises, zodiac speedboats, sunset trips, and kayak encounters. Prices, operators, best times of year, and tips for spotting dolphins from a local.",
+    "Hilton Head dolphin tours, ranked: catamaran cruises, zodiac speedboats, sunset trips, and kayak encounters. Prices, operators, and the best times of year.",
   category: 'Activities',
   readTime: '8 min',
   publishedAt: '2026-04-25',
@@ -5880,10 +5895,11 @@ const postDolphinTours: Post = {
 const postKayakingGuide: Post = {
   slug: 'hilton-head-kayaking-guide',
   title: 'Hilton Head Kayaking Guide: Where to Paddle, Bioluminescence Tours & Operators',
+  seoTitle: 'Hilton Head Kayaking Guide: Routes, Bioluminescence & Tours',
   excerpt:
     "Calibogue Sound at sunrise, the Sea Pines lagoon system in the morning, bioluminescent paddle tours in summer. A local breakdown of every kayak option on the island.",
   description:
-    "The complete guide to kayaking on Hilton Head Island: best paddle routes (Broad Creek, Sea Pines lagoons, Calibogue Sound), bioluminescence kayaking in summer, tour operators, prices, and a tour-vs-rental decision guide.",
+    "The complete guide to kayaking on Hilton Head Island: the best paddle routes, summer bioluminescence tours, operators, prices, and a tour-vs-rental guide.",
   category: 'Activities',
   readTime: '8 min',
   publishedAt: '2026-04-25',
@@ -6143,10 +6159,11 @@ const postBestPizza: Post = {
   slug: 'best-pizza-hilton-head-2026',
   title:
     'The Best Pizza on Hilton Head Island & Bluffton: Ranked S to Skip',
+  seoTitle: 'Best Pizza on Hilton Head & Bluffton: Ranked S to Skip',
   excerpt:
     "Wood-fired Neapolitan, NY-style slices, late-night takeout, and the only Detroit-square pop-up on the island. 13 spots ranked by a local.",
   description:
-    "The 13 best pizza spots on Hilton Head Island and in Bluffton, ranked S to Skip. Wood-fired Neapolitan, NY-style, late-night, Detroit-square, and the takeout standards.",
+    "The 13 best pizza spots on Hilton Head Island and in Bluffton, ranked S to Skip: wood-fired Neapolitan, NY-style, late-night slices, and Detroit-square.",
   category: 'Dining',
   readTime: '6 min',
   publishedAt: '2026-04-26',
@@ -6356,6 +6373,7 @@ const postBestPizza: Post = {
 const postTripCost2026: Post = {
   slug: 'hilton-head-trip-cost-2026-real-numbers',
   title: 'What a Hilton Head Trip Actually Costs in 2026 (Real Numbers)',
+  seoTitle: 'What a Hilton Head Trip Costs in 2026 (Real Numbers)',
   excerpt:
     'Four real Hilton Head 2026 trip budgets: couples weekend, family week, golf trip, and snowbird month. Actual villa, golf, food, and bridge numbers.',
   description:
@@ -6432,7 +6450,7 @@ const postTripCost2026: Post = {
         },
         {
           kind: 'p',
-          html: "This is the trip I plan most for first-time couples. September is the smartest month on Hilton Head — pre-Labor Day rates have dropped, water is still 82°F, and the dinner reservations open up. A 2BR is overkill for two but the rate gap to a 1BR isn't worth it for three nights. See more on couples logistics in the <a href=\"/blog/hilton-head-honeymoon-7-day-itinerary\">7-day honeymoon itinerary</a> or the standalone <a href=\"/hilton-head-honeymoon\">honeymoon page</a>.",
+          html: "This is the trip I plan most for first-time couples. September is the smartest month on Hilton Head — pre-Labor Day rates have dropped, water is still 82°F, and the dinner reservations open up. A 2BR is overkill for two but the rate gap to a 1BR isn't worth it for three nights. See more on couples logistics on the <a href=\"/hilton-head-honeymoon\">honeymoon page</a>, or pick a dinner from the <a href=\"/blog/hilton-head-romantic-restaurants\">best restaurants for a honeymoon, anniversary, or proposal</a>.",
         },
       ],
     },
@@ -6614,6 +6632,7 @@ const postTripCost2026: Post = {
 const postLastCallJuly: Post = {
   slug: 'last-call-july-hilton-head-villa-availability',
   title: "Last-Call July 2026: What's Left for Hilton Head Villa Availability",
+  seoTitle: 'Last-Call July 2026: Hilton Head Villa Availability',
   excerpt:
     "Updated weekly: the Hilton Head villas still open for July 2026, by neighborhood. Real inventory honesty, real prices, and the weeks to pivot to.",
   description:
@@ -6993,6 +7012,7 @@ const postThreeWayCompare: Post = {
 const postGolfTiers: Post = {
   slug: 'hilton-head-golf-packages-course-tiers',
   title: "Hilton Head Golf Packages: Which Course Tier Is Right for Your Group",
+  seoTitle: 'Hilton Head Golf Packages: Which Course Tier Fits Your Group',
   excerpt:
     "Real golf-package math by tier. Harbour Town at the top, the workhorse mid-tier rounds, and the smart fourth-round picks that punch above price.",
   description:
@@ -7696,6 +7716,16 @@ export const posts: Post[] = [
   postWeatherMonthByMonth,
 ].sort((a, b) => a.featuredOrder - b.featuredOrder);
 
+/**
+ * Path to link to for a post slug. The best-time guide moved out of /blog to
+ * its own page and the old URL redirects, so links must use the new path.
+ */
+export function getPostPath(slug: string): string {
+  return slug === 'best-time-to-visit-hilton-head'
+    ? '/best-time-to-visit-hilton-head'
+    : `/blog/${slug}`;
+}
+
 export function getPostBySlug(slug: string): Post | undefined {
   return posts.find((p) => p.slug === slug);
 }
@@ -7735,7 +7765,7 @@ export const POST_RELATIONS: Record<string, PostRelation> = {
     industries: ['vacation-rentals'],
   },
   'hilton-head-restaurants-ranked-2026': {
-    posts: ['hilton-head-romantic-restaurants', 'hilton-head-things-to-do-ranked-2026', 'best-time-to-visit-hilton-head'],
+    posts: ['hilton-head-romantic-restaurants', 'hilton-head-things-to-do-ranked-2026', 'best-pizza-hilton-head-2026'],
     industries: ['restaurants'],
   },
   'hilton-head-things-to-do-ranked-2026': {
@@ -7787,7 +7817,7 @@ export const POST_RELATIONS: Record<string, PostRelation> = {
     industries: ['restaurants', 'water-activities', 'golf'],
   },
   'hilton-head-vs-myrtle-beach': {
-    posts: ['2026-best-places-to-stay-hilton-head', 'best-time-to-visit-hilton-head', 'hilton-head-things-to-do-ranked-2026'],
+    posts: ['2026-best-places-to-stay-hilton-head', 'hilton-head-trip-cost-2026-real-numbers', 'hilton-head-things-to-do-ranked-2026'],
     industries: ['vacation-rentals'],
   },
   'sea-pines-vs-palmetto-dunes': {
@@ -7799,11 +7829,11 @@ export const POST_RELATIONS: Record<string, PostRelation> = {
     industries: ['golf'],
   },
   'hilton-head-romantic-restaurants': {
-    posts: ['hilton-head-restaurants-ranked-2026', 'hilton-head-3-day-itinerary', 'best-time-to-visit-hilton-head'],
+    posts: ['hilton-head-restaurants-ranked-2026', 'hilton-head-3-day-itinerary', 'hilton-head-weekend-getaway'],
     industries: ['restaurants', 'weddings'],
   },
   'hilton-head-winter-guide': {
-    posts: ['best-time-to-visit-hilton-head', '2026-best-places-to-stay-hilton-head', 'hilton-head-romantic-restaurants'],
+    posts: ['hilton-head-weather-month-by-month', '2026-best-places-to-stay-hilton-head', 'hilton-head-romantic-restaurants'],
     industries: ['vacation-rentals', 'restaurants'],
   },
   'hilton-head-fishing-guide': {
@@ -7815,15 +7845,15 @@ export const POST_RELATIONS: Record<string, PostRelation> = {
     industries: ['family-activities', 'restaurants'],
   },
   'hilton-head-2026-hurricane-forecast': {
-    posts: ['best-time-to-visit-hilton-head', 'hilton-head-2026-bridge-construction', '2026-best-places-to-stay-hilton-head'],
+    posts: ['hilton-head-weather-month-by-month', 'hilton-head-2026-bridge-construction', '2026-best-places-to-stay-hilton-head'],
     industries: ['vacation-rentals'],
   },
   'hilton-head-2026-bridge-construction': {
-    posts: ['hilton-head-2026-hurricane-forecast', 'best-time-to-visit-hilton-head', 'hilton-head-weekend-getaway'],
+    posts: ['hilton-head-2026-hurricane-forecast', 'hilton-head-trip-cost-2026-real-numbers', 'hilton-head-weekend-getaway'],
     industries: ['vacation-rentals'],
   },
   'hilton-head-weekend-getaway': {
-    posts: ['hilton-head-3-day-itinerary', 'best-time-to-visit-hilton-head', '2026-best-places-to-stay-hilton-head'],
+    posts: ['hilton-head-3-day-itinerary', 'hilton-head-trip-cost-2026-real-numbers', '2026-best-places-to-stay-hilton-head'],
     industries: ['restaurants', 'vacation-rentals'],
   },
   'hilton-head-dolphin-tours': {
@@ -7833,6 +7863,34 @@ export const POST_RELATIONS: Record<string, PostRelation> = {
   'hilton-head-kayaking-guide': {
     posts: ['hilton-head-dolphin-tours', 'hilton-head-fishing-guide', 'shelter-cove-guide'],
     industries: ['water-activities', 'family-activities'],
+  },
+  'best-pizza-hilton-head-2026': {
+    posts: ['hilton-head-restaurants-ranked-2026', 'hilton-head-romantic-restaurants', 'hilton-head-with-kids'],
+    industries: ['pizza', 'restaurants'],
+  },
+  'hilton-head-trip-cost-2026-real-numbers': {
+    posts: ['2026-best-places-to-stay-hilton-head', 'hilton-head-weekend-getaway', 'hilton-head-7-day-itinerary'],
+    industries: ['vacation-rentals'],
+  },
+  'last-call-july-hilton-head-villa-availability': {
+    posts: ['2026-best-places-to-stay-hilton-head', 'sea-pines-vs-palmetto-dunes-vs-shelter-cove', 'hilton-head-with-kids'],
+    industries: ['vacation-rentals'],
+  },
+  'sea-pines-vs-palmetto-dunes-vs-shelter-cove': {
+    posts: ['sea-pines-guide', 'palmetto-dunes-guide', 'shelter-cove-guide'],
+    industries: ['vacation-rentals'],
+  },
+  'hilton-head-golf-packages-course-tiers': {
+    posts: ['hilton-head-golf-courses-ranked', 'hilton-head-golf-trip', 'rbc-heritage-2026-travel-guide'],
+    industries: ['golf'],
+  },
+  'hilton-head-spring-break-heritage-week-avoid': {
+    posts: ['rbc-heritage-2026-travel-guide', 'hilton-head-with-kids', 'hilton-head-weather-month-by-month'],
+    industries: ['family-activities', 'vacation-rentals'],
+  },
+  'hilton-head-weather-month-by-month': {
+    posts: ['hilton-head-winter-guide', 'hilton-head-2026-hurricane-forecast', 'best-hilton-head-beaches'],
+    industries: ['water-activities'],
   },
 };
 

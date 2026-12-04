@@ -14,9 +14,12 @@ export function generateStaticParams() {
 export default async function BlogOGImage({
   params,
 }: {
-  params: { slug: string };
+  // Next passes params as a Promise. Reading `params.slug` without awaiting
+  // gave undefined, so every post got the generic fallback title.
+  params: Promise<{ slug: string }>;
 }) {
-  const post = getPostBySlug(params.slug);
+  const { slug } = await params;
+  const post = getPostBySlug(slug);
   const title = post?.title || 'Hilton Ahead — Local Guide';
   const category = post?.category || 'Local Guide';
   const readTime = post?.readTime || '';

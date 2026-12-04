@@ -1,11 +1,16 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { AD_TIERS, getStripePriceId, type Tier } from '@/data/pricing';
-import { generatePageMetadata } from '@/app/lib/metadata';
+import {
+  generatePageMetadata,
+  getBreadcrumbSchema,
+  getFaqSchema,
+} from '@/app/lib/metadata';
 import { brand } from '@/data/brand';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 export const metadata: Metadata = generatePageMetadata({
-  title: `Advertise on ${brand.name} — display ads for Hilton Head operators`,
+  title: `Advertise on ${brand.name}: Reach Hilton Head Trip Planners`,
   description:
     'Reach travelers actively planning a Hilton Head trip. Self-serve display ad slots, monthly billing, full impression and click reporting. From $249/mo.',
   path: '/advertise',
@@ -53,9 +58,50 @@ function CheckoutButton({ tier }: { tier: Tier }) {
   );
 }
 
+/** Rendered in the FAQ section and mirrored in the FAQPage JSON-LD. */
+const ADVERTISE_FAQS = [
+  {
+    q: 'How do you measure impressions and clicks?',
+    a: 'Every slot fires a server-side event when it loads in a real browser, and again when the CTA is clicked. We deliver a monthly report with totals plus a 90-day rolling chart. We do not bill on bot traffic — anything we filter out as a bot does not count toward your impressions.',
+  },
+  {
+    q: 'How fast does the slot go live?',
+    a: 'Within one business day of payment. We need creative (logo, headline, body, link) — if you do not have copy ready we can write it for you in the same window.',
+  },
+  {
+    q: 'What if my category page is not listed?',
+    a: 'We open new page-display surfaces as the editorial calendar fills out. If you have a clear category match, ask — we will quote on adding the surface.',
+  },
+  {
+    q: 'Is this the same as the Featured / Signature partner program?',
+    a: 'No. The partner program is annual, includes editorial and newsletter inclusion, and gets you on every page in the footer. Ad slots are smaller, monthly, and live on one specific page surface. Both are sold; many businesses run both.',
+  },
+  {
+    q: 'Refund policy?',
+    a: 'Monthly subscriptions: cancel anytime, no proration. Story Sponsor (one-time): refundable for 7 days from purchase if the story has not been edited; non-refundable after that.',
+  },
+] as const;
+
 export default function AdvertisePage() {
+  const breadcrumb = getBreadcrumbSchema([
+    { name: 'Home', path: '/' },
+    { name: 'Advertise', path: '/advertise' },
+  ]);
+  const faqSchema = getFaqSchema(
+    ADVERTISE_FAQS.map(({ q, a }) => ({ question: q, answer: a })),
+  );
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+
       {/* Hero */}
       <section className="relative overflow-hidden bg-gradient-to-br from-ink via-ocean-deep to-ocean px-5 py-16 md:py-24">
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/60 to-transparent" />
@@ -179,28 +225,7 @@ export default function AdvertisePage() {
           Common questions
         </h2>
         <div className="space-y-px">
-          {[
-            {
-              q: 'How do you measure impressions and clicks?',
-              a: 'Every slot fires a server-side event when it loads in a real browser, and again when the CTA is clicked. We deliver a monthly report with totals plus a 90-day rolling chart. We do not bill on bot traffic — anything we filter out as a bot does not count toward your impressions.',
-            },
-            {
-              q: 'How fast does the slot go live?',
-              a: 'Within one business day of payment. We need creative (logo, headline, body, link) — if you do not have copy ready we can write it for you in the same window.',
-            },
-            {
-              q: 'What if my category page is not listed?',
-              a: 'We open new page-display surfaces as the editorial calendar fills out. If you have a clear category match, ask — we will quote on adding the surface.',
-            },
-            {
-              q: 'Is this the same as the Featured / Signature partner program?',
-              a: 'No. The partner program is annual, includes editorial and newsletter inclusion, and gets you on every page in the footer. Ad slots are smaller, monthly, and live on one specific page surface. Both are sold; many businesses run both.',
-            },
-            {
-              q: 'Refund policy?',
-              a: 'Monthly subscriptions: cancel anytime, no proration. Story Sponsor (one-time): refundable for 7 days from purchase if the story has not been edited; non-refundable after that.',
-            },
-          ].map(({ q, a }, i) => (
+          {ADVERTISE_FAQS.map(({ q, a }, i) => (
             <details key={i} className="group border-b border-rule-soft py-4 open:pb-5">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-4 text-sm font-semibold text-ink">
                 <span>{q}</span>
@@ -238,6 +263,14 @@ export default function AdvertisePage() {
             {brand.scheduling.calendly.label}
           </Link>
         </div>
+      </section>
+
+      <section className="border-t border-rule-soft px-5 py-12 md:py-16">
+        <RelatedLinks
+          path="/advertise"
+          heading="For Hilton Head businesses"
+          className="mx-auto max-w-5xl"
+        />
       </section>
     </>
   );

@@ -21,7 +21,7 @@ const PATH = '/hilton-head-tee-times';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Hilton Head Tee Times: Book Golf at Every Course (2026)',
   description:
-    "Book tee times at every Hilton Head Island golf course — Harbour Town, Palmetto Dunes, Sea Pines and more. Jump straight to each course's booking page or compare live tee times on GolfNow.",
+    "Book tee times at every Hilton Head Island golf course: Harbour Town, Palmetto Dunes, Sea Pines and more. Jump to each booking page or compare on GolfNow.",
   path: PATH,
   keywords: [
     'hilton head tee times',

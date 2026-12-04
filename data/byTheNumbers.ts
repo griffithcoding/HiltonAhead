@@ -406,9 +406,9 @@ export const FACTS: ReadonlyArray<Fact> = [
     number: 'Every April since 1969',
     label: 'RBC Heritage Presented by Boeing at Harbour Town',
     context:
-      'Played the week after The Masters. The only PGA Tour event in South Carolina. 2026 dates: April 13–19.',
-    source: 'PGA Tour',
-    sourceUrl: 'https://www.pgatour.com/tournaments/2026/rbc-heritage',
+      'Played the week after The Masters. The only PGA Tour event in South Carolina. 2027 dates: April 12–18.',
+    source: 'RBC Heritage',
+    sourceUrl: 'https://rbcheritage.com/',
   },
   {
     id: 'golf-harbour-yards',
@@ -676,3 +676,23 @@ export const HERO_FACT_IDS: ReadonlyArray<string> = [
   'activities-bike-paths',
   'hist-fraser',
 ];
+
+/** Facts shown on /move-to-hilton-head: what year-round life on the island looks like. */
+export const RELOCATION_FACT_IDS: ReadonlyArray<string> = [
+  'lodging-residents',
+  'lodging-visitors',
+  'climate-jan-high',
+  'climate-july-high',
+  'climate-sunshine',
+  'climate-hurricane-season',
+  'transport-only-road',
+  'transport-sav',
+  'activities-bike-paths',
+];
+
+/** Look facts up by id, in the order given. Unknown ids are skipped. */
+export function getFactsByIds(ids: ReadonlyArray<string>): Fact[] {
+  return ids
+    .map((id) => FACTS.find((f) => f.id === id))
+    .filter((f): f is Fact => f !== undefined);
+}

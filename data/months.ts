@@ -253,29 +253,29 @@ const raw: Omit<MonthData, 'prev' | 'next'>[] = [
       'Couples on shoulder-season getaways',
     ],
     watchOut: [
-      'Heritage week (Apr 13-19, 2026) doubles villa rates',
+      'Heritage week (Apr 12-18, 2027) doubles villa rates',
       'Pollen peaks early month',
       'Ocean still cool at 67°F',
     ],
     headline: 'The shoulder-season sweet spot. Heritage week is the asterisk.',
-    intro: "April is one of the best months on Hilton Head, with one large caveat: the second week. The <a href=\"/blog/rbc-heritage-2026-travel-guide\">RBC Heritage tournament</a> April 13-19 doubles rates and packs the island. Outside that week, April delivers 74°F afternoons, blooming dogwoods, dry weather, and quiet beaches.",
+    intro: "April is one of the best months on Hilton Head, with one large caveat: the second week. The <a href=\"/blog/rbc-heritage-2026-travel-guide\">RBC Heritage tournament</a> (April 12-18 in 2027) doubles rates and packs the island. Outside that week, April delivers 74°F afternoons, blooming dogwoods, dry weather, and quiet beaches.",
     whatItFeelsLike: "By week 1, the island is genuinely warm. Sunscreen weather. Locals start eating dinner outside again. Late afternoons hit 75-78°F. By Heritage week, energy is at fever pitch — plaid jackets, corporate hospitality tents, scoreboard cheers from Harbour Town. The week after Heritage feels like the calm after a storm and is one of the best weeks to be on the island.",
     recommendation: "Yes for weeks 1, 3, and 4. Yes for Heritage week if you're attending the tournament; no otherwise (rates double, restaurants overwhelmed, traffic surges). For a golf trip, late April is course-conditioning peak. For Easter, book 4-5 months ahead.",
     whatsOpen: "Everything seasonal is now open: surf school, sunset sails, paddleboard rentals, all charters, all golf in peak condition. The full restaurant slate is back. Heritage week brings Harbour Town parking restrictions and shuttle services.",
     packing: "Shorts and tees by day, light layer for evenings. One dressier outfit. Pack swim shorts even though water is still 67°F — by Mother's Day weekend, kids will want to swim. Sunscreen.",
     bestActivities: [
-      "<a href=\"/blog/rbc-heritage-2026-travel-guide\">RBC Heritage tournament</a> if attending (April 13-19)",
+      "<a href=\"/blog/rbc-heritage-2026-travel-guide\">RBC Heritage tournament</a> if attending (April 12-18, 2027)",
       'Golf the week before or after Heritage (peak conditioning, normal pricing)',
       'Bike rides through Sea Pines and the Forest Preserve',
       'Sunset sails resume reliable evening schedules',
       'Easter brunch at Old Fort Pub or May River Grill',
       'First swimmable beach days late month for kids',
     ],
-    bookingNotes: "Heritage week (April 13-19, 2026): book 9-10 months ahead. Easter week: 4-5 months ahead. The week after Heritage is genuinely available inside 4-6 weeks and is one of our favorite quiet pickups.",
+    bookingNotes: "Heritage week (April 12-18, 2027): book 9-10 months ahead. Easter week: 4-5 months ahead. The week after Heritage is genuinely available inside 4-6 weeks and is one of our favorite quiet pickups.",
     faq: [
       {
         q: 'Is April a good time to visit Hilton Head?',
-        a: 'Excellent, except Heritage week (April 13-19, 2026). Outside that week, April delivers 74°F afternoons, dry weather, course conditioning at peak, and rates 25% below summer. Heritage week itself doubles lodging and books out 9-10 months ahead.',
+        a: 'Excellent, except Heritage week (April 12-18, 2027). Outside that week, April delivers 74°F afternoons, dry weather, course conditioning at peak, and rates 25% below summer. Heritage week itself doubles lodging and books out 9-10 months ahead.',
       },
       {
         q: 'Should I visit during the RBC Heritage?',
@@ -762,6 +762,13 @@ export const months: MonthData[] = raw.map((m) => ({
   prev: neighbor(m.slug, -1),
   next: neighbor(m.slug, +1),
 }));
+
+/**
+ * Date of the last meaningful edit to the month data above. Feeds the
+ * sitemap's lastmod and the month pages' Article dateModified, so bump it
+ * whenever a month's content changes.
+ */
+export const MONTHS_UPDATED_AT = '2026-12-03';
 
 export function getMonthBySlug(slug: string): MonthData | undefined {
   return months.find((m) => m.slug === slug);

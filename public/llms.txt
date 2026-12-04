@@ -15,6 +15,23 @@ The brand operates on a single principle: the best of Hilton Head is never on th
 
 - [Hilton Head by the Numbers](https://www.hiltonahead.com/hilton-head-by-the-numbers): 60+ sourced facts about Hilton Head Island — geography, history, climate, lodging, golf, dining, transportation, ecology. Citable reference dataset published under CC BY 4.0.
 
+## Trip Planning
+
+- [Best Time to Visit Hilton Head](https://www.hiltonahead.com/best-time-to-visit-hilton-head): Month-by-month ranking of all 12 months by weather, water temperature, crowds, and lodging prices.
+- [Cost of a Hilton Head Trip](https://www.hiltonahead.com/cost-of-hilton-head-trip): Cost breakdown by lodging tier, food, activities, and transport, by party size and season, with a free calculator.
+- [Hilton Head Hurricane Season](https://www.hiltonahead.com/hilton-head-hurricane-season): Season dates (June 1 to November 30), how real the risk is, and how to protect a trip booked in that window.
+- [Hilton Head Tides](https://www.hiltonahead.com/hilton-head-tides): Live 7-day NOAA tide chart, plus when to hit the beach, find shells, and book dolphin tours.
+- [Flying Southwest to Hilton Head](https://www.hiltonahead.com/southwest-airlines-to-hilton-head): Southwest flies into Savannah (SAV), 45 minutes from the island. Current checked-bag fees, seat and cancellation rules by fare, and Rapid Rewards tips.
+- [Marriott Bonvoy Stays on Hilton Head](https://www.hiltonahead.com/marriott-bonvoy-stays-hilton-head): Every Marriott Bonvoy property on the island, ranked by a local, with cash vs points tradeoffs.
+- [Hilton Honors Stays on Hilton Head](https://www.hiltonahead.com/hilton-honors-stays-hilton-head): Every Hilton-family stay on Hilton Head and in Bluffton, with cash vs points math.
+- [Moving to Hilton Head](https://www.hiltonahead.com/move-to-hilton-head): Relocation help from locals, with sourced facts on year-round life on the island.
+
+## Golf
+
+- [Hilton Head Golf Courses: Map & Quiz](https://www.hiltonahead.com/hilton-head-golf-courses): 12 Hilton Head and Bluffton golf courses on one map, plus a quiz that ranks them for your handicap, scenery, budget, and trip length.
+- [Hilton Head Tee Times](https://www.hiltonahead.com/hilton-head-tee-times): Booking links for tee times at every Hilton Head Island course.
+- [Stay & Play Cost Estimator](https://www.hiltonahead.com/hilton-head-stay-and-play): Estimates a stay-and-play golf package by nights, rounds, and season.
+
 ## Comparisons (decision-stage guides)
 
 - [Hilton Head vs Kiawah](https://www.hiltonahead.com/hilton-head-vs-kiawah): Variety vs exclusivity. Hilton Head for families, dining variety, and 24 golf courses; Kiawah for golf-purist trips and a Charleston add-on.
@@ -26,7 +43,7 @@ The brand operates on a single principle: the best of Hilton Head is never on th
 
 ## Travel Guides
 
-- [Hilton Head Travel Blog](https://www.hiltonahead.com/blog): 32+ local-insider articles on stays, dining, activities, neighborhoods, golf, and trip logistics.
+- [Hilton Head Travel Blog](https://www.hiltonahead.com/blog): 33 local-insider articles on stays, dining, activities, neighborhoods, golf, and trip logistics.
 - [Hilton Head Golf Packages: Prices Compared](https://www.hiltonahead.com/hilton-head-golf-packages): Green fee vs. stay-and-play package rate at all 12 Hilton Head and Bluffton courses, with booking links.
 - [Hilton Head Sample Itineraries](https://www.hiltonahead.com/stories): Long-form sample itineraries (illustrative, not records of specific trips) — golf weekends, weddings, family weeks.
 - [Weather by Month](https://www.hiltonahead.com/hilton-head-weather): 12 month-by-month seasonal travel guides covering temperature, rainfall, crowds, and pricing.
@@ -44,6 +61,10 @@ The brand operates on a single principle: the best of Hilton Head is never on th
 - [Beach Vacations](https://www.hiltonahead.com/hilton-head-beaches)
 - [Oceanfront Villas](https://www.hiltonahead.com/hilton-head-oceanfront-villas)
 - [Winter Rental](https://www.hiltonahead.com/hilton-head-winter-rental)
+- [Spring Break](https://www.hiltonahead.com/hilton-head-spring-break)
+- [Thanksgiving Week](https://www.hiltonahead.com/hilton-head-thanksgiving)
+- [Harbour Town Villas](https://www.hiltonahead.com/harbour-town-villas)
+- [Bluffton](https://www.hiltonahead.com/bluffton-travel-planner)
 
 ## Neighborhoods
 
@@ -75,6 +96,14 @@ The brand operates on a single principle: the best of Hilton Head is never on th
 - [Wedding Venues](https://www.hiltonahead.com/local/weddings)
 - [Vacation Rentals](https://www.hiltonahead.com/local/vacation-rentals)
 - [Shopping](https://www.hiltonahead.com/local/shopping)
+- [Pizza](https://www.hiltonahead.com/local/pizza)
+- [Fishing Charters](https://www.hiltonahead.com/local/fishing-charters)
+- [Dolphin Tours](https://www.hiltonahead.com/local/dolphin-tours)
+- [Photographers](https://www.hiltonahead.com/local/photographers)
+- [Lessons & Instructors](https://www.hiltonahead.com/local/lessons)
+- [Transportation](https://www.hiltonahead.com/local/transportation)
+- [Real Estate Agents](https://www.hiltonahead.com/local/real-estate)
+- [Home Services](https://www.hiltonahead.com/local/home-services)
 
 ## Optional
 

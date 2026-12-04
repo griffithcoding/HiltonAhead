@@ -17,7 +17,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = generatePageMetadata({
   title: 'Local Guide: Hilton Head Island Travel Tips for 2026',
   description:
-    'Local guides to Hilton Head neighborhoods, restaurants, golf, beaches, and 2026 travel tips. Ranked tier lists and honest reviews from someone who actually lives here.',
+    'Local guides to Hilton Head neighborhoods, restaurants, golf, and beaches. Ranked tier lists and honest reviews from someone who actually lives here.',
   path: '/blog',
   keywords: [
     'Hilton Head travel guide',
@@ -67,8 +67,8 @@ export default function BlogIndexPage() {
             as="h1"
             number="№ 01"
             eyebrow="Local Guide"
-            plain="Written by someone who"
-            italic="actually lives here."
+            plain="Hilton Head travel guides,"
+            italic="written by someone who lives here."
           />
           <p className="mt-6 max-w-[620px] text-[15px] leading-[1.7] text-ink-soft md:text-[17px]">
             No SEO-farm junk. No &ldquo;top 25&rdquo; lists copied from the

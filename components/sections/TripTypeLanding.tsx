@@ -22,6 +22,7 @@ import {
   getTripTypeDisplayName,
 } from '@/data/tripTypes';
 import { getStoryBySlug } from '@/data/stories';
+import { getPostPath } from '@/data/posts';
 
 interface Props {
   trip: TripType;
@@ -99,7 +100,7 @@ export default function TripTypeLandingPage({ trip }: Props) {
               )}
               {trip.blogPostSlug && (
                 <Link
-                  href={`/blog/${trip.blogPostSlug}`}
+                  href={getPostPath(trip.blogPostSlug)}
                   className="link-underline inline-flex items-center gap-2 px-2 py-3 text-[12px] font-medium uppercase tracking-[0.22em] text-ink"
                 >
                   Read the full guide ↓
@@ -332,7 +333,7 @@ export default function TripTypeLandingPage({ trip }: Props) {
           <section className="mt-16">
             <h3 className="eyebrow text-ink-soft">Deeper on the island</h3>
             <Link
-              href={`/blog/${trip.blogPostSlug}`}
+              href={getPostPath(trip.blogPostSlug)}
               className="mt-4 block text-[18px] italic leading-[1.4] text-ink transition-colors hover:text-coral md:text-[22px]"
             >
               → Read the long-form guide. Logistics, pricing, and the three

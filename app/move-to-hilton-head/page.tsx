@@ -1,10 +1,13 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import LeadInquiryForm, { type LeadField } from '@/components/leads/LeadInquiryForm';
 import { generatePageMetadata, getBreadcrumbSchema } from '@/app/lib/metadata';
 import { brand } from '@/data/brand';
+import { RELOCATION_FACT_IDS, getFactsByIds } from '@/data/byTheNumbers';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Move to Hilton Head Island — local-vetted relocation help',
+  title: 'Moving to Hilton Head Island: Local-Vetted Relocation Help',
   description:
     'Thinking about moving to Hilton Head? Locals walking you through neighborhoods, schools, taxes, and the right realtor for your situation. Free initial call.',
   path: '/move-to-hilton-head',
@@ -63,6 +66,7 @@ export default function MoveToHiltonHeadPage() {
     { name: 'Home', path: '/' },
     { name: 'Move to Hilton Head', path: '/move-to-hilton-head' },
   ]);
+  const relocationFacts = getFactsByIds(RELOCATION_FACT_IDS);
 
   return (
     <>
@@ -105,7 +109,7 @@ export default function MoveToHiltonHeadPage() {
             },
           ].map(({ h, b }) => (
             <div key={h} className="rounded-2xl border border-rule-soft bg-sand-soft p-5">
-              <h3 className="mb-2 text-sm font-bold uppercase tracking-wider text-coral">{h}</h3>
+              <h2 className="mb-2 text-sm font-bold uppercase tracking-wider text-coral">{h}</h2>
               <p className="text-sm leading-relaxed text-ink-soft">{b}</p>
             </div>
           ))}
@@ -133,6 +137,43 @@ export default function MoveToHiltonHeadPage() {
 
       </section>
 
+      {/* Sourced facts from data/byTheNumbers.ts: what year-round life looks like. */}
+      <section className="border-t border-rule-soft px-5 py-12 md:py-16">
+        <div className="mx-auto max-w-4xl">
+          <p className="eyebrow mb-2 text-coral">Year-round life, in numbers</p>
+          <h2 className="display text-2xl font-medium text-ink md:text-3xl">
+            What living on Hilton Head Island looks like
+          </h2>
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-soft">
+            A few sourced figures worth knowing before you move. The full list
+            is on our{' '}
+            <Link href="/hilton-head-by-the-numbers" className="underline hover:text-ink">
+              Hilton Head by the numbers
+            </Link>{' '}
+            page.
+          </p>
+          <ul className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {relocationFacts.map((fact) => (
+              <li
+                key={fact.id}
+                className="rounded-2xl border border-rule-soft bg-sand-soft p-5"
+              >
+                <p className="display text-3xl text-ink">{fact.number}</p>
+                <p className="mt-1 text-sm font-medium text-ink">{fact.label}</p>
+                {fact.context && (
+                  <p className="mt-2 text-sm leading-relaxed text-ink-soft">
+                    {fact.context}
+                  </p>
+                )}
+                <p className="mt-3 text-[11px] uppercase tracking-[0.18em] text-ink-soft">
+                  Source: {fact.source}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       <section className="border-t border-rule-soft bg-sand-soft/40 px-5 py-12 md:py-16">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="display mb-4 text-xl font-medium text-ink md:text-2xl">
@@ -146,6 +187,14 @@ export default function MoveToHiltonHeadPage() {
             with one line about your timeline and we&rsquo;ll reply same business day.
           </p>
         </div>
+      </section>
+
+      <section className="border-t border-rule-soft px-5 py-12 md:py-16">
+        <RelatedLinks
+          path="/move-to-hilton-head"
+          heading="Before you move"
+          className="mx-auto max-w-5xl"
+        />
       </section>
     </>
   );

@@ -15,6 +15,7 @@ import { photos } from '@/data/photos';
 import {
   generatePageMetadata,
   getBlogPostingSchema,
+  getBlogShareImageUrl,
   getBreadcrumbSchema,
   getItemListSchema,
   getReviewSchema,
@@ -68,10 +69,15 @@ export async function generateMetadata({
       path: `/blog/${slug}`,
     });
   return generatePageMetadata({
-    title: post.title,
+    title: post.seoTitle ?? post.title,
+    ogTitle: post.title,
     description: post.description,
     path: `/blog/${post.slug}`,
     keywords: post.keywords,
+    // The post's own share card (opengraph-image.tsx in this folder). Without
+    // this the site-wide image is used for every post.
+    ogImage: getBlogShareImageUrl(post.slug),
+    ogImageAlt: post.title,
   });
 }
 

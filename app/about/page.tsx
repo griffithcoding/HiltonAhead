@@ -18,7 +18,7 @@ import { tripPlanningEnabled } from '@/data/features';
 export const metadata: Metadata = generatePageMetadata({
   title: 'About: An Independent Travel Guide to Hilton Head',
   description:
-    'Hilton Ahead is a locally-run travel guide to Hilton Head Island: honest picks for where to stay, eat, play golf, and spend a beach day, from a full-time island resident.',
+    'Hilton Ahead is a locally-run travel guide to Hilton Head Island: honest picks for where to stay, eat, golf, and spend a beach day, from a full-time resident.',
   path: '/about',
   keywords: [
     'Hilton Head local travel guide',

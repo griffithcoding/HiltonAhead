@@ -18,11 +18,12 @@ import {
   type EventEntry,
 } from '@/data/events';
 import { events2027 } from '@/data/events2027';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'Hilton Head Events 2026: The Local Calendar',
   description:
-    "A local's calendar of Hilton Head Island events for 2026. RBC Heritage, Wine & Food Festival, Concours d'Elegance, holiday lights, and the recurring weekly programs.",
+    "A local's calendar of Hilton Head Island events for 2026: RBC Heritage, Wine & Food Festival, Concours d'Elegance, holiday lights, and weekly programs.",
   path: '/events',
   keywords: [
     'Hilton Head events 2026',
@@ -269,7 +270,7 @@ export default function EventsPage() {
               <span aria-hidden="true">→</span>
             </Link>
             <Link
-              href="/blog/best-time-to-visit-hilton-head"
+              href="/best-time-to-visit-hilton-head"
               className="link-underline inline-flex items-center gap-2 px-2 py-3 text-[12px] font-medium uppercase tracking-[0.22em] text-ink"
             >
               See the weather guide ↓
@@ -277,6 +278,8 @@ export default function EventsPage() {
           </div>
         </section>
         )}
+
+        <RelatedLinks path="/events" className="my-20 md:my-24" />
       </div>
 
       <FinalCta />

@@ -12,6 +12,8 @@ import {
   getPersonSchema,
 } from '@/app/lib/metadata';
 import { founder } from '@/data/founder';
+import { brand } from '@/data/brand';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'Founder: William Griffith — Hilton Ahead Travel Co.',
@@ -77,8 +79,8 @@ export default function FounderPage() {
             as="h1"
             number="№ 01"
             eyebrow="Bio"
-            plain="HiltonAhead&rsquo;s"
-            italic="Founder:"
+            plain={`${founder.name},`}
+            italic={`founder of ${brand.name}.`}
           />
         </section>
 
@@ -112,8 +114,37 @@ export default function FounderPage() {
             July.
           </p>
 
+          {/* Topics and contact come from data/founder.ts. */}
+          <h2 className="display mt-12 text-[24px] leading-[1.15] text-ink md:text-[30px]">
+            What I cover on Hilton Head
+          </h2>
+          <ul className="mt-6 grid grid-cols-1 gap-x-8 gap-y-2 text-[15px] leading-[1.65] text-ink-soft sm:grid-cols-2 md:text-[16px]">
+            {founder.knowsAbout.map((topic) => (
+              <li key={topic} className="border-b border-ink/10 pb-2">
+                {topic}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-8 text-[15px] leading-[1.75] text-ink-soft md:text-[16px]">
+            Questions, corrections, or a tip about something that changed on
+            the island? Write me at{' '}
+            <a
+              href={`mailto:${founder.email}`}
+              className="link-underline text-ink hover:text-sunset"
+            >
+              {founder.email}
+            </a>
+            .
+          </p>
+
           <Divider ornament="palmetto" className="my-12 text-gold" />
         </div>
+
+        <RelatedLinks
+          path="/founder"
+          heading="More about the guide"
+          className="mb-20 md:mb-24"
+        />
       </div>
 
       <FinalCta />

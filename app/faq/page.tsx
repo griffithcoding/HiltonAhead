@@ -13,17 +13,18 @@ import {
 import { faqAll, faqClusters } from '@/data/faq';
 import { brand } from '@/data/brand';
 import { tripPlanningEnabled } from '@/data/features';
+import RelatedLinks from '@/components/ui/RelatedLinks';
 
 const FAQ_PATH = '/faq';
 
 export const metadata: Metadata = generatePageMetadata({
   title: tripPlanningEnabled
     ? 'Hilton Head Travel FAQ — Pricing, Timing, Lodging, Golf'
-    : 'Hilton Head Travel FAQ — Timing, Lodging, Golf, Getting Around',
+    : 'Hilton Head FAQ: Timing, Lodging, Golf & Getting Around',
   description:
   tripPlanningEnabled
-    ? 'Direct answers to the questions travelers ask before booking a Hilton Head trip. Pricing, booking windows, neighborhood differences, golf access, family travel, and how Hilton Ahead works.'
-    : 'Direct answers to the questions travelers ask before booking a Hilton Head trip. Booking windows, neighborhood differences, golf access, family travel, and how Hilton Ahead works.',
+    ? 'Direct answers to the questions travelers ask before booking a Hilton Head trip: pricing, booking windows, neighborhoods, golf access, and family travel.'
+    : 'Direct answers to the questions travelers ask before booking a Hilton Head trip: booking windows, neighborhoods, golf access, family travel, and getting around.',
   path: FAQ_PATH,
   keywords: [
     'Hilton Head FAQ',
@@ -80,8 +81,8 @@ export default function FaqPage() {
             as="h1"
             number="№ 01"
             eyebrow="Frequently Asked"
-            plain="Direct answers to the"
-            italic="questions before you book."
+            plain="Hilton Head FAQ:"
+            italic="direct answers before you book."
           />
 
           <p className="mt-8 max-w-[680px] text-[16px] leading-[1.75] text-ink-soft md:text-[17px]">
@@ -193,6 +194,8 @@ export default function FaqPage() {
             </section>
           ))}
         </div>
+
+        <RelatedLinks path="/faq" className="my-20 md:my-24" />
       </div>
 
       <FinalCta />

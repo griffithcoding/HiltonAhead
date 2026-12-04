@@ -101,7 +101,7 @@ const fallGolfWeekend: Story = {
 
   seoTitle: 'Hilton Head Fall Golf Weekend: A Sample Itinerary',
   metaDescription:
-    'A sample itinerary: eight college roommates, three Hilton Head courses, two villas, one well-paced October weekend. The day-by-day, costs, and what makes the trip work.',
+    'A sample itinerary: eight college roommates, three Hilton Head courses, two villas, one well-paced October weekend. Day by day, with costs.',
   keywords: [
     'Hilton Head golf weekend',
     'Harbour Town golf',
@@ -268,7 +268,7 @@ const octoberVillaWedding: Story = {
   articleSection: 'Weddings',
 
   title: {
-    plain: 'An October villa wedding,',
+    plain: 'An October villa wedding on Hilton Head,',
     italic: 'planned around the guests.',
   },
   hook:
@@ -408,7 +408,7 @@ const summerFamilyWeek: Story = {
 
   seoTitle: 'Hilton Head Summer Family Week: A Sample 8-Day Itinerary',
   metaDescription:
-    'A sample itinerary: two parents, four kids ages 4 to 13, one grandmother, eight days at Palmetto Dunes. The full Hilton Head family week — camps, dinners, rainy-day plays, and a vacation for the parents too.',
+    'A sample Hilton Head family week: two parents, four kids ages 4 to 13, a grandmother, and eight days at Palmetto Dunes. Camps, dinners, and rainy-day plans.',
   keywords: [
     'Hilton Head family week',
     'Palmetto Dunes family vacation',

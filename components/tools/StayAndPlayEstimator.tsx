@@ -83,9 +83,9 @@ export default function StayAndPlayEstimator() {
     <section className="not-prose my-12 rounded-md border border-ocean-deep/20 bg-cream-deep/30 p-6 md:p-8">
       <header>
         <div className="eyebrow text-coral">Stay-and-play · estimator</div>
-        <h3 className="display mt-2 text-[24px] leading-[1.15] text-ink md:text-[28px]">
+        <h2 className="heading-plain display mt-2 text-[24px] leading-[1.15] text-ink md:text-[28px]">
           What will the trip actually cost?
-        </h3>
+        </h2>
         <p className="mt-2 max-w-[560px] text-[14px] leading-[1.6] text-ink-soft">
           Rough math using average green fees across the 12 courses, typical
           lodging rates, and seasonal multipliers. Real numbers vary
