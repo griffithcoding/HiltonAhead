@@ -123,3 +123,84 @@ test('homepage passes the axe scan', async ({ page }) => {
   await expect(page.locator('#for-business-band')).toBeVisible();
   await expectNoSeriousA11yViolations(page);
 });
+
+// ——— The "List your business" header button ———
+
+test('header button is on the homepage and leads to the hub', async ({ page }) => {
+  await page.goto('/');
+  await page.waitForFunction(gtagReady);
+  const header = page.locator('[data-site-header]');
+  const cta = header.getByRole('link', { name: 'List your business' });
+  await expect(cta).toBeVisible();
+  await expect(cta).toHaveAttribute('href', '/for-business');
+  await expect(header.getByRole('link', { name: 'Business Login' }).first()).toBeAttached();
+  await cta.click();
+  await expect(page).toHaveURL(/\/for-business$/);
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  const click = (await events(page)).find((e) => e.name === 'business_cta_click');
+  expect(click!.params).toMatchObject({ cta_location: 'header', page_path: '/' });
+});
+
+test('header button is on a page with the plain header too', async ({ page }) => {
+  await page.goto('/faq');
+  const cta = page.locator('[data-site-header]').getByRole('link', { name: 'List your business' });
+  await expect(cta).toBeVisible();
+  await expect(cta).toHaveAttribute('href', '/for-business');
+});
+
+for (const width of [768, 1024, 1280, 1440]) {
+  for (const path of ['/', '/faq']) {
+    test(`header fits at ${width}px on ${path}`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto(path);
+      const m = await page.locator('[data-site-header]').evaluate((header) => {
+        const mark = header.querySelector('.display')!;
+        const items = [...header.querySelectorAll('nav > *')].filter(
+          (el) => (el as HTMLElement).offsetParent !== null,
+        );
+        // The wordmark's text box, not its element box: the element can be
+        // squeezed narrower than the words it holds.
+        const text = document.createRange();
+        text.selectNodeContents(mark);
+        return {
+          markTextRight: text.getBoundingClientRect().right,
+          navLeft: Math.min(...items.map((el) => el.getBoundingClientRect().left)),
+          maxRight: Math.max(...items.map((el) => el.getBoundingClientRect().right)),
+          markHeight: mark.getBoundingClientRect().height,
+          markFont: parseFloat(getComputedStyle(mark).fontSize),
+          pageOverflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+        };
+      });
+      expect(m.maxRight).toBeLessThanOrEqual(width);
+      expect(m.pageOverflow).toBeLessThanOrEqual(0);
+      // The nav does not run over the wordmark.
+      expect(m.navLeft).toBeGreaterThanOrEqual(m.markTextRight);
+      // Wordmark still on one line. At 768 it already took two lines before
+      // the button existed (44px tall at 22px on /, 60px at 30px on /faq),
+      // so there the check is "no worse than that".
+      const lines = width === 768 ? 2 : 1;
+      expect(m.markHeight).toBeLessThanOrEqual(m.markFont * lines + m.markFont * 0.3);
+    });
+  }
+}
+
+test('mobile menu carries the business link', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto('/');
+  await page.waitForFunction(gtagReady);
+  const drawer = page.getByRole('dialog', { name: 'Site navigation' });
+  // The button does nothing until the page has hydrated, so retry the click.
+  await expect(async () => {
+    await page.getByRole('button', { name: 'Open menu' }).click({ timeout: 1000 });
+    await expect(drawer).toBeVisible({ timeout: 1000 });
+  }).toPass();
+  const cta = drawer.getByRole('link', { name: 'List your business' });
+  await expect(cta).toBeVisible();
+  await expect(cta).toHaveAttribute('href', '/for-business');
+  await expect(drawer.getByRole('link', { name: 'Business Login' })).toBeVisible();
+  await cta.click();
+  await expect(page).toHaveURL(/\/for-business$/);
+  await expect(drawer).toHaveCount(0); // the drawer closed
+  const click = (await events(page)).find((e) => e.name === 'business_cta_click');
+  expect(click!.params).toMatchObject({ cta_location: 'mobile_menu', page_path: '/' });
+});

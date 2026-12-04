@@ -10,13 +10,21 @@ type BusinessCtaLinkProps = {
   location: 'header' | 'mobile_menu' | 'business_band' | 'offer_hero' | 'hub';
   /** `primary`: filled pill. `quiet`: outline pill that takes the surrounding text colour. */
   variant?: 'primary' | 'quiet';
+  /** `compact` for the header row, `large` for the mobile drawer. */
+  size?: 'default' | 'compact' | 'large';
   className?: string;
   onClick?: () => void;
   children: ReactNode;
 };
 
 const BASE =
-  'inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full border px-5 py-2.5 text-[12px] font-medium uppercase tracking-[0.12em] transition';
+  'inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full border font-medium uppercase transition';
+
+const SIZE: Record<NonNullable<BusinessCtaLinkProps['size']>, string> = {
+  default: 'px-5 py-2.5 text-[12px] tracking-[0.12em]',
+  compact: 'px-3.5 py-2 text-[11px] tracking-[0.12em]',
+  large: 'px-6 py-4 text-[12px] tracking-[0.18em]',
+};
 
 const VARIANT: Record<NonNullable<BusinessCtaLinkProps['variant']>, string> = {
   primary:
@@ -32,6 +40,7 @@ export default function BusinessCtaLink({
   href,
   location,
   variant = 'primary',
+  size = 'default',
   className = '',
   onClick,
   children,
@@ -40,7 +49,7 @@ export default function BusinessCtaLink({
     <Link
       href={href}
       data-business-cta={location}
-      className={`${BASE} ${VARIANT[variant]} ${className}`.trim()}
+      className={`${BASE} ${SIZE[size]} ${VARIANT[variant]} ${className}`.trim()}
       onClick={() => {
         trackBusinessPath('business_cta_click', { cta_location: location });
         onClick?.();

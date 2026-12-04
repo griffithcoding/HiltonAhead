@@ -6,6 +6,7 @@ import { tripPlanningEnabled } from '@/data/features';
 import { brand } from '@/data/brand';
 import { nav } from '@/data/nav';
 import AdminNavLink from '@/components/AdminNavLink';
+import BusinessCtaLink from '@/components/business/BusinessCtaLink';
 
 /**
  * Mobile-only header menu (md:hidden).
@@ -137,6 +138,18 @@ export default function MobileMenu({ tone = 'ink' }: { tone?: 'ink' | 'light' })
             <div className="mt-2 py-2" onClick={() => setOpen(false)}>
               <AdminNavLink />
             </div>
+
+            {/* The way into /for-business */}
+            <BusinessCtaLink
+              href={nav.businessCta.href}
+              location="mobile_menu"
+              size="large"
+              variant={tripPlanningEnabled ? 'quiet' : 'primary'}
+              className="mt-6"
+              onClick={() => setOpen(false)}
+            >
+              {nav.businessCta.label}
+            </BusinessCtaLink>
 
             {/* Business owner portal — always visible */}
             <Link

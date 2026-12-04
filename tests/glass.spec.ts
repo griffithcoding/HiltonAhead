@@ -140,6 +140,33 @@ test('display and eyebrow text turn light on a photo', async ({ page }) => {
   expect(await color('[data-hero-panel] .eyebrow')).not.toBe('rgb(74, 92, 102)'); // ink-soft
 });
 
+test('header tagline shows wherever there is room for it', async ({ page }) => {
+  const tagline = page.locator('[data-site-header] a .eyebrow');
+  // Plain header: from 640px up.
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto('/faq');
+  await expect(tagline).toBeVisible();
+  await expect(tagline).toHaveText(/Independent travel guide/);
+  // Glass bar: between 640 and 768 only. Beside the nav there is no room.
+  await page.goto('/');
+  await expect(tagline).toBeHidden();
+  await page.setViewportSize({ width: 700, height: 900 });
+  await expect(tagline).toBeVisible();
+});
+
+for (const path of ['/', '/faq']) {
+  test(`header dropdown opens on keyboard focus on ${path}`, async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.goto(path);
+    const trigger = page.locator('[data-site-header] nav a[aria-haspopup="true"]').first();
+    const menu = page.locator('[data-site-header] nav [role="menu"]').first();
+    await expect(menu).toBeHidden();
+    await trigger.focus();
+    await expect(menu).toBeVisible();
+    await expect.poll(() => menu.evaluate((el) => getComputedStyle(el).opacity)).toBe('1');
+  });
+}
+
 test('Plan today card links to the three live tools', async ({ page }) => {
   await page.goto('/');
   const card = page.locator('[data-plan-today]');

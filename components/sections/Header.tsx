@@ -4,6 +4,7 @@ import { brand } from '@/data/brand';
 import { nav } from '@/data/nav';
 import { hero } from '@/data/hero';
 import AdminNavLink from '@/components/AdminNavLink';
+import BusinessCtaLink from '@/components/business/BusinessCtaLink';
 import MobileMenu from '@/components/MobileMenu';
 import SearchBar from '@/components/search/SearchBar';
 
@@ -59,12 +60,15 @@ export default function Header({
         )}
         <Link
           href="/"
-          className={`group flex min-w-0 flex-col gap-0 -my-1 transition${glass ? ' relative' : ''}`}
+          // Keep a space before every `${…}` in these class strings: Tailwind
+          // reads the source text, and a class glued to an expression
+          // (`sm:block${…}`) is never generated.
+          className={`group flex min-w-0 flex-col gap-0 -my-1 transition ${glass ? 'relative' : ''}`}
         >
           <span
             className={
               glass
-                ? 'display whitespace-nowrap text-[22px] leading-none tracking-[-0.02em] sm:text-[26px] md:whitespace-normal md:text-[22px] lg:whitespace-nowrap lg:text-[30px]'
+                ? 'display whitespace-nowrap text-[22px] leading-none tracking-[-0.02em] sm:text-[26px] md:whitespace-normal md:text-[22px] lg:whitespace-nowrap lg:text-[26px]'
                 : 'display text-[22px] leading-none tracking-[-0.02em] text-ink sm:text-[26px] md:text-[30px]'
             }
           >
@@ -72,15 +76,17 @@ export default function Header({
           </span>
           {/* On the glass bar the tagline has no room beside the nav. */}
           <span
-            className={`eyebrow mt-1.5 hidden text-ink-soft sm:block${glass ? ' md:hidden' : ''}`}
+            className={`eyebrow mt-1.5 hidden text-ink-soft sm:block ${glass ? 'md:hidden' : ''}`}
           >
             Independent travel guide · Hilton Head Island
           </span>
         </Link>
 
-        {/* Desktop nav (md+) */}
+        {/* Desktop nav (md+). The glass bar is padded, so it has less room
+            than the plain header: at xl, where both pills show, its gaps and
+            wordmark are a step smaller. */}
         <nav
-          className={`hidden items-center gap-6 whitespace-nowrap text-[13px] md:flex lg:gap-8 xl:gap-6${glass ? ' relative' : ''}`}
+          className={`hidden items-center gap-6 whitespace-nowrap text-[13px] md:flex lg:gap-8 ${glass ? 'relative xl:gap-5' : 'xl:gap-6'}`}
         >
           {nav.links.map((link) =>
             link.children && link.children.length > 0 ? (
@@ -104,15 +110,15 @@ export default function Header({
                 <div
                   role="menu"
                   aria-label={`${link.label} submenu`}
-                  className={`invisible absolute left-1/2 top-full z-40 mt-3 min-w-[180px] -translate-x-1/2 rounded-md border border-ink/10 bg-cream p-1.5 opacity-0 shadow-[0_12px_32px_-16px_rgba(11,42,53,0.25)] transition-[opacity,visibility] duration-150 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100${glass ? ' on-solid' : ''}`}
+                  className={`invisible absolute left-1/2 top-full z-40 mt-3 min-w-[180px] -translate-x-1/2 rounded-md border border-ink/10 bg-cream p-1.5 opacity-0 shadow-[0_12px_32px_-16px_rgba(11,42,53,0.25)] transition-[opacity,visibility] duration-150 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 ${glass ? 'on-solid' : ''}`}
                 >
                   {link.children.map((child) => (
                     <Link
                       key={child.href}
                       href={child.href}
                       role="menuitem"
-                      className={`block rounded-sm px-3 py-2 text-[13px] text-ink/85 transition-colors hover:bg-ink/[0.04] hover:text-ink${
-                        child.href === nav.businessPortal.href ? ' xl:hidden' : ''
+                      className={`block rounded-sm px-3 py-2 text-[13px] text-ink/85 transition-colors hover:bg-ink/[0.04] hover:text-ink ${
+                        child.href === nav.businessPortal.href ? 'xl:hidden' : ''
                       }`}
                     >
                       {child.label}
@@ -144,6 +150,20 @@ export default function Header({
           >
             {nav.businessPortal.label}
           </Link>
+          {/* xl+: the way into /for-business. Below xl it would push the nav
+              over the wordmark, so the Businesses dropdown and the mobile
+              menu carry the same link there. Filled unless the trip-planning
+              button is on, which is then the one filled button. */}
+          <span className="hidden xl:inline-flex">
+            <BusinessCtaLink
+              href={nav.businessCta.href}
+              location="header"
+              size="compact"
+              variant={tripPlanningEnabled ? 'quiet' : 'primary'}
+            >
+              {nav.businessCta.label}
+            </BusinessCtaLink>
+          </span>
           {tripPlanningEnabled && (
           <Link
             href={brand.cta.bookingPagePath}

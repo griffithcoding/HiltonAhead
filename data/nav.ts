@@ -1,4 +1,5 @@
 import { servicesEnabled } from '@/data/features';
+import { forBusiness } from '@/data/forBusiness';
 
 type NavChild = {
   readonly href: string;
@@ -15,6 +16,8 @@ type Nav = {
   readonly links: ReadonlyArray<NavLink>;
   /** Always-visible entry to the business owner portal (/business). */
   readonly businessPortal: { readonly href: string; readonly label: string };
+  /** "List your business": the header and mobile-menu button into /for-business. */
+  readonly businessCta: { readonly href: string; readonly label: string };
   readonly statusPill: { readonly label: string };
 };
 
@@ -93,6 +96,7 @@ const baseNav: Nav = {
   ],
   // /business redirects to /business/login when the visitor isn't signed in.
   businessPortal: { href: '/business', label: 'Business Login' },
+  businessCta: { href: forBusiness.path, label: forBusiness.cta.list },
   statusPill: { label: 'Booking Summer 2027' },
 };
 
