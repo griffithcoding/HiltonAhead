@@ -102,6 +102,55 @@ function alphaOf(color: string): number {
   return parts.length >= 4 ? parts[3] : 1;
 }
 
+/** Start time of the page's largest contentful paint, in milliseconds. */
+async function readLcp(page: Page): Promise<number> {
+  return page.evaluate(
+    () =>
+      new Promise<number>((resolve) => {
+        let latest = 0;
+        const observer = new PerformanceObserver((list) => {
+          for (const entry of list.getEntries()) latest = entry.startTime;
+        });
+        observer.observe({ type: 'largest-contentful-paint', buffered: true });
+        // Buffered entries arrive in a later task; give them time to land.
+        setTimeout(() => {
+          observer.disconnect();
+          resolve(latest);
+        }, 1000);
+      }),
+  );
+}
+
+test('homepage LCP is within 2.5s on a throttled phone (opt-in)', async ({ page, browserName }) => {
+  test.skip(
+    !process.env.MEASURE_LCP || browserName !== 'chromium',
+    'run with MEASURE_LCP=1 against a production build',
+  );
+  test.setTimeout(120_000);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/'); // warm the image optimiser cache
+  const cdp = await page.context().newCDPSession(page);
+  await cdp.send('Network.enable');
+  // A first visit: the server has the resized photo ready, the browser has nothing.
+  await cdp.send('Network.setCacheDisabled', { cacheDisabled: true });
+  await cdp.send('Network.emulateNetworkConditions', {
+    offline: false,
+    latency: 150,
+    downloadThroughput: 1.6e6 / 8,
+    uploadThroughput: 750e3 / 8,
+  });
+  await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });
+  const samples: number[] = [];
+  for (let i = 0; i < 3; i++) {
+    await page.goto('/', { waitUntil: 'load' });
+    samples.push(await readLcp(page));
+  }
+  samples.sort((a, b) => a - b);
+  console.log(`homepage LCP on a throttled phone, ms: ${samples.map(Math.round).join(', ')}`);
+  expect(samples[0], 'an LCP entry was recorded').toBeGreaterThan(0);
+  expect(samples[1], `median of ${samples.join(', ')} ms`).toBeLessThanOrEqual(2500);
+});
+
 test('homepage hero keeps its H1 and sits on a photo hero', async ({ page }) => {
   await page.goto('/');
   const h1 = page.getByRole('heading', { level: 1 });
