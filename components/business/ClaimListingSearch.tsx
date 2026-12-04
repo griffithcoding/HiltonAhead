@@ -1,6 +1,14 @@
 'use client';
 
-import { useId, useMemo, useRef, useState, type FormEvent } from 'react';
+import {
+  useCallback,
+  useEffect,
+  useId,
+  useMemo,
+  useRef,
+  useState,
+  type FormEvent,
+} from 'react';
 import Link from 'next/link';
 import { trackBusinessPath } from '@/app/lib/analytics';
 import {
@@ -37,6 +45,7 @@ export default function ClaimListingSearch({ listings, location }: ClaimListingS
   const inputId = useId();
   const hintId = useId();
   const reportedUse = useRef(false);
+  const input = useRef<HTMLInputElement>(null);
   const firstResult = useRef<HTMLAnchorElement>(null);
   const addLink = useRef<HTMLAnchorElement>(null);
 
@@ -48,16 +57,26 @@ export default function ClaimListingSearch({ listings, location }: ClaimListingS
   const shown = allMatches.slice(0, SHOWN);
   const nothingFound = searching && allMatches.length === 0;
 
-  function onQueryChange(value: string) {
-    setQuery(value);
-    if (
-      !reportedUse.current &&
-      normalizeBusinessName(value).length >= CLAIM_SEARCH_MIN_CHARS
-    ) {
-      reportedUse.current = true;
-      trackBusinessPath('claim_search_used', { search_location: location });
-    }
-  }
+  const onQueryChange = useCallback(
+    (value: string) => {
+      setQuery(value);
+      if (
+        !reportedUse.current &&
+        normalizeBusinessName(value).length >= CLAIM_SEARCH_MIN_CHARS
+      ) {
+        reportedUse.current = true;
+        trackBusinessPath('claim_search_used', { search_location: location });
+      }
+    },
+    [location],
+  );
+
+  // A name typed before the page's scripts loaded is in the field but was
+  // never reported as a change. Pick it up once, when the scripts arrive.
+  useEffect(() => {
+    const typed = input.current?.value ?? '';
+    if (typed) onQueryChange(typed);
+  }, [onQueryChange]);
 
   // With scripts running, Enter does not submit: it moves to the first match,
   // or to the "Add your business" link when there is none. Without scripts
@@ -75,6 +94,7 @@ export default function ClaimListingSearch({ listings, location }: ClaimListingS
           {forBusiness.search.label}
         </label>
         <input
+          ref={input}
           id={inputId}
           type="search"
           name="name"

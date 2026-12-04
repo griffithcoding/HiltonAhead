@@ -13,6 +13,21 @@ export async function expectNoSeriousA11yViolations(
   page: Page,
   include: string[] = [],
 ): Promise<void> {
+  // Entrance animations fade text in. A scan part-way through one reads the
+  // blended colours and reports a contrast failure that is gone a moment
+  // later, so let every animation that ends run to its end first.
+  await page.evaluate(() =>
+    Promise.all(
+      document
+        .getAnimations()
+        .filter((animation) => {
+          const end = animation.effect?.getComputedTiming().endTime;
+          return typeof end === 'number' && Number.isFinite(end);
+        })
+        .map((animation) => animation.finished.catch(() => undefined)),
+    ),
+  );
+
   let builder = new AxeBuilder({ page })
     .withTags(['wcag2a', 'wcag2aa'])
     .exclude('[aria-hidden="true"]');

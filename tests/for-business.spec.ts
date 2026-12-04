@@ -57,6 +57,22 @@ test('hub claim search finds a listing', async ({ page }) => {
   await expect(page.locator('#claim a[href="/business/claim/salty-dog-cafe"]')).toBeVisible();
 });
 
+test('a name typed before the scripts load still finds the listing', async ({ page }) => {
+  // Hold every script back, as on a slow connection, and type meanwhile.
+  let release!: () => void;
+  const held = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  await page.route('**/_next/static/**/*.js', async (route) => {
+    await held;
+    await route.continue();
+  });
+  await page.goto(PATH, { waitUntil: 'commit' });
+  await page.locator('#claim').getByTestId('claim-search-input').fill('salty dog');
+  release();
+  await expect(page.locator('#claim a[href="/business/claim/salty-dog-cafe"]')).toBeVisible();
+});
+
 test('hub shows only true numbers and the three offers with data prices', async ({ page }) => {
   await page.goto(PATH);
   const proof = page.locator('[data-proof-strip]');
