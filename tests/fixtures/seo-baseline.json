@@ -1,0 +1,1427 @@
+{
+  "/": {
+    "status": 200,
+    "title": "Hilton Head Travel Guide, Written by a Local",
+    "description": "Hilton Head travel guides from a local insider: where to stay, where to eat, tee times, beaches and the details the brochures skip. Skip the tourist traps.",
+    "canonical": "https://www.hiltonahead.com",
+    "robots": "index, follow",
+    "h1": [
+      "The Hilton Head the locals keep to themselves."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "Twelve miles of island, one aerial pass."
+      },
+      {
+        "level": 2,
+        "text": "One month of Hilton Head in six frames."
+      },
+      {
+        "level": 2,
+        "text": "We live here, so you get the real island."
+      },
+      {
+        "level": 3,
+        "text": "Six pockets. Different island each time."
+      },
+      {
+        "level": 2,
+        "text": "Ranked, reviewed, written by someone who lives here."
+      },
+      {
+        "level": 3,
+        "text": "2026's Most Exciting Places to Stay on Hilton Head. Ranked by a Local"
+      },
+      {
+        "level": 2,
+        "text": "The businesses we send our own family to."
+      },
+      {
+        "level": 2,
+        "text": "Everything you want to know, and a few things you didn't."
+      },
+      {
+        "level": 3,
+        "text": "Intel you won't find on the first page of Google."
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://www.hiltonahead.com#website",
+        "url": "https://www.hiltonahead.com",
+        "name": "Hilton Ahead",
+        "alternateName": "Hilton Ahead Travel Co.",
+        "description": "A locally-run travel guide to Hilton Head Island. Villas chosen by porch and shade. Tee times sequenced by tide. Dinner tables that catch the last ten minutes of light. The island as you'd know it if you lived here.",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://www.hiltonahead.com#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.hiltonahead.com/search?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://www.hiltonahead.com#organization",
+        "name": "Hilton Ahead",
+        "legalName": "Hilton Ahead Travel Co.",
+        "url": "https://www.hiltonahead.com",
+        "logo": "https://www.hiltonahead.com/logo.png",
+        "email": "hello@hiltonahead.com",
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Hilton Head Island, SC"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hilton Head Island",
+          "addressRegion": "SC",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          {
+            "@type": "Place",
+            "name": "Hilton Head Island"
+          },
+          {
+            "@type": "Place",
+            "name": "Bluffton, SC"
+          },
+          {
+            "@type": "Place",
+            "name": "Lowcountry"
+          }
+        ],
+        "knowsAbout": [
+          "Hilton Head Island travel",
+          "Sea Pines Resort",
+          "Palmetto Dunes",
+          "Harbour Town Golf Links",
+          "RBC Heritage",
+          "Lowcountry dining"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.hiltonahead.com/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why use a local guide for Hilton Head?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because the best of Hilton Head is never on the first page of Google — it's in the heads of the people who live here. Which oceanfront villa has the pool that goes quiet by 4 p.m. (the one that fills up ten minutes after the cover comes off in March). Which Skull Creek table catches the last ten minutes of sun in late July. Which Harbour Town tee time opens up two Tuesdays out, even when the booking page tells you otherwise. That local read is what the guides on this site are built from."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is this different from Airbnb, Vrbo, or a resort concierge?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Those sites show you what's bookable, not what's good. A resort concierge only knows their property. This site covers the whole island and is written for travelers, not for the listings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this site free to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The guides, maps, and tools are free. Some links lead to booking partners such as Booking.com, VRBO, and Airbnb; if you book through one, we may earn a commission at no extra cost to you."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How far in advance should I book?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For summer (June to August), four to six months out is ideal for villa inventory. For fall golf trips and spring break, two to three months. Last-minute we still take, but your options narrow quickly."
+            }
+          }
+        ]
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about",
+      "/advertise",
+      "/best-hilton-head-resort-comparison",
+      "/best-time-to-visit-hilton-head",
+      "/blog",
+      "/blog/2026-best-places-to-stay-hilton-head",
+      "/blog/hilton-head-2026-bridge-construction",
+      "/blog/hilton-head-2026-hurricane-forecast",
+      "/business",
+      "/contact",
+      "/events",
+      "/faq",
+      "/founder",
+      "/guides/2027-events",
+      "/guides/2027-rbc-heritage",
+      "/hilton-head-beach-day-planner",
+      "/hilton-head-beaches",
+      "/hilton-head-by-the-numbers",
+      "/hilton-head-family-trip-planner",
+      "/hilton-head-golf-courses",
+      "/hilton-head-golf-packages",
+      "/hilton-head-honeymoon",
+      "/hilton-head-hurricane-season",
+      "/hilton-head-oceanfront-villas",
+      "/hilton-head-packing-list",
+      "/hilton-head-stay-and-play",
+      "/hilton-head-tee-times",
+      "/hilton-head-tides",
+      "/hilton-head-vs-charleston",
+      "/hilton-head-vs-kiawah",
+      "/hilton-head-vs-myrtle-beach",
+      "/hilton-head-weather",
+      "/hilton-head-wedding-inquiry",
+      "/hilton-head-weddings",
+      "/hilton-head-winter-rental",
+      "/hilton-head/forest-beach",
+      "/hilton-head/mid-island",
+      "/hilton-head/palmetto-dunes",
+      "/hilton-head/port-royal",
+      "/hilton-head/sea-pines",
+      "/hilton-head/shelter-cove",
+      "/hilton-honors-stays-hilton-head",
+      "/local",
+      "/local/dolphin-tours",
+      "/local/family-activities",
+      "/local/fishing-charters",
+      "/local/get-featured",
+      "/local/golf",
+      "/local/home-services",
+      "/local/lessons",
+      "/local/photographers",
+      "/local/pizza",
+      "/local/real-estate",
+      "/local/restaurants",
+      "/local/shopping",
+      "/local/spas-wellness",
+      "/local/transportation",
+      "/local/vacation-rentals",
+      "/local/water-activities",
+      "/local/weddings",
+      "/marriott-bonvoy-stays-hilton-head",
+      "/move-to-hilton-head",
+      "/partners",
+      "/press",
+      "/sea-pines-vs-palmetto-dunes",
+      "/southwest-airlines-to-hilton-head",
+      "/sponsorships",
+      "/stories",
+      "/vacation-rentals",
+      "/vacation-rentals/forest-beach",
+      "/vacation-rentals/mid-island",
+      "/vacation-rentals/palmetto-dunes",
+      "/vacation-rentals/port-royal",
+      "/vacation-rentals/sea-pines",
+      "/vacation-rentals/shelter-cove",
+      "/westin-vs-omni-hilton-head"
+    ]
+  },
+  "/local/get-featured": {
+    "status": 200,
+    "title": "List Your Hilton Head Business on Hilton Ahead",
+    "description": "Get your restaurant, villa company, charter, or local service in front of Hilton Head trip planners. Three tiers, from verified listing to editorial placement.",
+    "canonical": "https://www.hiltonahead.com/local/get-featured",
+    "robots": "index, follow",
+    "h1": [
+      "Put your business in front of travelers already planning a Hilton Head trip."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "Why it works"
+      },
+      {
+        "level": 2,
+        "text": "Three ways to reach Hilton Head travelers."
+      },
+      {
+        "level": 2,
+        "text": "Common questions"
+      },
+      {
+        "level": 2,
+        "text": "For Hilton Head businesses"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://www.hiltonahead.com#website",
+        "url": "https://www.hiltonahead.com",
+        "name": "Hilton Ahead",
+        "alternateName": "Hilton Ahead Travel Co.",
+        "description": "A locally-run travel guide to Hilton Head Island. Villas chosen by porch and shade. Tee times sequenced by tide. Dinner tables that catch the last ten minutes of light. The island as you'd know it if you lived here.",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://www.hiltonahead.com#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.hiltonahead.com/search?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://www.hiltonahead.com#organization",
+        "name": "Hilton Ahead",
+        "legalName": "Hilton Ahead Travel Co.",
+        "url": "https://www.hiltonahead.com",
+        "logo": "https://www.hiltonahead.com/logo.png",
+        "email": "hello@hiltonahead.com",
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Hilton Head Island, SC"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hilton Head Island",
+          "addressRegion": "SC",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          {
+            "@type": "Place",
+            "name": "Hilton Head Island"
+          },
+          {
+            "@type": "Place",
+            "name": "Bluffton, SC"
+          },
+          {
+            "@type": "Place",
+            "name": "Lowcountry"
+          }
+        ],
+        "knowsAbout": [
+          "Hilton Head Island travel",
+          "Sea Pines Resort",
+          "Palmetto Dunes",
+          "Harbour Town Golf Links",
+          "RBC Heritage",
+          "Lowcountry dining"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.hiltonahead.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Local Directory",
+            "item": "https://www.hiltonahead.com/local"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "List Your Business",
+            "item": "https://www.hiltonahead.com/local/get-featured"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does the 14-day trial work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You'll enter your payment details at checkout, but you won't be charged until the trial ends. Cancel any time before day 14 and you owe nothing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What's the difference between Listed and Featured?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Listed gives you a verified directory card with contact details and basic analytics. Featured adds top-of-page placement, two newsletter mentions per year, one editorial blog inclusion, and rotation on the /local hub homepage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I know the listing is driving results?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every subscriber gets a monthly attribution report showing phone clicks, website clicks, and inquiry submissions generated by their listing. That's the data we use to tell the upsell story — and the data you use to justify the renewal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is Signature and how do I apply?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Signature is our highest-visibility tier — capped at 8 partners per year. It includes a dedicated blog post, six newsletter mentions, neighborhood-page cross-links, and a quarterly performance review. Click \"Apply for Signature\" to start the conversation."
+            }
+          }
+        ]
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about",
+      "/advertise",
+      "/best-hilton-head-resort-comparison",
+      "/best-time-to-visit-hilton-head",
+      "/blog",
+      "/business",
+      "/business/apply",
+      "/business/apply?tier=signature",
+      "/business/login",
+      "/contact",
+      "/events",
+      "/faq",
+      "/founder",
+      "/guides/2027-events",
+      "/guides/2027-rbc-heritage",
+      "/hilton-head-beach-day-planner",
+      "/hilton-head-beaches",
+      "/hilton-head-by-the-numbers",
+      "/hilton-head-family-trip-planner",
+      "/hilton-head-golf-courses",
+      "/hilton-head-golf-packages",
+      "/hilton-head-honeymoon",
+      "/hilton-head-hurricane-season",
+      "/hilton-head-oceanfront-villas",
+      "/hilton-head-packing-list",
+      "/hilton-head-stay-and-play",
+      "/hilton-head-tee-times",
+      "/hilton-head-tides",
+      "/hilton-head-vs-charleston",
+      "/hilton-head-vs-kiawah",
+      "/hilton-head-vs-myrtle-beach",
+      "/hilton-head-weather",
+      "/hilton-head-wedding-inquiry",
+      "/hilton-head-weddings",
+      "/hilton-head-winter-rental",
+      "/hilton-head/forest-beach",
+      "/hilton-head/mid-island",
+      "/hilton-head/palmetto-dunes",
+      "/hilton-head/port-royal",
+      "/hilton-head/sea-pines",
+      "/hilton-head/shelter-cove",
+      "/hilton-honors-stays-hilton-head",
+      "/local",
+      "/local/family-activities",
+      "/local/get-featured",
+      "/local/golf",
+      "/local/restaurants",
+      "/local/shopping",
+      "/local/spas-wellness",
+      "/local/vacation-rentals",
+      "/local/water-activities",
+      "/local/weddings",
+      "/marriott-bonvoy-stays-hilton-head",
+      "/move-to-hilton-head",
+      "/partners",
+      "/press",
+      "/sea-pines-vs-palmetto-dunes",
+      "/southwest-airlines-to-hilton-head",
+      "/sponsorships",
+      "/stories",
+      "/vacation-rentals",
+      "/vacation-rentals/forest-beach",
+      "/vacation-rentals/mid-island",
+      "/vacation-rentals/palmetto-dunes",
+      "/vacation-rentals/port-royal",
+      "/vacation-rentals/sea-pines",
+      "/vacation-rentals/shelter-cove",
+      "/westin-vs-omni-hilton-head"
+    ]
+  },
+  "/advertise": {
+    "status": 200,
+    "title": "Advertise on Hilton Ahead: Reach Hilton Head Trip Planners",
+    "description": "Reach travelers actively planning a Hilton Head trip. Self-serve display ad slots, monthly billing, full impression and click reporting. From $249/mo.",
+    "canonical": "https://www.hiltonahead.com/advertise",
+    "robots": "index, follow",
+    "h1": [
+      "Reach travelers planning a Hilton Head trip — right now."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "Better intent than Facebook. Better attribution than billboards."
+      },
+      {
+        "level": 3,
+        "text": "Intent-matched audience"
+      },
+      {
+        "level": 3,
+        "text": "Real attribution"
+      },
+      {
+        "level": 3,
+        "text": "Category-capped"
+      },
+      {
+        "level": 2,
+        "text": "Three slot types. Self-serve. Cancel anytime."
+      },
+      {
+        "level": 3,
+        "text": "Featured Pin"
+      },
+      {
+        "level": 3,
+        "text": "Story Sponsor"
+      },
+      {
+        "level": 3,
+        "text": "Page Display Slot"
+      },
+      {
+        "level": 3,
+        "text": "Featured Villa"
+      },
+      {
+        "level": 2,
+        "text": "Common questions"
+      },
+      {
+        "level": 2,
+        "text": "Questions? Want a custom slot?"
+      },
+      {
+        "level": 2,
+        "text": "For Hilton Head businesses"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://www.hiltonahead.com#website",
+        "url": "https://www.hiltonahead.com",
+        "name": "Hilton Ahead",
+        "alternateName": "Hilton Ahead Travel Co.",
+        "description": "A locally-run travel guide to Hilton Head Island. Villas chosen by porch and shade. Tee times sequenced by tide. Dinner tables that catch the last ten minutes of light. The island as you'd know it if you lived here.",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://www.hiltonahead.com#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.hiltonahead.com/search?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://www.hiltonahead.com#organization",
+        "name": "Hilton Ahead",
+        "legalName": "Hilton Ahead Travel Co.",
+        "url": "https://www.hiltonahead.com",
+        "logo": "https://www.hiltonahead.com/logo.png",
+        "email": "hello@hiltonahead.com",
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Hilton Head Island, SC"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hilton Head Island",
+          "addressRegion": "SC",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          {
+            "@type": "Place",
+            "name": "Hilton Head Island"
+          },
+          {
+            "@type": "Place",
+            "name": "Bluffton, SC"
+          },
+          {
+            "@type": "Place",
+            "name": "Lowcountry"
+          }
+        ],
+        "knowsAbout": [
+          "Hilton Head Island travel",
+          "Sea Pines Resort",
+          "Palmetto Dunes",
+          "Harbour Town Golf Links",
+          "RBC Heritage",
+          "Lowcountry dining"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.hiltonahead.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Advertise",
+            "item": "https://www.hiltonahead.com/advertise"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do you measure impressions and clicks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every slot fires a server-side event when it loads in a real browser, and again when the CTA is clicked. We deliver a monthly report with totals plus a 90-day rolling chart. We do not bill on bot traffic — anything we filter out as a bot does not count toward your impressions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How fast does the slot go live?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Within one business day of payment. We need creative (logo, headline, body, link) — if you do not have copy ready we can write it for you in the same window."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if my category page is not listed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We open new page-display surfaces as the editorial calendar fills out. If you have a clear category match, ask — we will quote on adding the surface."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this the same as the Featured / Signature partner program?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The partner program is annual, includes editorial and newsletter inclusion, and gets you on every page in the footer. Ad slots are smaller, monthly, and live on one specific page surface. Both are sold; many businesses run both."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Refund policy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Monthly subscriptions: cancel anytime, no proration. Story Sponsor (one-time): refundable for 7 days from purchase if the story has not been edited; non-refundable after that."
+            }
+          }
+        ]
+      }
+    ],
+    "internalLinks": [
+      "/business/apply",
+      "/hilton-head-by-the-numbers",
+      "/itinerary?tier=featured-pin",
+      "/itinerary?tier=featured-villa",
+      "/itinerary?tier=page-display",
+      "/itinerary?tier=story-sponsor",
+      "/local",
+      "/local/get-featured",
+      "/partners",
+      "/sponsor/heritage-2027",
+      "/sponsorships"
+    ]
+  },
+  "/sponsorships": {
+    "status": 200,
+    "title": "Sponsor Hilton Ahead: Reach Hilton Head Travelers",
+    "description": "Sponsorship tiers for Hilton Head businesses that want to reach trip planners: Curated at $400/mo and Signature at $1,000/mo. Limited slots per year.",
+    "canonical": "https://www.hiltonahead.com/sponsorships",
+    "robots": "index, follow",
+    "h1": [
+      "Reach Hilton Head travelers in their 30-to-180-day booking window."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "Why it works"
+      },
+      {
+        "level": 3,
+        "text": "Not a newsletter. Not a billboard. Qualified buyer attention while people plan their trip."
+      },
+      {
+        "level": 2,
+        "text": "Heritage Week Partner"
+      },
+      {
+        "level": 2,
+        "text": "Two ways to partner."
+      },
+      {
+        "level": 3,
+        "text": "$4,800 / year"
+      },
+      {
+        "level": 3,
+        "text": "$12,000 / year"
+      },
+      {
+        "level": 2,
+        "text": "The things we won't do."
+      },
+      {
+        "level": 2,
+        "text": "Book a 30-minute partner call."
+      },
+      {
+        "level": 2,
+        "text": "For Hilton Head businesses"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://www.hiltonahead.com#website",
+        "url": "https://www.hiltonahead.com",
+        "name": "Hilton Ahead",
+        "alternateName": "Hilton Ahead Travel Co.",
+        "description": "A locally-run travel guide to Hilton Head Island. Villas chosen by porch and shade. Tee times sequenced by tide. Dinner tables that catch the last ten minutes of light. The island as you'd know it if you lived here.",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://www.hiltonahead.com#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.hiltonahead.com/search?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://www.hiltonahead.com#organization",
+        "name": "Hilton Ahead",
+        "legalName": "Hilton Ahead Travel Co.",
+        "url": "https://www.hiltonahead.com",
+        "logo": "https://www.hiltonahead.com/logo.png",
+        "email": "hello@hiltonahead.com",
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Hilton Head Island, SC"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hilton Head Island",
+          "addressRegion": "SC",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          {
+            "@type": "Place",
+            "name": "Hilton Head Island"
+          },
+          {
+            "@type": "Place",
+            "name": "Bluffton, SC"
+          },
+          {
+            "@type": "Place",
+            "name": "Lowcountry"
+          }
+        ],
+        "knowsAbout": [
+          "Hilton Head Island travel",
+          "Sea Pines Resort",
+          "Palmetto Dunes",
+          "Harbour Town Golf Links",
+          "RBC Heritage",
+          "Lowcountry dining"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.hiltonahead.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Partner With Us",
+            "item": "https://www.hiltonahead.com/sponsorships"
+          }
+        ]
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about",
+      "/advertise",
+      "/best-hilton-head-resort-comparison",
+      "/best-time-to-visit-hilton-head",
+      "/blog",
+      "/business",
+      "/business/apply",
+      "/contact",
+      "/events",
+      "/faq",
+      "/founder",
+      "/guides/2027-events",
+      "/guides/2027-rbc-heritage",
+      "/hilton-head-beach-day-planner",
+      "/hilton-head-beaches",
+      "/hilton-head-by-the-numbers",
+      "/hilton-head-family-trip-planner",
+      "/hilton-head-golf-courses",
+      "/hilton-head-golf-packages",
+      "/hilton-head-honeymoon",
+      "/hilton-head-hurricane-season",
+      "/hilton-head-oceanfront-villas",
+      "/hilton-head-packing-list",
+      "/hilton-head-stay-and-play",
+      "/hilton-head-tee-times",
+      "/hilton-head-tides",
+      "/hilton-head-vs-charleston",
+      "/hilton-head-vs-kiawah",
+      "/hilton-head-vs-myrtle-beach",
+      "/hilton-head-weather",
+      "/hilton-head-wedding-inquiry",
+      "/hilton-head-weddings",
+      "/hilton-head-winter-rental",
+      "/hilton-head/forest-beach",
+      "/hilton-head/mid-island",
+      "/hilton-head/palmetto-dunes",
+      "/hilton-head/port-royal",
+      "/hilton-head/sea-pines",
+      "/hilton-head/shelter-cove",
+      "/hilton-honors-stays-hilton-head",
+      "/local",
+      "/local/family-activities",
+      "/local/get-featured",
+      "/local/golf",
+      "/local/restaurants",
+      "/local/shopping",
+      "/local/spas-wellness",
+      "/local/vacation-rentals",
+      "/local/water-activities",
+      "/local/weddings",
+      "/marriott-bonvoy-stays-hilton-head",
+      "/move-to-hilton-head",
+      "/partners",
+      "/press",
+      "/sea-pines-vs-palmetto-dunes",
+      "/southwest-airlines-to-hilton-head",
+      "/sponsor/heritage-2027",
+      "/sponsorships",
+      "/stories",
+      "/vacation-rentals",
+      "/vacation-rentals/forest-beach",
+      "/vacation-rentals/mid-island",
+      "/vacation-rentals/palmetto-dunes",
+      "/vacation-rentals/port-royal",
+      "/vacation-rentals/sea-pines",
+      "/vacation-rentals/shelter-cove",
+      "/westin-vs-omni-hilton-head"
+    ]
+  },
+  "/sponsor/heritage-2027": {
+    "status": 200,
+    "title": "2027 RBC Heritage Partner SKU — Hilton Ahead",
+    "description": "A category-exclusive sponsorship tied to the 2027 RBC Heritage: $5,000, 4 slots, April 2027. Featured in the free Heritage Kit and the Heritage-week newsletter.",
+    "canonical": "https://www.hiltonahead.com/sponsor/heritage-2027",
+    "robots": "index, follow",
+    "h1": [
+      "Get in front of 2027 Heritage visitors. Before they book."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "The only Hilton Head buyer pool concentrated in a single April week."
+      },
+      {
+        "level": 2,
+        "text": "Four slots. One per category."
+      },
+      {
+        "level": 3,
+        "text": "Lodging partner"
+      },
+      {
+        "level": 3,
+        "text": "Golf / tee-times partner"
+      },
+      {
+        "level": 3,
+        "text": "Dining / reservations partner"
+      },
+      {
+        "level": 3,
+        "text": "Transportation / concierge partner"
+      },
+      {
+        "level": 3,
+        "text": "Will it pay back?"
+      },
+      {
+        "level": 2,
+        "text": "Where your brand appears."
+      },
+      {
+        "level": 3,
+        "text": "Featured insert"
+      },
+      {
+        "level": 3,
+        "text": "Always-on logo block"
+      },
+      {
+        "level": 3,
+        "text": "Heritage-week feature"
+      },
+      {
+        "level": 2,
+        "text": "Get the kit sample, slot status, and a 20-min call slot."
+      },
+      {
+        "level": 2,
+        "text": "Answers we get asked first."
+      },
+      {
+        "level": 2,
+        "text": "Heritage 2027 is 128 days away."
+      },
+      {
+        "level": 2,
+        "text": "For Hilton Head businesses"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://www.hiltonahead.com#website",
+        "url": "https://www.hiltonahead.com",
+        "name": "Hilton Ahead",
+        "alternateName": "Hilton Ahead Travel Co.",
+        "description": "A locally-run travel guide to Hilton Head Island. Villas chosen by porch and shade. Tee times sequenced by tide. Dinner tables that catch the last ten minutes of light. The island as you'd know it if you lived here.",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://www.hiltonahead.com#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.hiltonahead.com/search?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://www.hiltonahead.com#organization",
+        "name": "Hilton Ahead",
+        "legalName": "Hilton Ahead Travel Co.",
+        "url": "https://www.hiltonahead.com",
+        "logo": "https://www.hiltonahead.com/logo.png",
+        "email": "hello@hiltonahead.com",
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Hilton Head Island, SC"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hilton Head Island",
+          "addressRegion": "SC",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          {
+            "@type": "Place",
+            "name": "Hilton Head Island"
+          },
+          {
+            "@type": "Place",
+            "name": "Bluffton, SC"
+          },
+          {
+            "@type": "Place",
+            "name": "Lowcountry"
+          }
+        ],
+        "knowsAbout": [
+          "Hilton Head Island travel",
+          "Sea Pines Resort",
+          "Palmetto Dunes",
+          "Harbour Town Golf Links",
+          "RBC Heritage",
+          "Lowcountry dining"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.hiltonahead.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Partner With Us",
+            "item": "https://www.hiltonahead.com/sponsorships"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "RBC Heritage 2027",
+            "item": "https://www.hiltonahead.com/sponsor/heritage-2027"
+          }
+        ]
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about",
+      "/advertise",
+      "/best-hilton-head-resort-comparison",
+      "/best-time-to-visit-hilton-head",
+      "/blog",
+      "/business",
+      "/contact",
+      "/events",
+      "/faq",
+      "/founder",
+      "/guides/2027-events",
+      "/guides/2027-rbc-heritage",
+      "/hilton-head-beach-day-planner",
+      "/hilton-head-beaches",
+      "/hilton-head-by-the-numbers",
+      "/hilton-head-family-trip-planner",
+      "/hilton-head-golf-courses",
+      "/hilton-head-golf-packages",
+      "/hilton-head-honeymoon",
+      "/hilton-head-hurricane-season",
+      "/hilton-head-oceanfront-villas",
+      "/hilton-head-packing-list",
+      "/hilton-head-stay-and-play",
+      "/hilton-head-tee-times",
+      "/hilton-head-tides",
+      "/hilton-head-vs-charleston",
+      "/hilton-head-vs-kiawah",
+      "/hilton-head-vs-myrtle-beach",
+      "/hilton-head-weather",
+      "/hilton-head-wedding-inquiry",
+      "/hilton-head-weddings",
+      "/hilton-head-winter-rental",
+      "/hilton-head/forest-beach",
+      "/hilton-head/mid-island",
+      "/hilton-head/palmetto-dunes",
+      "/hilton-head/port-royal",
+      "/hilton-head/sea-pines",
+      "/hilton-head/shelter-cove",
+      "/hilton-honors-stays-hilton-head",
+      "/local",
+      "/local/family-activities",
+      "/local/get-featured",
+      "/local/golf",
+      "/local/restaurants",
+      "/local/shopping",
+      "/local/spas-wellness",
+      "/local/vacation-rentals",
+      "/local/water-activities",
+      "/local/weddings",
+      "/marriott-bonvoy-stays-hilton-head",
+      "/move-to-hilton-head",
+      "/partners",
+      "/press",
+      "/sea-pines-vs-palmetto-dunes",
+      "/southwest-airlines-to-hilton-head",
+      "/sponsor/heritage-2027/deck?print=1",
+      "/sponsorships",
+      "/stories",
+      "/vacation-rentals",
+      "/vacation-rentals/forest-beach",
+      "/vacation-rentals/mid-island",
+      "/vacation-rentals/palmetto-dunes",
+      "/vacation-rentals/port-royal",
+      "/vacation-rentals/sea-pines",
+      "/vacation-rentals/shelter-cove",
+      "/westin-vs-omni-hilton-head"
+    ]
+  },
+  "/business/apply": {
+    "status": 200,
+    "title": "Apply: Add Your Business to the Hilton Ahead Directory",
+    "description": "Get your Hilton Head or Bluffton business listed in our curated directory. Free baseline listing; optional Featured upgrade later.",
+    "canonical": "https://www.hiltonahead.com/business/apply",
+    "robots": "index, follow",
+    "h1": [
+      "Add your business to the Hilton Ahead directory."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "The form"
+      },
+      {
+        "level": 2,
+        "text": "For Hilton Head businesses"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://www.hiltonahead.com#website",
+        "url": "https://www.hiltonahead.com",
+        "name": "Hilton Ahead",
+        "alternateName": "Hilton Ahead Travel Co.",
+        "description": "A locally-run travel guide to Hilton Head Island. Villas chosen by porch and shade. Tee times sequenced by tide. Dinner tables that catch the last ten minutes of light. The island as you'd know it if you lived here.",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://www.hiltonahead.com#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.hiltonahead.com/search?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://www.hiltonahead.com#organization",
+        "name": "Hilton Ahead",
+        "legalName": "Hilton Ahead Travel Co.",
+        "url": "https://www.hiltonahead.com",
+        "logo": "https://www.hiltonahead.com/logo.png",
+        "email": "hello@hiltonahead.com",
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Hilton Head Island, SC"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hilton Head Island",
+          "addressRegion": "SC",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          {
+            "@type": "Place",
+            "name": "Hilton Head Island"
+          },
+          {
+            "@type": "Place",
+            "name": "Bluffton, SC"
+          },
+          {
+            "@type": "Place",
+            "name": "Lowcountry"
+          }
+        ],
+        "knowsAbout": [
+          "Hilton Head Island travel",
+          "Sea Pines Resort",
+          "Palmetto Dunes",
+          "Harbour Town Golf Links",
+          "RBC Heritage",
+          "Lowcountry dining"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.hiltonahead.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Business Portal",
+            "item": "https://www.hiltonahead.com/business/login"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Apply",
+            "item": "https://www.hiltonahead.com/business/apply"
+          }
+        ]
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about",
+      "/advertise",
+      "/best-hilton-head-resort-comparison",
+      "/best-time-to-visit-hilton-head",
+      "/blog",
+      "/business",
+      "/contact",
+      "/events",
+      "/faq",
+      "/founder",
+      "/guides/2027-events",
+      "/guides/2027-rbc-heritage",
+      "/hilton-head-beach-day-planner",
+      "/hilton-head-beaches",
+      "/hilton-head-by-the-numbers",
+      "/hilton-head-family-trip-planner",
+      "/hilton-head-golf-courses",
+      "/hilton-head-golf-packages",
+      "/hilton-head-honeymoon",
+      "/hilton-head-hurricane-season",
+      "/hilton-head-oceanfront-villas",
+      "/hilton-head-packing-list",
+      "/hilton-head-stay-and-play",
+      "/hilton-head-tee-times",
+      "/hilton-head-tides",
+      "/hilton-head-vs-charleston",
+      "/hilton-head-vs-kiawah",
+      "/hilton-head-vs-myrtle-beach",
+      "/hilton-head-weather",
+      "/hilton-head-wedding-inquiry",
+      "/hilton-head-weddings",
+      "/hilton-head-winter-rental",
+      "/hilton-head/forest-beach",
+      "/hilton-head/mid-island",
+      "/hilton-head/palmetto-dunes",
+      "/hilton-head/port-royal",
+      "/hilton-head/sea-pines",
+      "/hilton-head/shelter-cove",
+      "/hilton-honors-stays-hilton-head",
+      "/local",
+      "/local/family-activities",
+      "/local/get-featured",
+      "/local/golf",
+      "/local/restaurants",
+      "/local/shopping",
+      "/local/spas-wellness",
+      "/local/vacation-rentals",
+      "/local/water-activities",
+      "/local/weddings",
+      "/marriott-bonvoy-stays-hilton-head",
+      "/move-to-hilton-head",
+      "/partners",
+      "/press",
+      "/sea-pines-vs-palmetto-dunes",
+      "/southwest-airlines-to-hilton-head",
+      "/sponsorships",
+      "/stories",
+      "/vacation-rentals",
+      "/vacation-rentals/forest-beach",
+      "/vacation-rentals/mid-island",
+      "/vacation-rentals/palmetto-dunes",
+      "/vacation-rentals/port-royal",
+      "/vacation-rentals/sea-pines",
+      "/vacation-rentals/shelter-cove",
+      "/westin-vs-omni-hilton-head"
+    ]
+  },
+  "/business/claim/salty-dog-cafe": {
+    "status": 200,
+    "title": "Claim The Salty Dog Cafe on Hilton Ahead",
+    "description": "Verify ownership and link this listing to your business portal account.",
+    "canonical": "https://www.hiltonahead.com",
+    "robots": "noindex, nofollow",
+    "h1": [],
+    "headings": [
+      {
+        "level": 2,
+        "text": "Claim The Salty Dog Cafe and link it to your account."
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://www.hiltonahead.com#website",
+        "url": "https://www.hiltonahead.com",
+        "name": "Hilton Ahead",
+        "alternateName": "Hilton Ahead Travel Co.",
+        "description": "A locally-run travel guide to Hilton Head Island. Villas chosen by porch and shade. Tee times sequenced by tide. Dinner tables that catch the last ten minutes of light. The island as you'd know it if you lived here.",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://www.hiltonahead.com#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.hiltonahead.com/search?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://www.hiltonahead.com#organization",
+        "name": "Hilton Ahead",
+        "legalName": "Hilton Ahead Travel Co.",
+        "url": "https://www.hiltonahead.com",
+        "logo": "https://www.hiltonahead.com/logo.png",
+        "email": "hello@hiltonahead.com",
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Hilton Head Island, SC"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hilton Head Island",
+          "addressRegion": "SC",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          {
+            "@type": "Place",
+            "name": "Hilton Head Island"
+          },
+          {
+            "@type": "Place",
+            "name": "Bluffton, SC"
+          },
+          {
+            "@type": "Place",
+            "name": "Lowcountry"
+          }
+        ],
+        "knowsAbout": [
+          "Hilton Head Island travel",
+          "Sea Pines Resort",
+          "Palmetto Dunes",
+          "Harbour Town Golf Links",
+          "RBC Heritage",
+          "Lowcountry dining"
+        ]
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about",
+      "/advertise",
+      "/best-hilton-head-resort-comparison",
+      "/best-time-to-visit-hilton-head",
+      "/blog",
+      "/business",
+      "/contact",
+      "/events",
+      "/faq",
+      "/founder",
+      "/guides/2027-events",
+      "/guides/2027-rbc-heritage",
+      "/hilton-head-beach-day-planner",
+      "/hilton-head-beaches",
+      "/hilton-head-by-the-numbers",
+      "/hilton-head-family-trip-planner",
+      "/hilton-head-golf-courses",
+      "/hilton-head-golf-packages",
+      "/hilton-head-honeymoon",
+      "/hilton-head-hurricane-season",
+      "/hilton-head-oceanfront-villas",
+      "/hilton-head-packing-list",
+      "/hilton-head-stay-and-play",
+      "/hilton-head-tee-times",
+      "/hilton-head-tides",
+      "/hilton-head-vs-charleston",
+      "/hilton-head-vs-kiawah",
+      "/hilton-head-vs-myrtle-beach",
+      "/hilton-head-weather",
+      "/hilton-head-wedding-inquiry",
+      "/hilton-head-weddings",
+      "/hilton-head-winter-rental",
+      "/hilton-head/forest-beach",
+      "/hilton-head/mid-island",
+      "/hilton-head/palmetto-dunes",
+      "/hilton-head/port-royal",
+      "/hilton-head/sea-pines",
+      "/hilton-head/shelter-cove",
+      "/hilton-honors-stays-hilton-head",
+      "/local",
+      "/local/family-activities",
+      "/local/get-featured",
+      "/local/golf",
+      "/local/restaurants",
+      "/local/shopping",
+      "/local/spas-wellness",
+      "/local/vacation-rentals",
+      "/local/water-activities",
+      "/local/weddings",
+      "/marriott-bonvoy-stays-hilton-head",
+      "/move-to-hilton-head",
+      "/partners",
+      "/press",
+      "/sea-pines-vs-palmetto-dunes",
+      "/southwest-airlines-to-hilton-head",
+      "/sponsorships",
+      "/stories",
+      "/vacation-rentals",
+      "/vacation-rentals/forest-beach",
+      "/vacation-rentals/mid-island",
+      "/vacation-rentals/palmetto-dunes",
+      "/vacation-rentals/port-royal",
+      "/vacation-rentals/sea-pines",
+      "/vacation-rentals/shelter-cove",
+      "/westin-vs-omni-hilton-head"
+    ]
+  }
+}
