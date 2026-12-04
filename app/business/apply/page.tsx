@@ -1,10 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import Header from '@/components/sections/Header';
 import Footer from '@/components/sections/Footer';
 import { SectionHead, Divider } from '@/components/ui/Ornament';
 import { generatePageMetadata, getBreadcrumbSchema } from '@/app/lib/metadata';
+import { businessNameFromParam } from '@/app/lib/claimSearch';
 import BusinessApplyForm from '@/components/business/BusinessApplyForm';
+import GlassPanel from '@/components/glass/GlassPanel';
+import PhotoHero from '@/components/glass/PhotoHero';
+import { photos } from '@/data/photos';
 import RelatedLinks from '@/components/ui/RelatedLinks';
 
 export const metadata: Metadata = generatePageMetadata({
@@ -20,7 +23,14 @@ export const metadata: Metadata = generatePageMetadata({
   ],
 });
 
-export default function BusinessApplyPage() {
+export default async function BusinessApplyPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ name?: string | string[] }>;
+}) {
+  // The claim search sends the name the owner typed, so they need not type it again.
+  const initialBusinessName = businessNameFromParam((await searchParams).name);
+
   const breadcrumb = getBreadcrumbSchema([
     { name: 'Home', path: '/' },
     { name: 'Business Portal', path: '/business/login' },
@@ -34,40 +44,37 @@ export default function BusinessApplyPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
       />
 
+      <PhotoHero photo={photos.boardwalk} size="compact">
+        <SectionHead
+          as="h1"
+          number="№ 01"
+          eyebrow="Business Portal · Apply"
+          plain="Add your business"
+          italic="to the Hilton Ahead directory."
+          tone="cream"
+        />
+        <p className="on-photo-soft mt-6 max-w-[640px] text-[16px] leading-[1.7] md:text-[18px]">
+          We curate every listing on /local. Apply below, and we&rsquo;ll
+          review for fit (locally owned or independently operated, real
+          address on Hilton Head, Bluffton, or Daufuskie). Approval is
+          usually within a week. The baseline listing is free; the optional
+          Featured upgrade rolls out in a later phase.
+        </p>
+      </PhotoHero>
+
       <div className="mx-auto max-w-[1280px] px-5">
-        <Header />
-
-        <section className="mt-16 md:mt-20">
-          <SectionHead
-            as="h1"
-            number="№ 01"
-            eyebrow="Business Portal · Apply"
-            plain="Add your business"
-            italic="to the Hilton Ahead directory."
-          />
-          <p className="mt-6 max-w-[640px] text-[16px] leading-[1.7] text-ink-soft md:text-[18px]">
-            We curate every listing on /local. Apply below, and we&rsquo;ll
-            review for fit (locally owned or independently operated, real
-            address on Hilton Head, Bluffton, or Daufuskie). Approval is
-            usually within a week. The baseline listing is free; the optional
-            Featured upgrade rolls out in a later phase.
-          </p>
-        </section>
-
-        <Divider ornament="sailboat" className="my-16" />
-
-        <section className="grid grid-cols-1 gap-12 md:grid-cols-[1.1fr_1fr] md:gap-16">
-          <div>
+        <section className="glass-wash mt-16 grid grid-cols-1 gap-12 md:grid-cols-[1.1fr_1fr] md:gap-16">
+          <GlassPanel className="p-6 sm:p-8">
             <h2 className="eyebrow text-coral">The form</h2>
             <p className="mt-3 text-[14px] leading-[1.6] text-ink-soft">
               Two minutes. We follow up by email after our review.
             </p>
             <div className="mt-8">
-              <BusinessApplyForm />
+              <BusinessApplyForm initialBusinessName={initialBusinessName} />
             </div>
-          </div>
+          </GlassPanel>
 
-          <aside className="flex flex-col gap-6 rounded-md border border-ocean-deep/15 bg-sand-soft p-6">
+          <aside className="flex flex-col gap-6 self-start rounded-md border border-ocean-deep/15 bg-sand-soft p-6">
             <div>
               <div className="eyebrow text-ocean-deep">What you get</div>
               <ul className="mt-3 flex flex-col gap-2 text-[13.5px] leading-[1.55] text-ink">

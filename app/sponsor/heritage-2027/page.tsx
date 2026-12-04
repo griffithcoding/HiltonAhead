@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import Header from '@/components/sections/Header';
 import Footer from '@/components/sections/Footer';
+import GlassPanel from '@/components/glass/GlassPanel';
+import PhotoHero from '@/components/glass/PhotoHero';
+import { photos } from '@/data/photos';
 import CalendlyButton from '@/components/CalendlyButton';
 import HeritageRoiCalculator from '@/components/sponsor/HeritageRoiCalculator';
 import HeritageInquiryForm from '@/components/sponsor/HeritageInquiryForm';
@@ -54,86 +56,86 @@ export default function HeritageSponsorPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
       />
 
-      <div className="mx-auto max-w-[1280px] px-5">
-        <Header />
-
-        {/* ——— Hero ——— */}
-        <section className="mt-16 md:mt-20">
-          <nav
-            aria-label="Breadcrumb"
-            className="flex flex-wrap items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-ink-soft"
-          >
-            <Link href="/" className="transition-colors hover:text-coral">
-              Home
-            </Link>
-            <span aria-hidden="true" className="h-px w-4 bg-ink/20" />
-            <Link href="/sponsorships" className="transition-colors hover:text-coral">
-              Partner With Us
-            </Link>
-            <span aria-hidden="true" className="h-px w-4 bg-ink/20" />
-            <span className="text-coral">Heritage 2027</span>
-          </nav>
-
-          <div className="mt-10 grid grid-cols-1 gap-10 lg:grid-cols-[1.2fr_minmax(0,0.9fr)] lg:gap-16">
-            <div>
-              <div className="eyebrow text-coral">RBC Heritage · 2027 Partner SKU</div>
-              <h1 className="display mt-4 text-balance text-[36px] leading-[1.05] tracking-[-0.02em] text-ink md:text-[60px] lg:text-[72px]">
-                Get in front of 2027 Heritage visitors.{' '}
-                <span className="display-italic">Before they book.</span>
-              </h1>
-              <p className="mt-7 max-w-[580px] text-[17px] leading-[1.6] text-ink-soft md:text-[19px]">
-                Four category-exclusive slots in the free 2027 Heritage Kit
-                and across our Heritage-week editorial. $5,000, one-time, for
-                the most concentrated buyer-attention window on the island.
-              </p>
-              <div className="mt-8 flex flex-wrap gap-3">
-                <a
-                  href="#inquiry"
-                  className="group inline-flex items-center gap-2 rounded-full bg-coral px-6 py-3.5 text-[12px] font-medium uppercase tracking-[0.18em] text-cream transition hover:bg-ink"
-                >
-                  Reserve a slot
-                  <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">
-                    →
-                  </span>
-                </a>
-                <CalendlyButton
-                  url={brand.scheduling.calendly.url}
-                  variant="outline"
-                >
-                  Book a 20-min Heritage call
-                </CalendlyButton>
-              </div>
+      {/* ——— Hero ——— */}
+      <PhotoHero
+        photo={photos.golfFairway}
+        size="tall"
+        aside={
+          <GlassPanel as="aside" tone="tint" className="overflow-hidden p-6 md:p-8">
+            <div className="tartan-pill -m-6 mb-6 px-6 py-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-ink md:-m-8 md:mb-7 md:px-8">
+              Apr 12–18, 2027 · Harbour Town
             </div>
+            <div className="eyebrow">The window</div>
+            <p className="display mt-3 text-[24px] leading-[1.15] md:text-[28px]">
+              One tournament. Four sponsors. Zero overlap.
+            </p>
+            <ul className="on-photo-soft mt-6 space-y-3 text-[13.5px] leading-[1.55]">
+              <li>
+                <strong className="text-sand">February 2027</strong> — Free Heritage
+                Kit ships to ~3,000 high-intent visitors with your insert
+              </li>
+              <li>
+                <strong className="text-sand">All April 2027</strong> — Logo + 50-word
+                blurb on /guides/2027-rbc-heritage
+              </li>
+              <li>
+                <strong className="text-sand">Apr 12–18</strong> — Daily
+                Heritage-week newsletter + two Instagram tags
+              </li>
+              <li>
+                <strong className="text-sand">Q3 2027</strong> — Quarterly attribution
+                report (clicks, calls, inquiries)
+              </li>
+            </ul>
+          </GlassPanel>
+        }
+      >
+        <nav
+          aria-label="Breadcrumb"
+          className="on-photo-soft flex flex-wrap items-center gap-2 text-[11px] uppercase tracking-[0.18em]"
+        >
+          <Link href="/" className="transition-colors hover:text-sand">
+            Home
+          </Link>
+          <span aria-hidden="true" className="h-px w-4 bg-sand/40" />
+          <Link href="/sponsorships" className="transition-colors hover:text-sand">
+            Partner With Us
+          </Link>
+          <span aria-hidden="true" className="h-px w-4 bg-sand/40" />
+          <span className="text-sand">Heritage 2027</span>
+        </nav>
 
-            <aside className="rounded-md border-2 border-coral bg-cream p-6 md:p-8">
-              <div className="tartan-pill -m-6 mb-6 px-6 py-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-ink md:-m-8 md:mb-7 md:px-8">
-                Apr 12–18, 2027 · Harbour Town
-              </div>
-              <div className="eyebrow text-coral">The window</div>
-              <p className="display mt-3 text-[24px] leading-[1.15] text-ink md:text-[28px]">
-                One tournament. Four sponsors. Zero overlap.
-              </p>
-              <ul className="mt-6 space-y-3 text-[13.5px] leading-[1.55] text-ink-soft">
-                <li>
-                  <strong className="text-ink">February 2027</strong> — Free Heritage
-                  Kit ships to ~3,000 high-intent visitors with your insert
-                </li>
-                <li>
-                  <strong className="text-ink">All April 2027</strong> — Logo + 50-word
-                  blurb on /guides/2027-rbc-heritage
-                </li>
-                <li>
-                  <strong className="text-ink">Apr 12–18</strong> — Daily
-                  Heritage-week newsletter + two Instagram tags
-                </li>
-                <li>
-                  <strong className="text-ink">Q3 2027</strong> — Quarterly attribution
-                  report (clicks, calls, inquiries)
-                </li>
-              </ul>
-            </aside>
-          </div>
-        </section>
+        <div className="eyebrow mt-8">RBC Heritage · 2027 Partner SKU</div>
+        <h1 className="display mt-4 text-balance text-[36px] leading-[1.05] tracking-[-0.02em] md:text-[52px] lg:text-[60px]">
+          Get in front of 2027 Heritage visitors.{' '}
+          <span className="display-italic">Before they book.</span>
+        </h1>
+        <p className="on-photo-soft mt-7 max-w-[580px] text-[17px] leading-[1.6] md:text-[19px]">
+          Four category-exclusive slots in the free 2027 Heritage Kit
+          and across our Heritage-week editorial. $5,000, one-time, for
+          the most concentrated buyer-attention window on the island.
+        </p>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <a
+            href="#inquiry"
+            className="group inline-flex items-center gap-2 rounded-full bg-coral px-6 py-3.5 text-[12px] font-medium uppercase tracking-[0.18em] text-ink transition hover:bg-sand"
+          >
+            Reserve a slot
+            <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">
+              →
+            </span>
+          </a>
+          <CalendlyButton
+            url={brand.scheduling.calendly.url}
+            variant="outline"
+            className="!border-sand/60 !text-sand hover:!border-sand hover:!bg-sand hover:!text-ink"
+          >
+            Book a 20-min Heritage call
+          </CalendlyButton>
+        </div>
+      </PhotoHero>
+
+      <div className="mx-auto max-w-[1280px] px-5">
 
         {/* ——— Audience proof ——— */}
         <section className="mt-24 md:mt-32">
@@ -242,8 +244,8 @@ export default function HeritageSponsorPage() {
         </section>
 
         {/* ——— Inquiry form ——— */}
-        <section id="inquiry" className="mt-24 scroll-mt-24 md:mt-32">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
+        <section id="inquiry" className="glass-wash mt-24 scroll-mt-24 md:mt-32">
+          <GlassPanel className="grid grid-cols-1 gap-10 p-6 sm:p-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14 lg:p-12">
             <div>
               <div className="eyebrow text-coral">Reserve · 24-hour reply</div>
               <h2 className="display mt-3 text-[30px] leading-[1.05] text-ink md:text-[44px]">
@@ -261,7 +263,7 @@ export default function HeritageSponsorPage() {
               </div>
             </div>
             <HeritageInquiryForm />
-          </div>
+          </GlassPanel>
         </section>
 
         {/* ——— FAQ ——— */}

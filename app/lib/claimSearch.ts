@@ -77,6 +77,19 @@ function truncate(value: string, max: number): string {
 }
 
 /**
+ * The business name carried in `/business/apply?name=…`, as one safe value:
+ * the first one if the parameter repeats, control characters as spaces,
+ * trimmed, and no longer than `BUSINESS_NAME_MAX`. It is only ever used as
+ * the text of a form field.
+ */
+export function businessNameFromParam(value: string | string[] | undefined): string {
+  const first = Array.isArray(value) ? value[0] : value;
+  if (typeof first !== 'string') return '';
+  const clean = first.replace(/\p{Cc}+/gu, ' ').trim();
+  return truncate(clean, BUSINESS_NAME_MAX).trim();
+}
+
+/**
  * Link to the "add your business" application, carrying the typed name so
  * the owner does not type it twice.
  */

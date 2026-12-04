@@ -14,6 +14,8 @@ const PHOTO_HERO_PAGES = [
   '/local/get-featured',
   '/advertise',
   '/sponsorships',
+  '/business/apply',
+  '/sponsor/heritage-2027',
 ];
 
 type Rgb = [number, number, number];
