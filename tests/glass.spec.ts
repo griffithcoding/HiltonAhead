@@ -7,7 +7,13 @@ import { test, expect, type Page } from '@playwright/test';
  */
 
 /** Pages whose hero is a photograph. Add a page here when it gets one. */
-const PHOTO_HERO_PAGES = ['/', '/for-business'];
+const PHOTO_HERO_PAGES = [
+  '/',
+  '/for-business',
+  '/local/get-featured',
+  '/advertise',
+  '/sponsorships',
+];
 
 type Rgb = [number, number, number];
 const INK: Rgb = [14, 42, 56];

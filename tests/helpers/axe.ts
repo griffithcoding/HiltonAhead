@@ -5,12 +5,19 @@ import { expect, type Page } from '@playwright/test';
  * Axe scan of the current page against WCAG 2 A and AA. Fails on any
  * `critical` or `serious` finding. Decorative `aria-hidden` content is
  * left out.
+ *
+ * `include` limits the scan to those parts of the page (CSS selectors), for
+ * pages where only some sections are under test.
  */
-export async function expectNoSeriousA11yViolations(page: Page): Promise<void> {
-  const results = await new AxeBuilder({ page })
+export async function expectNoSeriousA11yViolations(
+  page: Page,
+  include: string[] = [],
+): Promise<void> {
+  let builder = new AxeBuilder({ page })
     .withTags(['wcag2a', 'wcag2aa'])
-    .exclude('[aria-hidden="true"]')
-    .analyze();
+    .exclude('[aria-hidden="true"]');
+  for (const selector of include) builder = builder.include(selector);
+  const results = await builder.analyze();
 
   const serious = results.violations.filter(
     (v) => v.impact === 'critical' || v.impact === 'serious',

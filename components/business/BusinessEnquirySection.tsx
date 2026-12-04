@@ -8,20 +8,23 @@ import BusinessInquiryForm from '@/components/local/BusinessInquiryForm';
  *
  * `interest` pre-selects the option an offer page is about. `source` names
  * the page and is reported with the lead, so enquiries can be traced to the
- * page that produced them.
+ * page that produced them. `className` replaces the default top margin on
+ * pages that space their sections another way.
  */
 export default function BusinessEnquirySection({
   interest,
   source,
+  className = 'mt-24 md:mt-32',
 }: {
   interest?: EnquiryInterest;
   source: string;
+  className?: string;
 }) {
   return (
     <section
       id="pricing-enquiry"
       aria-labelledby="pricing-enquiry-title"
-      className="glass-wash mt-24 scroll-mt-8 md:mt-32"
+      className={`glass-wash scroll-mt-8 ${className}`}
     >
       <GlassPanel className="grid grid-cols-1 gap-8 p-6 sm:p-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-14 lg:p-12">
         <div>

@@ -7,7 +7,13 @@ import {
   getFaqSchema,
 } from '@/app/lib/metadata';
 import { brand } from '@/data/brand';
+import { forBusiness } from '@/data/forBusiness';
+import { photos } from '@/data/photos';
 import RelatedLinks from '@/components/ui/RelatedLinks';
+import Footer from '@/components/sections/Footer';
+import PhotoHero from '@/components/glass/PhotoHero';
+import BusinessCtaLink from '@/components/business/BusinessCtaLink';
+import BusinessEnquirySection from '@/components/business/BusinessEnquirySection';
 
 export const metadata: Metadata = generatePageMetadata({
   title: `Advertise on ${brand.name}: Reach Hilton Head Trip Planners`,
@@ -22,11 +28,12 @@ export const metadata: Metadata = generatePageMetadata({
   ],
 });
 
-const accentClasses: Record<Tier['accent'], string> = {
-  gold: 'border-gold/40 bg-gold/5',
-  coral: 'border-coral/40 bg-coral/5',
-  ocean: 'border-ocean/30 bg-ocean/5',
-  ink: 'border-ink/30 bg-ink/5',
+/** The tier's accent, on the border of its glass card. */
+const accentBorder: Record<Tier['accent'], string> = {
+  gold: 'border-gold/40',
+  coral: 'border-coral/40',
+  ocean: 'border-ocean/30',
+  ink: 'border-ink/30',
 };
 
 function CheckoutButton({ tier }: { tier: Tier }) {
@@ -103,20 +110,22 @@ export default function AdvertisePage() {
       />
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-ink via-ocean-deep to-ocean px-5 py-16 md:py-24">
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/60 to-transparent" />
-        <div className="relative mx-auto max-w-3xl text-center">
-          <p className="eyebrow mb-3 !text-black">For Hilton Head operators</p>
-          <h1 className="display mb-5 text-4xl font-medium text-sand md:text-5xl lg:text-6xl">
-            Reach travelers planning a Hilton Head trip — right now.
-          </h1>
-          <p className="mx-auto max-w-xl text-base leading-relaxed text-ocean-light md:text-lg">
-            Sponsored slots on the pages travelers actually use to plan: the local
-            directory, our long-form stories, and the trip-type landing pages. No
-            networks, no programmatic — direct, measured, and capped by category.
-          </p>
+      <PhotoHero photo={photos.coastalAerial} size="compact">
+        <p className="eyebrow mb-3">For Hilton Head operators</p>
+        <h1 className="display mb-5 text-4xl font-medium text-sand md:text-5xl lg:text-6xl">
+          Reach travelers planning a Hilton Head trip — right now.
+        </h1>
+        <p className="on-photo-soft max-w-xl text-base leading-relaxed md:text-lg">
+          Sponsored slots on the pages travelers actually use to plan: the local
+          directory, our long-form stories, and the trip-type landing pages. No
+          networks, no programmatic — direct, measured, and capped by category.
+        </p>
+        <div data-hero-actions className="mt-8 flex flex-wrap items-center gap-3">
+          <BusinessCtaLink href={forBusiness.claimHref} location="offer_hero">
+            {forBusiness.cta.claim}
+          </BusinessCtaLink>
         </div>
-      </section>
+      </PhotoHero>
 
       {/* Why */}
       <section className="mx-auto max-w-4xl px-5 py-12 md:py-16">
@@ -159,7 +168,7 @@ export default function AdvertisePage() {
       </section>
 
       {/* Pricing */}
-      <section className="border-t border-rule-soft bg-sand-soft/40 px-5 py-12 md:py-20">
+      <section className="glass-wash border-t border-rule-soft bg-sand-soft/40 px-5 py-12 md:py-20">
         <div className="mx-auto max-w-6xl">
           <div className="mb-10 text-center">
             <p className="eyebrow mb-2 text-coral">Pricing</p>
@@ -172,9 +181,10 @@ export default function AdvertisePage() {
             {AD_TIERS.map((tier) => (
               <div
                 key={tier.slug}
+                data-tier-card
                 className={[
-                  'relative flex flex-col rounded-2xl border-2 bg-sand p-6 shadow-sm',
-                  accentClasses[tier.accent],
+                  'glass-card relative flex flex-col border-2 p-6',
+                  accentBorder[tier.accent],
                 ].join(' ')}
               >
                 {tier.popular && (
@@ -219,8 +229,16 @@ export default function AdvertisePage() {
         </div>
       </section>
 
+      <div className="mx-auto max-w-6xl px-5">
+        <BusinessEnquirySection
+          interest="ad-slot"
+          source="advertise"
+          className="mt-12 md:mt-16"
+        />
+      </div>
+
       {/* FAQ */}
-      <section className="mx-auto max-w-3xl px-5 py-12 md:py-16">
+      <section data-faq className="mx-auto max-w-3xl px-5 py-12 md:py-16">
         <h2 className="display mb-8 text-center text-2xl font-medium text-ink md:text-3xl">
           Common questions
         </h2>
@@ -272,6 +290,8 @@ export default function AdvertisePage() {
           className="mx-auto max-w-5xl"
         />
       </section>
+
+      <Footer />
     </>
   );
 }
