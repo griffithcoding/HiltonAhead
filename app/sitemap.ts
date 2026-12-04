@@ -74,6 +74,7 @@ const STATIC_ROUTES: ReadonlyArray<{
   // Indexable lead and business pages that are linked from the header and
   // footer but were never listed here.
   { path: '/hilton-head-wedding-inquiry', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-12-04' },
+  { path: '/for-business', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-12-04' },
   { path: '/advertise', changeFrequency: 'monthly', priority: 0.6, lastModified: '2026-12-03' },
   { path: '/local/get-featured', changeFrequency: 'monthly', priority: 0.6, lastModified: '2026-12-03' },
   { path: '/business/apply', changeFrequency: 'monthly', priority: 0.5, lastModified: '2026-12-03' },

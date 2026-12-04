@@ -81,6 +81,7 @@ const baseNav: Nav = {
         { href: '/local/weddings', label: 'Wedding Venues' },
         { href: '/local/spas-wellness', label: 'Spas & Wellness' },
         { href: '/local/vacation-rentals', label: 'Vacation Rentals' },
+        { href: '/for-business', label: 'For Businesses' },
         { href: '/local/get-featured', label: 'Feature Your Business' },
         // Same target as businessPortal below. Header shows this item only
         // below xl, where the top-level pill doesn't fit; MobileMenu skips it

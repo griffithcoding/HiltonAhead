@@ -197,6 +197,18 @@ Neighborhood pages: sea-pines, palmetto-dunes, forest-beach, shelter-cove, port-
 
 ---
 
+## For Hilton Head Businesses
+
+Hilton Ahead runs a local business directory at https://www.hiltonahead.com/local. The page for business owners is https://www.hiltonahead.com/for-business.
+
+**Claiming a listing is free.** An owner searches for their business by name on the For Businesses page and opens its claim page. Hilton Ahead reviews each claim and emails the owner when it is confirmed. A business that is not in the directory yet can apply to be added at https://www.hiltonahead.com/business/apply, and each application is reviewed before a listing goes live.
+
+**Listing stats are free.** After a claim is confirmed, the owner signs in to the business portal at https://www.hiltonahead.com/business to correct the listing's factual details (such as name, address, phone, website and hours) and to see monthly counts of phone taps, website clicks and enquiries that came from the listing.
+
+**Paid options are separate and optional.** There are three: directory placement (https://www.hiltonahead.com/local/get-featured), ad slots on individual pages (https://www.hiltonahead.com/advertise), and sponsorships (https://www.hiltonahead.com/sponsorships). Each page lists what is included and the current prices. A business can also ask about pricing through the enquiry form on the For Businesses page, and Hilton Ahead replies by email.
+
+---
+
 ## About This Site
 
 Hilton Ahead Travel Co. is **not**: an Airbnb listing site, a third-party booking aggregator, a franchise travel agency, a call center, or a resort-affiliated concierge. Hilton Ahead **is**: an independent, locally-run travel guide specializing exclusively in Hilton Head Island and the immediate Lowcountry, written by founder William Griffith.

@@ -109,5 +109,6 @@ The brand operates on a single principle: the best of Hilton Head is never on th
 
 - [Press](https://www.hiltonahead.com/press): Press mentions and media inquiries.
 - [Partners](https://www.hiltonahead.com/partners): Partner properties and businesses.
+- [For Businesses](https://www.hiltonahead.com/for-business): Claim a free directory listing, see its monthly call and click counts, and compare paid placement, ad slots and sponsorships.
 - [Sponsorships](https://www.hiltonahead.com/sponsorships): How to partner with Hilton Ahead.
 - [llms-full.txt](https://www.hiltonahead.com/llms-full.txt): Concatenated long-form content for LLM ingestion.
