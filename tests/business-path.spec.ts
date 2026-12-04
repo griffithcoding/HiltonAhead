@@ -2,6 +2,7 @@ import { test, expect } from '@playwright/test';
 import { allBusinesses, industries } from '@/data/localBusinesses';
 import { blockAnalyticsNetwork, events } from './helpers/analytics';
 import { expectNoSeriousA11yViolations } from './helpers/axe';
+import { openMobileMenu } from './helpers/mobileMenu';
 
 /**
  * The path a business owner takes from the homepage: the "for businesses"
@@ -188,12 +189,7 @@ test('mobile menu carries the business link', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 812 });
   await page.goto('/');
   await page.waitForFunction(gtagReady);
-  const drawer = page.getByRole('dialog', { name: 'Site navigation' });
-  // The button does nothing until the page has hydrated, so retry the click.
-  await expect(async () => {
-    await page.getByRole('button', { name: 'Open menu' }).click({ timeout: 1000 });
-    await expect(drawer).toBeVisible({ timeout: 1000 });
-  }).toPass();
+  const drawer = await openMobileMenu(page);
   const cta = drawer.getByRole('link', { name: 'List your business' });
   await expect(cta).toBeVisible();
   await expect(cta).toHaveAttribute('href', '/for-business');

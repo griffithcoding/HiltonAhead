@@ -1,4 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
+import { openMobileMenu } from './helpers/mobileMenu';
 
 /**
  * The photo-glass system: tinted glass over photographs, light glass below.
@@ -201,11 +202,7 @@ test('mobile drawer covers the screen, with ink text, over a photo hero', async 
   // header bar, and the header's light text would leak into it.
   await page.setViewportSize({ width: 375, height: 812 });
   await page.goto('/');
-  const drawer = page.getByRole('dialog', { name: 'Site navigation' });
-  await expect(async () => {
-    await page.getByRole('button', { name: 'Open menu' }).click({ timeout: 1000 });
-    await expect(drawer).toBeVisible({ timeout: 1000 });
-  }).toPass();
+  const drawer = await openMobileMenu(page);
   expect(await drawer.boundingBox()).toEqual({ x: 0, y: 0, width: 375, height: 812 });
   const wordmark = await drawer
     .locator('.display')
