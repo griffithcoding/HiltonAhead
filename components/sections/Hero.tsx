@@ -76,7 +76,9 @@ export default function Hero() {
         {hero.tertiaryCta && (
           <Link
             href={hero.tertiaryCta.href}
-            className="group inline-flex items-center gap-3 rounded-full border border-sand/40 bg-sand/10 px-4 py-2 text-[11px] font-medium uppercase tracking-[0.22em] text-sand transition hover:border-sand hover:bg-sand/20"
+            // No fill: a light wash here lifts the glass behind 11px text
+            // and costs it AA over a bright photo.
+            className="group inline-flex items-center gap-3 rounded-full border border-sand/40 px-4 py-2 text-[11px] font-medium uppercase tracking-[0.22em] transition hover:border-sand"
           >
             <span className="rounded-full bg-coral px-2 py-0.5 text-[9px] tracking-[0.18em] text-ink">
               {hero.tertiaryCta.eyebrow}

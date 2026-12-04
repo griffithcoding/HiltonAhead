@@ -2,9 +2,11 @@
 
 import { useId, useState } from 'react'
 import type { IndustrySlug } from '@/data/localBusinesses'
-import { industries } from '@/data/localBusinesses'
 import { trackLead } from '@/app/lib/analytics'
 import { enquiryInterests, forBusiness, type EnquiryInterest } from '@/data/forBusiness'
+
+/** One choice in the category menu: the directory category and its display name. */
+export type IndustryOption = { slug: IndustrySlug; label: string }
 
 /** A labelled field. The label is tied to its control through `id`. */
 function Field({
@@ -43,12 +45,16 @@ const inputBase =
  * `preselectedInterest` ticks one of the interest choices (an offer page
  * passes its own); without it nothing is chosen for the visitor.
  * `source` names the page the form sits on and is reported with the lead.
+ * `industryOptions` fills the category menu. The server passes it in, so the
+ * directory's guide text is not sent to the browser with this form.
  */
 export default function BusinessInquiryForm({
+  industryOptions,
   preselectedIndustry,
   preselectedInterest,
   source,
 }: {
+  industryOptions: ReadonlyArray<IndustryOption>
   preselectedIndustry?: IndustrySlug
   preselectedInterest?: EnquiryInterest
   source?: string
@@ -207,9 +213,9 @@ export default function BusinessInquiryForm({
             className={`${inputBase} cursor-pointer`}
           >
             <option value="">Select an industry…</option>
-            {industries.map((ind) => (
-              <option key={ind.slug} value={ind.slug}>
-                {ind.icon} {ind.name}
+            {industryOptions.map((option) => (
+              <option key={option.slug} value={option.slug}>
+                {option.label}
               </option>
             ))}
           </select>

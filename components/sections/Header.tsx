@@ -86,7 +86,7 @@ export default function Header({
             than the plain header: at xl, where both pills show, its gaps and
             wordmark are a step smaller. */}
         <nav
-          className={`hidden items-center gap-6 whitespace-nowrap text-[13px] md:flex lg:gap-8 ${glass ? 'relative xl:gap-5' : 'xl:gap-6'}`}
+          className={`hidden items-center gap-6 whitespace-nowrap text-[13px] md:flex lg:gap-8 [&:has([data-trip-cta])]:xl:gap-4 ${glass ? 'relative xl:gap-5' : 'xl:gap-6'}`}
         >
           {nav.links.map((link) =>
             link.children && link.children.length > 0 ? (
@@ -118,7 +118,9 @@ export default function Header({
                       href={child.href}
                       role="menuitem"
                       className={`block rounded-sm px-3 py-2 text-[13px] text-ink/85 transition-colors hover:bg-ink/[0.04] hover:text-ink ${
-                        child.href === nav.businessPortal.href ? 'xl:hidden' : ''
+                        child.href === nav.businessPortal.href
+                          ? 'xl:hidden [nav:has([data-trip-cta])_&]:block'
+                          : ''
                       }`}
                     >
                       {child.label}
@@ -139,10 +141,14 @@ export default function Header({
           <AdminNavLink />
           <SearchBar />
           {/* xl+: top-level pill. md–xl: lives in the Businesses dropdown
-              (the pill would wrap the wordmark at those widths). */}
+              (the pill would wrap the wordmark at those widths). When the
+              trip-planning button is in the row there is no room for three
+              pills at any width, so this one stays in the dropdown and the
+              row closes up a step. Those rules key off the button itself
+              (`data-trip-cta`), so they hold however it gets there. */}
           <Link
             href={nav.businessPortal.href}
-            className={`hidden rounded-full border px-3 py-2 text-[11px] font-medium uppercase tracking-[0.12em] transition xl:inline-flex ${
+            className={`hidden rounded-full border px-3 py-2 text-[11px] font-medium uppercase tracking-[0.12em] transition xl:inline-flex [nav:has([data-trip-cta])_&]:hidden ${
               glass
                 ? 'border-sand/45 text-sand hover:border-sand hover:bg-sand hover:text-ink'
                 : 'border-ink/25 text-ink hover:border-ink hover:bg-ink hover:text-cream'
@@ -167,6 +173,7 @@ export default function Header({
           {tripPlanningEnabled && (
           <Link
             href={brand.cta.bookingPagePath}
+            data-trip-cta
             className="group inline-flex items-center gap-2 rounded-full border border-ocean-mid bg-ocean-mid px-5 py-2.5 text-[12px] font-medium uppercase tracking-[0.12em] text-ink transition hover:bg-ocean-deep hover:border-ocean-deep hover:text-cream"
           >
             {brand.cta.label}

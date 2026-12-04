@@ -34,6 +34,12 @@ async function jsonLd(page: Page): Promise<Record<string, unknown>[]> {
   return out;
 }
 
+// Nothing in this file is sent to Google: page views and the claim search's
+// `claim_search_used` would otherwise land in the real analytics property.
+test.beforeEach(async ({ page }) => {
+  await blockAnalyticsNetwork(page);
+});
+
 test('hub has valid metadata, one H1 and breadcrumbs', async ({ page }) => {
   const res = await page.goto(PATH);
   expect(res!.status()).toBe(200);
@@ -71,6 +77,50 @@ test('a name typed before the scripts load still finds the listing', async ({ pa
   await page.locator('#claim').getByTestId('claim-search-input').fill('salty dog');
   release();
   await expect(page.locator('#claim a[href="/business/claim/salty-dog-cafe"]')).toBeVisible();
+});
+
+test('nothing on the hub reaches Google while under test', async ({ page }) => {
+  // Typing in the claim search reports `claim_search_used`. From a test that
+  // would be a phantom lead signal in the real analytics property.
+  const reached: string[] = [];
+  page.on('requestfinished', (request) => {
+    if (/googletagmanager\.com|google-analytics\.com/.test(request.url())) {
+      reached.push(request.url());
+    }
+  });
+  await page.goto(PATH, { waitUntil: 'networkidle' });
+  expect(reached).toEqual([]);
+});
+
+/** A stretch of directory guide text that minifying leaves as it is. */
+function guideTextMarker(): string {
+  for (const industry of industries) {
+    for (const faq of industry.faqs) {
+      const plain = faq.answer.match(/[A-Za-z ]{40,}/);
+      if (plain) return plain[0];
+    }
+  }
+  throw new Error('no plain stretch of guide text to look for');
+}
+
+test('the hub does not send the directory guides to the browser', async ({ request }) => {
+  // The enquiry form's category menu needs each category's name, not its
+  // guide: titles, descriptions and FAQs belong to the /local pages.
+  const html = await (await request.get(PATH)).text();
+  const chunks = [...new Set(html.match(/static\/chunks\/[^"'\\\s<>]+?\.js/g) ?? [])];
+  expect(chunks.length).toBeGreaterThan(0);
+  const marker = guideTextMarker();
+  for (const chunk of chunks) {
+    const script = await (await request.get(`/_next/${chunk}`)).text();
+    expect(script.includes(marker), `${chunk} carries directory guide text`).toBe(false);
+  }
+});
+
+test('hub promises nothing about what a claim will cost later', async ({ page }) => {
+  await page.goto(PATH);
+  const text = (await page.locator('body').textContent()) ?? '';
+  expect(text).toMatch(/free/i);
+  expect(text).not.toMatch(/stays? free|always free|free forever|forever free/i);
 });
 
 test('hub shows only true numbers and the three offers with data prices', async ({ page }) => {
@@ -141,7 +191,6 @@ test('enquiry form fields are labelled and no interest is chosen for the visitor
 });
 
 test('enquiry form sends the chosen interest and reports the lead', async ({ page }) => {
-  await blockAnalyticsNetwork(page);
   let body: Record<string, string> = {};
   let posts = 0;
   await page.route('**/api/business-inquiry', async (route) => {
@@ -170,7 +219,6 @@ test('enquiry form sends the chosen interest and reports the lead', async ({ pag
 });
 
 test('enquiry form shows the server error and keeps what was typed', async ({ page }) => {
-  await blockAnalyticsNetwork(page);
   await page.route('**/api/business-inquiry', (route) =>
     route.fulfill({ status: 500, json: { ok: false, error: 'Could not save your enquiry.' } }),
   );

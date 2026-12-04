@@ -1,5 +1,7 @@
 import { test, expect } from '@playwright/test';
+import { brand } from '@/data/brand';
 import { allBusinesses, industries } from '@/data/localBusinesses';
+import { nav } from '@/data/nav';
 import { blockAnalyticsNetwork, events } from './helpers/analytics';
 import { expectNoSeriousA11yViolations } from './helpers/axe';
 import { openMobileMenu } from './helpers/mobileMenu';
@@ -181,6 +183,76 @@ for (const width of [768, 1024, 1280, 1440]) {
       // so there the check is "no worse than that".
       const lines = width === 768 ? 2 : 1;
       expect(m.markHeight).toBeLessThanOrEqual(m.markFont * lines + m.markFont * 0.3);
+    });
+  }
+}
+
+// The trip-planning button is switched off in data/features.ts. If it is
+// switched back on, the header has to hold it beside "List your business".
+// These tests put the button where Header renders it and measure.
+for (const width of [1280, 1440]) {
+  for (const path of ['/', '/faq']) {
+    test(`header has room for the trip-planning button at ${width}px on ${path}`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto(path);
+      const header = page.locator('[data-site-header]');
+      // React discards an element it did not render if it arrives before the
+      // page's scripts have attached, so the button is put back and the whole
+      // check repeated until one pass holds from start to finish.
+      await expect(async () => {
+        await header.locator('nav').evaluate((nav, label) => {
+          if (nav.querySelector('[data-trip-cta]')) return;
+          const pill = document.createElement('a');
+          pill.setAttribute('data-trip-cta', '');
+          pill.href = '#';
+          // The classes Header gives the button.
+          pill.className =
+            'group inline-flex items-center gap-2 rounded-full border border-ocean-mid bg-ocean-mid px-5 py-2.5 text-[12px] font-medium uppercase tracking-[0.12em] text-ink';
+          pill.textContent = `${label} →`;
+          nav.appendChild(pill);
+        }, brand.cta.label);
+        const m = await header.evaluate((el) => {
+          const mark = el.querySelector('.display')!;
+          const tagline = el.querySelector('a .eyebrow') as HTMLElement | null;
+          const items = [...el.querySelectorAll('nav > *')].filter(
+            (item) => (item as HTMLElement).offsetParent !== null,
+          );
+          const text = document.createRange();
+          text.selectNodeContents(mark);
+          return {
+            markTextRight: text.getBoundingClientRect().right,
+            navLeft: Math.min(...items.map((item) => item.getBoundingClientRect().left)),
+            maxRight: Math.max(...items.map((item) => item.getBoundingClientRect().right)),
+            headerRight: el.getBoundingClientRect().right,
+            markHeight: mark.getBoundingClientRect().height,
+            markFont: parseFloat(getComputedStyle(mark).fontSize),
+            taglineLines:
+              tagline && tagline.offsetParent !== null
+                ? Math.round(
+                    tagline.getBoundingClientRect().height /
+                      parseFloat(getComputedStyle(tagline).lineHeight),
+                  )
+                : 0,
+            pageOverflow:
+              document.documentElement.scrollWidth - document.documentElement.clientWidth,
+          };
+        });
+        expect(m.maxRight).toBeLessThanOrEqual(m.headerRight + 0.5);
+        expect(m.pageOverflow).toBeLessThanOrEqual(0);
+        expect(m.navLeft).toBeGreaterThanOrEqual(m.markTextRight);
+        expect(m.markHeight).toBeLessThanOrEqual(m.markFont * 1.3);
+        // No worse than the two lines the tagline takes today.
+        expect(m.taglineLines).toBeLessThanOrEqual(2);
+        // Business Login gives up its place in the row and stays in the menu.
+        await expect(
+          header.locator('nav > a', { hasText: nav.businessPortal.label }),
+        ).toBeHidden({ timeout: 1000 });
+        await header.locator('nav a[aria-haspopup="true"]', { hasText: 'Businesses' }).focus();
+        await expect(
+          header.getByRole('menuitem', { name: nav.businessPortal.label }),
+        ).toBeVisible({ timeout: 1000 });
+        await expect(header.locator('[data-trip-cta]')).toBeAttached({ timeout: 500 });
+      }).toPass({ timeout: 20_000 });
     });
   }
 }

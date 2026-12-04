@@ -190,6 +190,49 @@ test('hero text passes AA against a white photo', async ({ page }) => {
   expect(contrast(over(WHITE, t['--on-photo-soft-alpha'], bg), bg)).toBeGreaterThanOrEqual(4.5);
 });
 
+test('hero links pass AA against a white photo, at rest and under the pointer', async ({ page }) => {
+  // A link that paints its own faint fill lightens the glass behind its
+  // text, so the token maths above does not cover it.
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto('/');
+  const t = await readTokens(page, ['--glass-tint-alpha', '--hero-scrim-min']);
+  const glass = over(INK, t['--glass-tint-alpha'], over(INK, t['--hero-scrim-min'], WHITE));
+
+  /** The link's text colour and own fill, as sRGB with alpha, in any colour syntax. */
+  const paint = (link: ReturnType<Page['locator']>) =>
+    link.evaluate(async (el) => {
+      await Promise.all(el.getAnimations().map((a) => a.finished.catch(() => undefined)));
+      const canvas = document.createElement('canvas');
+      canvas.width = canvas.height = 1;
+      const ctx = canvas.getContext('2d', { willReadFrequently: true })!;
+      const rgba = (css: string) => {
+        ctx.clearRect(0, 0, 1, 1);
+        ctx.fillStyle = css;
+        ctx.fillRect(0, 0, 1, 1);
+        const [r, g, b, a] = ctx.getImageData(0, 0, 1, 1).data;
+        return { rgb: [r, g, b] as [number, number, number], alpha: a / 255 };
+      };
+      const style = getComputedStyle(el);
+      return { text: rgba(style.color), fill: rgba(style.backgroundColor) };
+    });
+
+  const links = page.locator('[data-hero-panel] a');
+  const count = await links.count();
+  expect(count).toBeGreaterThan(0);
+  for (let i = 0; i < count; i++) {
+    const link = links.nth(i);
+    const name = (await link.innerText()).replace(/\s+/g, ' ').trim();
+    for (const state of ['at rest', 'hovered']) {
+      if (state === 'hovered') await link.hover();
+      const { text, fill } = await paint(link);
+      if (fill.alpha > 0.5) continue; // a filled button is its own surface
+      const behind = over(fill.rgb, fill.alpha, glass);
+      const ratio = contrast(over(text.rgb, text.alpha, behind), behind);
+      expect(ratio, `"${name}" ${state}`).toBeGreaterThanOrEqual(4.5);
+    }
+  }
+});
+
 test('display and eyebrow text turn light on a photo', async ({ page }) => {
   await page.goto('/');
   const color = (selector: string) =>

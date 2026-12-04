@@ -104,7 +104,7 @@ export const forBusiness = {
   offers: {
     heading: 'Paid options',
     intro:
-      'Claiming a listing is free and stays free. These are the paid ways to reach more visitors. Each page lists what is included and the current prices.',
+      'Claiming a listing is free. These are the paid ways to reach more visitors. Each page lists what is included and the current prices.',
     action: 'See what is included',
   },
 

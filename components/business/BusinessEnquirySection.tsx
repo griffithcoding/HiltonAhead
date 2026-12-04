@@ -1,6 +1,16 @@
 import { forBusiness, type EnquiryInterest } from '@/data/forBusiness';
 import GlassPanel from '@/components/glass/GlassPanel';
-import BusinessInquiryForm from '@/components/local/BusinessInquiryForm';
+import BusinessInquiryForm, {
+  type IndustryOption,
+} from '@/components/local/BusinessInquiryForm';
+import { industries } from '@/data/localBusinesses';
+
+// Built here, on the server: the form runs in the browser and must not pull
+// the directory's guide text in with it.
+const industryOptions: ReadonlyArray<IndustryOption> = industries.map((industry) => ({
+  slug: industry.slug,
+  label: `${industry.icon} ${industry.name}`,
+}));
 
 /**
  * "Ask about pricing": the enquiry form on light glass. Used on the
@@ -38,7 +48,11 @@ export default function BusinessEnquirySection({
             {forBusiness.enquiry.intro}
           </p>
         </div>
-        <BusinessInquiryForm preselectedInterest={interest} source={source} />
+        <BusinessInquiryForm
+          industryOptions={industryOptions}
+          preselectedInterest={interest}
+          source={source}
+        />
       </GlassPanel>
     </section>
   );
