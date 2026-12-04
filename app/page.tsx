@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Header from '@/components/sections/Header';
 import Hero from '@/components/sections/Hero';
 import PhotoRail from '@/components/sections/PhotoRail';
 import Services from '@/components/sections/Services';
@@ -49,10 +48,8 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      <div className="mx-auto max-w-[1280px] px-5 pb-0 pt-0">
-        <Header />
-        <Hero />
-      </div>
+      {/* Photo hero: draws the site header itself, on the photograph */}
+      <Hero />
 
       {/* Full-bleed cinematic drone flyover — anchors immediately below the hero */}
       <IslandFlyover />

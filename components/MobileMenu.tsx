@@ -16,8 +16,11 @@ import AdminNavLink from '@/components/AdminNavLink';
  * Pairs with Header.tsx — Header renders the desktop nav inside a
  * `hidden md:flex` wrapper, and renders this component as the mobile
  * trigger. The desktop nav and this component never render together.
+ *
+ * `tone` colours the hamburger only: `light` for a header on a photograph.
+ * The drawer is always solid, with ink text.
  */
-export default function MobileMenu() {
+export default function MobileMenu({ tone = 'ink' }: { tone?: 'ink' | 'light' }) {
   const [open, setOpen] = useState(false);
 
   // ESC to close + lock body scroll while open
@@ -44,7 +47,9 @@ export default function MobileMenu() {
         aria-expanded={open}
         aria-controls="mobile-nav-drawer"
         onClick={() => setOpen(true)}
-        className="-mr-2 inline-flex h-11 w-11 items-center justify-center text-ink md:hidden"
+        className={`-mr-2 inline-flex h-11 w-11 items-center justify-center md:hidden ${
+          tone === 'light' ? 'relative text-sand' : 'text-ink'
+        }`}
       >
         <svg
           width="22"
@@ -69,7 +74,7 @@ export default function MobileMenu() {
           role="dialog"
           aria-modal="true"
           aria-label="Site navigation"
-          className="fixed inset-0 z-50 flex flex-col bg-cream md:hidden"
+          className="on-solid fixed inset-0 z-50 flex flex-col bg-cream md:hidden"
         >
           {/* Drawer header — wordmark + close */}
           <div className="flex items-center justify-between border-b border-ink/10 px-5 py-4">

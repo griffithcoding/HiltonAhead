@@ -32,6 +32,27 @@ export const hero = {
     'Written by a Hilton Head resident',
     'Locally based, Hilton Head Island',
   ],
+  /** Small card beside the hero copy: the three live planning tools. */
+  planToday: {
+    heading: 'Plan today',
+    links: [
+      {
+        href: '/hilton-head-tides',
+        label: 'Tide chart',
+        note: 'High and low tide for the next 7 days',
+      },
+      {
+        href: '/hilton-head-beach-day-planner',
+        label: 'Beach day planner',
+        note: 'The best beach and hours for your date',
+      },
+      {
+        href: '/hilton-head-tee-times',
+        label: 'Tee times',
+        note: 'Booking links for every island course',
+      },
+    ],
+  },
 } as const;
 
 /**
