@@ -59,7 +59,7 @@ export default function Testimonials() {
         // Placeholder/launch state — lead with stats instead of fake quotes
         <div className="mt-14">
           <p className="max-w-[620px] text-[17px] leading-[1.7] text-ink-soft md:text-[19px]">
-            Real client testimonials are coming as our 2026 travelers return
+            Real client testimonials are coming as our 2027 travelers return
             home and write them. In the meantime, the numbers tell the story.
           </p>
           <dl className="mt-12 grid grid-cols-2 divide-y divide-ocean-deep/15 border-y border-ocean-deep/15 md:grid-cols-4 md:divide-x md:divide-y-0">

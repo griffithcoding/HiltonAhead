@@ -92,7 +92,7 @@ const baseNav: Nav = {
   ],
   // /business redirects to /business/login when the visitor isn't signed in.
   businessPortal: { href: '/business', label: 'Business Login' },
-  statusPill: { label: 'Booking Summer 2026' },
+  statusPill: { label: 'Booking Summer 2027' },
 };
 
 // The "Services" category (and its dropdown, which also held Packing List and

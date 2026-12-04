@@ -3,7 +3,7 @@ export const hero = {
   masthead: {
     dispatch: 'Dispatch \u2116 12',
     place: 'Hilton Head Island',
-    cadence: 'Spring 2026',
+    cadence: 'Spring 2027',
   },
   /** Eyebrow shown just above the display headline. */
   eyebrow: 'Independent Travel Guide · Written by a Local',

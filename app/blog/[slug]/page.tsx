@@ -206,11 +206,12 @@ export default async function BlogPostPage({
   const eventSchema =
     post.slug.includes('golf') || post.slug.includes('heritage')
       ? getEventSchema({
-          name: 'RBC Heritage 2026',
+          // Dates mirror the `rbc-heritage-2027` entry in data/events2027.ts.
+          name: 'RBC Heritage 2027',
           description:
             'PGA Tour event at Harbour Town Golf Links, Hilton Head Island.',
-          startDate: '2026-04-13',
-          endDate: '2026-04-19',
+          startDate: '2027-04-12',
+          endDate: '2027-04-18',
           locationName: 'Harbour Town Golf Links',
           url: 'https://rbcheritage.com/',
         })

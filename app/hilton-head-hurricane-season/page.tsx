@@ -20,7 +20,7 @@ import { brand } from '@/data/brand';
 const PATH = '/hilton-head-hurricane-season';
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Hilton Head Hurricane Season: Dates, Risk & Trip Tips (2026)',
+  title: 'Hilton Head Hurricane Season: Dates, Risk & Trip Tips (2027)',
   description:
     'When is hurricane season on Hilton Head Island, how real is the risk, and how do you protect a trip booked June–November? Live storm status and insurance tips.',
   path: PATH,

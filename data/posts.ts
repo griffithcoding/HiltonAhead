@@ -195,7 +195,7 @@ const post2026Stays: Post = {
   category: 'Stays',
   readTime: '12 min',
   publishedAt: '2026-03-14',
-  updatedAt: '2026-04-18',
+  updatedAt: '2026-12-04',
   author: 'Hilton Ahead',
   featuredOrder: 1,
   relatedNeighborhoods: ['sea-pines', 'palmetto-dunes', 'forest-beach', 'shelter-cove'],
@@ -443,7 +443,7 @@ const post2026Stays: Post = {
         },
         {
           q: 'How early should I book a Hilton Head villa?',
-          a: 'Summer weeks (June-August): 5-6 months out for oceanfront villas, 3-4 for resorts. RBC Heritage week (April 13-19, 2026): 9-10 months out. October (our favorite window): 3-4 months. Winter and early December: two weeks out is usually fine. Spring break: 4-5 months out.',
+          a: 'Summer weeks (June-August): 5-6 months out for oceanfront villas, 3-4 for resorts. RBC Heritage week (April 12-18, 2027): 9-10 months out. October (our favorite window): 3-4 months. Winter and early December: two weeks out is usually fine. Spring break: 4-5 months out.',
         },
         {
           q: 'Is VRBO or Airbnb safe to book on Hilton Head?',
@@ -492,15 +492,15 @@ const post2026Stays: Post = {
 
 const postRestaurantsRanked: Post = {
   slug: 'hilton-head-restaurants-ranked-2026',
-  title: 'Hilton Head Restaurants, Ranked: The 2026 Local Tier List',
+  title: 'Hilton Head Restaurants, Ranked: The 2027 Local Tier List',
   excerpt:
     "Forget the TripAdvisor top 20. These are the restaurants locals actually eat at. Ranked S through C with honest reviews and what to order.",
   description:
-    "Tier-ranked: the best restaurants on Hilton Head in 2026. Where to eat, what to order, and the spots locals quietly skip. Honest reviews.",
+    "Tier-ranked: the best restaurants on Hilton Head in 2027. Where to eat, what to order, and the spots locals quietly skip. Honest reviews.",
   category: 'Dining',
   readTime: '10 min',
   publishedAt: '2026-02-21',
-  updatedAt: '2026-04-10',
+  updatedAt: '2026-12-04',
   author: 'Hilton Ahead',
   featuredOrder: 2,
   relatedNeighborhoods: ['shelter-cove', 'sea-pines', 'forest-beach'],
@@ -510,7 +510,7 @@ const postRestaurantsRanked: Post = {
     'Skull Creek Boathouse review',
     'Harbour Town restaurants',
     'Hilton Head dining',
-    'where to eat Hilton Head 2026',
+    'where to eat Hilton Head 2027',
   ],
   affiliate: {
     programId: 'stay22',
@@ -728,7 +728,7 @@ const postRestaurantsRanked: Post = {
         },
         {
           q: 'What are the hardest dinner reservations to get on Hilton Head?',
-          a: "In order: Skull Creek Boathouse (30-day Resy drop, set an alarm), Michael Anthony's (2-3 weeks, call directly), Red Fish (2-3 weeks, call), FARM Bluffton (3 weeks for weekends). During RBC Heritage week (April 13-19, 2026), all four jump to 4+ weeks lead time.",
+          a: "In order: Skull Creek Boathouse (30-day Resy drop, set an alarm), Michael Anthony's (2-3 weeks, call directly), Red Fish (2-3 weeks, call), FARM Bluffton (3 weeks for weekends). During RBC Heritage week (April 12-18, 2027), all four jump to 4+ weeks lead time.",
         },
         {
           q: 'Do I need to book restaurants in advance on Hilton Head?',
@@ -781,15 +781,15 @@ const postRestaurantsRanked: Post = {
 
 const postThingsToDoRanked: Post = {
   slug: 'hilton-head-things-to-do-ranked-2026',
-  title: "Things to Do on Hilton Head, Ranked: The 2026 Tier List",
+  title: "Things to Do on Hilton Head, Ranked: The 2027 Tier List",
   excerpt:
-    "The activities worth doing, the activities worth skipping, and the one tourist trap everyone falls for. A local's tier list for 2026.",
+    "The activities worth doing, the activities worth skipping, and the one tourist trap everyone falls for. A local's tier list for 2027.",
   description:
-    "Ranked: the best things to do on Hilton Head Island in 2026. Beaches, boats, bikes, tours, and the tourist traps worth skipping.",
+    "Ranked: the best things to do on Hilton Head Island in 2027. Beaches, boats, bikes, tours, and the tourist traps worth skipping.",
   category: 'Activities',
   readTime: '9 min',
   publishedAt: '2026-01-30',
-  updatedAt: '2026-04-15',
+  updatedAt: '2026-12-04',
   author: 'Hilton Ahead',
   featuredOrder: 3,
   relatedNeighborhoods: ['sea-pines', 'palmetto-dunes', 'forest-beach'],
@@ -1004,7 +1004,7 @@ const postThingsToDoRanked: Post = {
         ['Coastal Discovery Museum', 'Walk-in', 'Year-round (rainy-day fallback)', 'Free'],
         ['Pinckney Island Refuge', 'Walk-in (weekday morning)', 'October-March', 'Free'],
         ['Tennis or pickleball clinic', '1-2 weeks', 'Year-round', '$60-150/session'],
-        ['RBC Heritage grounds pass', '9-10 months', 'April 13-19, 2026', '$55-85/day'],
+        ['RBC Heritage grounds pass', '9-10 months', 'April 12-18, 2027', '$55-85/day'],
       ],
     },
     {
@@ -1754,7 +1754,7 @@ const postGolfTrip: Post = {
   category: 'Golf',
   readTime: '11 min',
   publishedAt: '2026-02-12',
-  updatedAt: '2026-04-18',
+  updatedAt: '2026-12-04',
   author: 'Hilton Ahead',
   featuredOrder: 8,
   relatedNeighborhoods: ['sea-pines', 'palmetto-dunes'],
@@ -1764,7 +1764,7 @@ const postGolfTrip: Post = {
     'RBC Heritage',
     'Palmetto Dunes golf',
     'Hilton Head tee times',
-    'golf trip Hilton Head 2026',
+    'golf trip Hilton Head 2027',
   ],
   affiliate: {
     programId: 'golfnow',
@@ -2298,6 +2298,7 @@ const postHurricaneForecast2026: Post = {
   category: 'Planning',
   readTime: '8 min',
   publishedAt: '2026-04-30',
+  updatedAt: '2026-12-04',
   author: 'Hilton Ahead',
   featuredOrder: 1.5,
   relatedNeighborhoods: ['sea-pines', 'palmetto-dunes', 'forest-beach', 'shelter-cove'],
@@ -2320,6 +2321,11 @@ const postHurricaneForecast2026: Post = {
     cta: 'Get a quote →',
   },
   body: [
+    {
+      kind: 'callout',
+      label: 'Archive',
+      html: "The 2026 Atlantic hurricane season ended on November 30, 2026. This post is kept as a record of the April 2026 outlooks. For planning in any year, see the <a href=\"/hilton-head-hurricane-season\">Hilton Head hurricane season guide</a>.",
+    },
     {
       kind: 'p',
       html: "Every spring we get the same call from clients eyeballing September and October trips: \"Should we even bother booking? Isn't it hurricane season?\" The honest answer for 2026 is the most encouraging it's been in five years. Both major Atlantic forecasters — Colorado State University and the British firm Tropical Storm Risk — released April outlooks calling for a meaningfully below-average season. Here's what the numbers actually say, what they mean for a Hilton Head trip, and the four logistics every shoulder-season visitor should plan for regardless.",
@@ -2620,20 +2626,20 @@ const postBridge2026Debunker: Post = {
 
 const postRbcHeritage: Post = {
   slug: 'rbc-heritage-2026-travel-guide',
-  title: "RBC Heritage 2026: The Local's Travel Guide",
+  title: "RBC Heritage 2027: The Local's Travel Guide",
   excerpt:
-    "Tickets, hospitality, lodging, and the three things visitors always get wrong. Everything you need for Heritage week, April 13-19, 2026.",
+    "Tickets, hospitality, lodging, and the three things visitors always get wrong. Everything you need for Heritage week, April 12-18, 2027.",
   description:
-    "Local travel guide to RBC Heritage 2026 at Harbour Town. Tickets, hospitality, lodging, parking strategy, and insider logistics for the tournament.",
+    "Local travel guide to RBC Heritage 2027 at Harbour Town. Tickets, hospitality, lodging, parking strategy, and insider logistics for the tournament.",
   category: 'Golf',
   readTime: '9 min',
   publishedAt: '2026-02-28',
-  updatedAt: '2026-04-18',
+  updatedAt: '2026-12-04',
   author: 'Hilton Ahead',
   featuredOrder: 3.5,
   relatedNeighborhoods: ['sea-pines'],
   keywords: [
-    'RBC Heritage 2026',
+    'RBC Heritage 2027',
     'RBC Heritage tickets',
     'Harbour Town Golf Links',
     'RBC Heritage hospitality',
@@ -2650,7 +2656,7 @@ const postRbcHeritage: Post = {
   body: [
     {
       kind: 'p',
-      html: "RBC Heritage is the only full-field PGA Tour event south of Augusta and the single most important week of the year on Hilton Head Island. April 13-19, 2026. Here's what first-timers consistently get wrong and how locals actually do it.",
+      html: "RBC Heritage is the only full-field PGA Tour event south of Augusta and the single most important week of the year on Hilton Head Island. April 12-18, 2027. Here's what first-timers consistently get wrong and how locals actually do it.",
     },
     {
       kind: 'h2',
@@ -2693,7 +2699,7 @@ const postRbcHeritage: Post = {
     {
       kind: 'ol',
       items: [
-        "<strong>Sea Pines (on-resort):</strong> Walk to the course. $800-1,500/night for a villa. Book by July 2025 for 2026.",
+        "<strong>Sea Pines (on-resort):</strong> Walk to the course. $800-1,500/night for a villa. Book by the July before.",
         "<strong>Mid-island (Palmetto Dunes / Shipyard):</strong> 10-15 min drive. $500-900/night. More inventory, often your best bet if you're booking inside 6 months.",
         "<strong>Bluffton / off-island:</strong> 20-30 min drive. $300-500/night. The stealth play. Traffic is manageable if you leave Bluffton by 8 a.m.",
       ],
@@ -3652,11 +3658,11 @@ const postHHvsMyrtleBeach: Post = {
   excerpt:
     "Both sit on the South Carolina coast. They could not be more different. A local-side breakdown of who each one is actually for.",
   description:
-    "Hilton Head vs Myrtle Beach: cost, vibe, beaches, food, activities, and who each coastline is for. A local's straight-answer comparison for 2026.",
+    "Hilton Head vs Myrtle Beach: cost, vibe, beaches, food, activities, and who each coastline is for. A local's straight-answer comparison for 2027.",
   category: 'Planning',
   readTime: '9 min',
   publishedAt: '2026-04-24',
-  updatedAt: '2026-04-24',
+  updatedAt: '2026-12-04',
   author: 'Hilton Ahead',
   featuredOrder: 3.2,
   keywords: [
@@ -3860,7 +3866,7 @@ const postSeaPinesVsPalmettoDunes: Post = {
   category: 'Neighborhoods',
   readTime: '10 min',
   publishedAt: '2026-04-24',
-  updatedAt: '2026-04-24',
+  updatedAt: '2026-12-04',
   author: 'Hilton Ahead',
   featuredOrder: 3.8,
   relatedNeighborhoods: ['sea-pines', 'palmetto-dunes'],
@@ -3907,7 +3913,7 @@ const postSeaPinesVsPalmettoDunes: Post = {
     },
     {
       kind: 'table',
-      caption: 'Sea Pines vs Palmetto Dunes: 2026 side-by-side',
+      caption: 'Sea Pines vs Palmetto Dunes: 2027 side-by-side',
       headers: ['Dimension', 'Sea Pines', 'Palmetto Dunes'],
       rows: [
         ['Size', '5,200 acres', '2,000 acres'],
@@ -4058,7 +4064,7 @@ const postSeaPinesVsPalmettoDunes: Post = {
         },
         {
           q: 'Which is quieter, Sea Pines or Palmetto Dunes?',
-          a: "Sea Pines, in most weeks. Palmetto Dunes\u2019 family programming and tennis camps generate more energy in peak season. Outside Heritage week (April 13-19, 2026), Sea Pines is noticeably quieter, especially in the South Beach and Heritage Villa pockets.",
+          a: "Sea Pines, in most weeks. Palmetto Dunes\u2019 family programming and tennis camps generate more energy in peak season. Outside Heritage week (April 12-18, 2027), Sea Pines is noticeably quieter, especially in the South Beach and Heritage Villa pockets.",
         },
       ],
     },
@@ -4079,15 +4085,15 @@ const postSeaPinesVsPalmettoDunes: Post = {
 
 const postGolfCoursesRanked: Post = {
   slug: 'hilton-head-golf-courses-ranked',
-  title: "Hilton Head Golf Courses Ranked: The 2026 Tier List",
+  title: "Hilton Head Golf Courses Ranked: The 2027 Tier List",
   excerpt:
     "Twelve championship courses inside twenty minutes. Harbour Town on top, the value picks underneath, the one course you can skip. A local's ranked list.",
   description:
-    "A local's ranked tier list of every Hilton Head golf course for 2026. Harbour Town, Robert Trent Jones, Arthur Hills, Heron Point, and the stay-and-play math.",
+    "A local's ranked tier list of every Hilton Head golf course for 2027. Harbour Town, Robert Trent Jones, Arthur Hills, Heron Point, and the stay-and-play math.",
   category: 'Golf',
   readTime: '12 min',
   publishedAt: '2026-04-24',
-  updatedAt: '2026-05-01',
+  updatedAt: '2026-12-04',
   author: 'Hilton Ahead',
   featuredOrder: 3.6,
   coverImage: {
@@ -4139,7 +4145,7 @@ const postGolfCoursesRanked: Post = {
     {
       kind: 'section',
       eyebrow: '01 \u00b7 The lay of the land',
-      title: 'The 2026 Hilton Head golf landscape at a glance',
+      title: 'The 2027 Hilton Head golf landscape at a glance',
       summary: '12 courses, 4 nationally ranked, 1 PGA Tour venue.',
       blocks: [
         {
@@ -4405,7 +4411,7 @@ const postGolfCoursesRanked: Post = {
             },
             {
               q: 'How much does a round at Harbour Town cost?',
-              a: "Peak-season green fees run $400-550 for non-guests and $325-450 for Sea Pines Resort guests. Stay-and-play packages effectively net the round to $200-275 per player when bundled with 4+ nights of lodging. Heritage week (April 13-19, 2026) the course is closed to public play.",
+              a: "Peak-season green fees run $400-550 for non-guests and $325-450 for Sea Pines Resort guests. Stay-and-play packages effectively net the round to $200-275 per player when bundled with 4+ nights of lodging. Heritage week (April 12-18, 2027) the course is closed to public play.",
             },
             {
               q: 'Is Robert Trent Jones Oceanfront really oceanfront?',
@@ -4979,7 +4985,7 @@ const postWinterGuide: Post = {
 
 const postFishingGuide: Post = {
   slug: 'hilton-head-fishing-guide',
-  title: 'Hilton Head Fishing Guide: Inshore, Offshore & Charters in 2026',
+  title: 'Hilton Head Fishing Guide: Inshore, Offshore & Charters in 2027',
   seoTitle: 'Hilton Head Fishing Guide: Inshore, Offshore & Charters',
   excerpt:
     'Bull redfish in October, mahi offshore in July, sharks all summer. A local breakdown of what to fish, when, how to book a charter, and what it costs.',
@@ -4988,6 +4994,7 @@ const postFishingGuide: Post = {
   category: 'Activities',
   readTime: '10 min',
   publishedAt: '2026-04-24',
+  updatedAt: '2026-12-04',
   author: 'Hilton Ahead',
   featuredOrder: 20,
   relatedNeighborhoods: ['shelter-cove'],
@@ -4998,7 +5005,7 @@ const postFishingGuide: Post = {
     'hilton head shark fishing',
     'offshore fishing hilton head island',
     'best time to fish hilton head',
-    'hilton head fishing guide 2026',
+    'hilton head fishing guide 2027',
   ],
   affiliate: {
     programId: 'viator',
@@ -5197,7 +5204,7 @@ const postFishingGuide: Post = {
 
 const postDogFriendly: Post = {
   slug: 'hilton-head-dog-friendly-guide',
-  title: 'Dog-Friendly Hilton Head: The Complete Guide for 2026',
+  title: 'Dog-Friendly Hilton Head: The Complete Guide for 2027',
   excerpt:
     'Yes, you can bring your dog — but the rules vary by season and most visitors get them wrong. Here\'s the honest guide: beach hours, dog parks, pet-friendly villas, and where to eat with your dog.',
   description:
@@ -5205,6 +5212,7 @@ const postDogFriendly: Post = {
   category: 'Activities',
   readTime: '8 min',
   publishedAt: '2026-04-24',
+  updatedAt: '2026-12-04',
   author: 'Hilton Ahead',
   featuredOrder: 21,
   relatedNeighborhoods: ['forest-beach', 'sea-pines', 'shelter-cove'],
@@ -5642,7 +5650,7 @@ const postWeekendGetaway: Post = {
 
 const postDolphinTours: Post = {
   slug: 'hilton-head-dolphin-tours',
-  title: 'Hilton Head Dolphin Tours: The Honest Guide for 2026',
+  title: 'Hilton Head Dolphin Tours: The Honest Guide for 2027',
   excerpt:
     "Calibogue Sound is one of the most reliable dolphin-watching spots on the East Coast. Here's which tour to book, when to go, and the one quirky behavior locals know that visitors miss.",
   description:
@@ -5650,6 +5658,7 @@ const postDolphinTours: Post = {
   category: 'Activities',
   readTime: '8 min',
   publishedAt: '2026-04-25',
+  updatedAt: '2026-12-04',
   author: 'Hilton Ahead',
   featuredOrder: 23,
   relatedNeighborhoods: ['shelter-cove', 'sea-pines'],
@@ -5660,7 +5669,7 @@ const postDolphinTours: Post = {
     'hilton head boat tours',
     'dolphin cruise hilton head',
     'sunset dolphin tour hilton head',
-    'hilton head dolphin tour 2026',
+    'hilton head dolphin tour 2027',
   ],
   affiliate: {
     programId: 'viator',
@@ -5903,6 +5912,7 @@ const postKayakingGuide: Post = {
   category: 'Activities',
   readTime: '8 min',
   publishedAt: '2026-04-25',
+  updatedAt: '2026-12-04',
   author: 'Hilton Ahead',
   featuredOrder: 24,
   relatedNeighborhoods: ['shelter-cove', 'sea-pines'],
@@ -5914,7 +5924,7 @@ const postKayakingGuide: Post = {
     'sea turtle kayak hilton head',
     'broad creek kayaking',
     'hilton head kayak rental',
-    'hilton head kayaking guide 2026',
+    'hilton head kayaking guide 2027',
   ],
   affiliate: {
     programId: 'viator',
@@ -7238,10 +7248,11 @@ const postSpringBreakHeritage: Post = {
   excerpt:
     "Hilton Head spring break has one week to avoid and three weeks to book. Heritage Tournament logistics, family-week timing, and the smart pivot.",
   description:
-    "When to book Hilton Head spring break in 2026 and 2027 — the Heritage Tournament week to avoid for family trips, and the three weeks that work.",
+    "When to book Hilton Head spring break in 2027 — the Heritage Tournament week to avoid for family trips, and the three weeks that work.",
   category: 'Activities',
   readTime: '9 min',
   publishedAt: '2026-06-05',
+  updatedAt: '2026-12-04',
   author: 'Will Griffith',
   featuredOrder: 104,
   relatedNeighborhoods: ['sea-pines', 'palmetto-dunes', 'forest-beach'],
@@ -7301,7 +7312,7 @@ const postSpringBreakHeritage: Post = {
     },
     {
       kind: 'h3',
-      text: 'Window 1: Mid-March (March 14–21, 2026 / March 13–20, 2027)',
+      text: 'Window 1: Mid-March (March 13–20, 2027)',
     },
     {
       kind: 'p',
@@ -7317,7 +7328,7 @@ const postSpringBreakHeritage: Post = {
     },
     {
       kind: 'h3',
-      text: 'Window 3: The week after Heritage (April 19–26, 2026 / April 18–25, 2027)',
+      text: 'Window 3: The week after Heritage (April 18–25, 2027)',
     },
     {
       kind: 'p',
@@ -7415,6 +7426,7 @@ const postWeatherMonthByMonth: Post = {
   category: 'Planning',
   readTime: '12 min',
   publishedAt: '2026-06-06',
+  updatedAt: '2026-12-04',
   author: 'Will Griffith',
   featuredOrder: 105,
   relatedNeighborhoods: ['sea-pines', 'palmetto-dunes', 'forest-beach', 'shelter-cove'],
@@ -7554,7 +7566,7 @@ const postWeatherMonthByMonth: Post = {
       blocks: [
         {
           kind: 'p',
-          html: "July is the hottest month — highs 91°F, water 84°F, humidity 80%+. The morning beach window is the best time of the day; by 1pm the sand is too hot for bare feet. Afternoon thunderstorms continue. This is also the peak crowd month, with the July 4 week and the two weeks following it functionally booked out across the island. If you want July, see our <a href=\"/blog/last-call-july-hilton-head-villa-availability\">last-call July inventory post</a>.",
+          html: "July is the hottest month — highs 91°F, water 84°F, humidity 80%+. The morning beach window is the best time of the day; by 1pm the sand is too hot for bare feet. Afternoon thunderstorms continue. This is also the peak crowd month, with the July 4 week and the two weeks following it functionally booked out across the island. If you want July, start with our <a href=\"/vacation-rentals\">vacation rentals hub</a>.",
         },
       ],
     },
@@ -7709,7 +7721,12 @@ export const posts: Post[] = [
   postKayakingGuide,
   postBestPizza,
   postTripCost2026,
-  postLastCallJuly,
+  // postLastCallJuly intentionally excluded from the posts array.
+  // It covered July 2026 availability and is past its date. The URL
+  // /blog/last-call-july-hilton-head-villa-availability temporarily
+  // redirects to /vacation-rentals (see next.config.ts). The slug has no
+  // year, so the post can be rewritten and re-listed here for July 2027;
+  // remove the redirect when it is.
   postThreeWayCompare,
   postGolfTiers,
   postSpringBreakHeritage,

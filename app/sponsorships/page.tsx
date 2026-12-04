@@ -380,7 +380,7 @@ export default function SponsorshipsPage() {
               <TravelSeal
                 size={88}
                 topText="PARTNER · HILTON AHEAD"
-                bottomText="· APPLICATIONS OPEN 2026 ·"
+                bottomText="· APPLICATIONS OPEN 2027 ·"
                 motif="compass"
                 className="text-ocean-deep mb-6"
               />

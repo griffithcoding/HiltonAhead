@@ -287,7 +287,7 @@ const raw: Omit<MonthData, 'prev' | 'next'>[] = [
       },
       {
         q: 'When is Easter on Hilton Head?',
-        a: 'Easter falls on April 5, 2026. Easter brunches at Old Fort Pub, May River Grill, and the Sea Pines Resort book out 6+ weeks ahead. Villa demand surges Easter week regardless of Heritage.',
+        a: 'Easter 2027 falls on March 28, so it lands in late March rather than April. Easter brunches at Old Fort Pub, May River Grill, and the Sea Pines Resort book out 6+ weeks ahead. Villa demand surges Easter week regardless of Heritage.',
       },
     ],
   },
@@ -317,8 +317,8 @@ const raw: Omit<MonthData, 'prev' | 'next'>[] = [
     ],
     headline: 'Last quiet month before summer. Bath-warm water by Mother’s Day.',
     intro: "May is the sleeper pick on the Hilton Head calendar. Water hits 74°F (swimmable for adults), afternoons reach the low 80s, but villa rates are still 20% below July peak and the bike paths are not yet stacked. Couples and families with elementary-age kids find their best week of the year here.",
-    whatItFeelsLike: "Real summer. Shorts and tees by 9 a.m., humidity bumps to 65-75% by afternoon, and the long daylight (sunset at 8:15) means pool hangs run until 8:30 p.m. The Atlantic crosses the swimming threshold by mid-month and feels comfortable by month-end. Memorial Day weekend (May 23-25, 2026) brings the year's first real summer crowd.",
-    recommendation: "Strongly yes for couples and families. May is the single most underrated week on the calendar. Book before mid-March for oceanfront villas; Memorial Day weekend specifically requires 4-5 months lead. The week before Memorial Day (May 17-22, 2026) is a hidden gem.",
+    whatItFeelsLike: "Real summer. Shorts and tees by 9 a.m., humidity bumps to 65-75% by afternoon, and the long daylight (sunset at 8:15) means pool hangs run until 8:30 p.m. The Atlantic crosses the swimming threshold by mid-month and feels comfortable by month-end. Memorial Day weekend (May 29-31, 2027) brings the year's first real summer crowd.",
+    recommendation: "Strongly yes for couples and families. May is the single most underrated week on the calendar. Book before mid-March for oceanfront villas; Memorial Day weekend specifically requires 4-5 months lead. The week before Memorial Day (May 23-28, 2027) is a hidden gem.",
     whatsOpen: "Everything. Full seasonal slate. Surf school, sunset sails, all charters, all golf, all activities. The Sea Pines trolley runs full schedule. Bike rentals back to summer staffing.",
     packing: "Summer wardrobe. Shorts, tees, swimsuits, sandals. One light layer for occasional cooler evenings. Sunscreen, sun shirts, hats. Swim trunks for ocean and pool.",
     bestActivities: [
@@ -341,7 +341,7 @@ const raw: Omit<MonthData, 'prev' | 'next'>[] = [
       },
       {
         q: 'How busy is Memorial Day on Hilton Head?',
-        a: 'Very. Memorial Day weekend (May 23-25, 2026) is the year’s first peak summer weekend. Villa rates lift 30-40%, restaurants overwhelm, and traffic on US-278 bottlenecks Friday afternoon and Sunday morning. Book 4-5 months ahead or shift to the previous week.',
+        a: 'Very. Memorial Day weekend (May 29-31, 2027) is the year’s first peak summer weekend. Villa rates lift 30-40%, restaurants overwhelm, and traffic on US-278 bottlenecks Friday afternoon and Sunday morning. Book 4-5 months ahead or shift to the previous week.',
       },
       {
         q: 'Are mosquitoes bad on Hilton Head in May?',
@@ -493,7 +493,7 @@ const raw: Omit<MonthData, 'prev' | 'next'>[] = [
     intro: "August is July with more rain. Water stays at 84°F (still peak), afternoons stay above 88°F, but rainfall jumps and the first hurricane outlooks start to matter late month. The last two weeks see real rate softening as families return to school.",
     whatItFeelsLike: "Heaviest of the year for humidity. Pop-up storms run throughout the day, not just at 3-5 p.m. The Atlantic remains bath-warm. By mid-August, the late-summer melancholy creeps in — cicadas, longer evening shadows, and the first signs that the island is getting ready to exhale into September.",
     recommendation: "Yes if you are tied to the school calendar. Late August (Aug 17-31) softens noticeably as families head home; you can sometimes find resort discounts in the last week. Hurricane risk is still low this early but trip insurance is worth considering for stays after Aug 20.",
-    whatsOpen: "Everything still at peak. Full staffing through Labor Day weekend (Sept 5-7, 2026). After Labor Day, the seasonal scale-back begins.",
+    whatsOpen: "Everything still at peak. Full staffing through Labor Day weekend (Sept 4-6, 2027). After Labor Day, the seasonal scale-back begins.",
     packing: "Same as July. Multiple swimsuits, sun shirts, sunscreen, water shoes, light rain shell. The shell is more useful than in July because rain is more frequent. Pack DEET; mosquitoes are at their worst.",
     bestActivities: [
       'Peak ocean conditions for swimming and boogie boarding',
@@ -549,7 +549,7 @@ const raw: Omit<MonthData, 'prev' | 'next'>[] = [
     ],
     headline: 'After Labor Day, the island empties. Water is still 80°F.',
     intro: "September is the most underrated month on the Hilton Head calendar. The first week is still peak (Labor Day weekend caps the summer crush), but from week 2 onward, families are back at school, the beaches go quiet, and the water stays at 80°F well into October. It is a favorite window for couples and empty-nesters.",
-    whatItFeelsLike: "Late summer with the lid coming off. Mornings begin to cool slightly. Beaches become genuinely empty after Labor Day (Sept 7, 2026). Locals come out of their air conditioning. The long-season businesses start to relax. Hurricane forecasts dominate the local news but actual storm impacts on the island are rare.",
+    whatItFeelsLike: "Late summer with the lid coming off. Mornings begin to cool slightly. Beaches become genuinely empty after Labor Day (Sept 6, 2027). Locals come out of their air conditioning. The long-season businesses start to relax. Hurricane forecasts dominate the local news but actual storm impacts on the island are rare.",
     recommendation: "Strongly yes for couples and adults-only trips after Sept 8. The combination of warm water, empty beaches, and 30% off summer pricing is genuinely the best deal on the calendar before October. Hurricane risk is real but historically low; trip insurance is worth the 5-7% premium.",
     whatsOpen: "Everything year-round operations. Surf school and a couple of sunset-sail operators reduce schedule mid-month. Restaurants stay full. Golf shifts to peak shoulder-season conditions; conditioning improves week over week through the month.",
     packing: "Late summer wardrobe. Swimsuits still essential, light layers for slightly cooler evenings, sun shirts and hats. One nicer outfit for dinner. Pack DEET for the late-summer mosquito tail end.",
@@ -577,7 +577,7 @@ const raw: Omit<MonthData, 'prev' | 'next'>[] = [
       },
       {
         q: 'How crowded is Hilton Head after Labor Day?',
-        a: 'Light. Labor Day weekend (Sept 5-7, 2026) is the last surge; from Sept 8 onward, beaches feel near-empty by summer standards. Coligny is walkable. Restaurants take same-week reservations again.',
+        a: 'Light. Labor Day weekend (Sept 4-6, 2027) is the last surge; from Sept 7 onward, beaches feel near-empty by summer standards. Coligny is walkable. Restaurants take same-week reservations again.',
       },
     ],
   },
@@ -608,7 +608,7 @@ const raw: Omit<MonthData, 'prev' | 'next'>[] = [
     headline: 'The single best month to visit Hilton Head Island.',
     intro: "October is our default recommendation for almost every trip type. Average high 77°F, water still swimmable at 73°F, six rainy days max, hurricane risk past by mid-month, and rates 30-40% below summer. The light is golden, the beaches are empty, and dinner reservations become walk-in-able at 70% of restaurants.",
     whatItFeelsLike: "Genuinely perfect. Sunny days, dry air, mid-70s afternoons, mid-50s nights. The Lowcountry shifts into its photogenic golden-hour mode — the marsh grass turns a deeper bronze, the live oaks throw long shadows, and the sunset over Calibogue Sound runs 30 minutes longer than summer felt. Locals come out of summer hibernation.",
-    recommendation: "Yes, with no caveats. October is the answer to almost every “when should we go” question. Book 3-4 months ahead; the word is getting around. The Concours d’Elegance & Motoring Festival (Oct 29-Nov 1, 2026) creates a small late-month surge; outside that, every week is a green light.",
+    recommendation: "Yes, with no caveats. October is the answer to almost every “when should we go” question. Book 3-4 months ahead; the word is getting around. The Concours d’Elegance & Motoring Festival (late October to early November; 2027 dates not posted yet) creates a small late-month surge; outside that, every week is a green light.",
     whatsOpen: "Everything year-round operations. Most seasonal operators run through mid-October at least. Surf school closes mid-month. Sunset-sail operators run reduced but reliable schedules. Golf is at its second peak (after March-April).",
     packing: "Layers. Mornings 59°F, afternoons 75-78°F. Quarter-zip + tee + light jacket. Swimsuit still functional. One dinner-out outfit. The overall pack is lighter than summer (no need for multiple swimsuits) but more layered.",
     bestActivities: [
@@ -619,7 +619,7 @@ const raw: Omit<MonthData, 'prev' | 'next'>[] = [
       'Bike rides at low tide on cool dry afternoons',
       'Wedding weekends (peak photogenic light)',
     ],
-    bookingNotes: "3-4 months ahead for villas. Resort rooms 6-8 weeks. S-tier restaurants 1-2 weeks. Concours weekend (Oct 29-Nov 1, 2026): book 4-5 months ahead. Most other October weeks have inventory available inside 6-8 weeks.",
+    bookingNotes: "3-4 months ahead for villas. Resort rooms 6-8 weeks. S-tier restaurants 1-2 weeks. Concours weekend (late October to early November; 2027 dates not posted yet): book 4-5 months ahead. Most other October weeks have inventory available inside 6-8 weeks.",
     faq: [
       {
         q: 'Is October the best time to visit Hilton Head?',
@@ -677,7 +677,7 @@ const raw: Omit<MonthData, 'prev' | 'next'>[] = [
       'Holiday lights preview at Harbour Town (last week of November)',
       'Long beach walks at sunrise',
     ],
-    bookingNotes: "First two weeks: 4-6 weeks lead time for villas. Thanksgiving week (Nov 22-29, 2026): 6-8 weeks ahead. Restaurants serving Thanksgiving dinner: book by Nov 1. Post-Thanksgiving week (Nov 30 onward): essentially walk-in-able.",
+    bookingNotes: "First two weeks: 4-6 weeks lead time for villas. Thanksgiving week (Nov 21-28, 2027): 6-8 weeks ahead. Restaurants serving Thanksgiving dinner: book by Nov 1. Post-Thanksgiving week (Nov 30 onward): essentially walk-in-able.",
     faq: [
       {
         q: 'Is November a good time to visit Hilton Head?',
@@ -693,7 +693,7 @@ const raw: Omit<MonthData, 'prev' | 'next'>[] = [
       },
       {
         q: 'When does the Hilton Head holiday season start?',
-        a: 'Holiday lights at Harbour Town go up the weekend after Thanksgiving (around Nov 28-29, 2026) and run through New Year’s. Hilton Head Christmas events are concentrated at Harbour Town and the Sea Pines Resort.',
+        a: 'Holiday lights at Harbour Town go up the weekend after Thanksgiving (around Nov 27-28, 2027) and run through New Year’s. Hilton Head Christmas events are concentrated at Harbour Town and the Sea Pines Resort.',
       },
     ],
   },
@@ -768,7 +768,7 @@ export const months: MonthData[] = raw.map((m) => ({
  * sitemap's lastmod and the month pages' Article dateModified, so bump it
  * whenever a month's content changes.
  */
-export const MONTHS_UPDATED_AT = '2026-12-03';
+export const MONTHS_UPDATED_AT = '2026-12-04';
 
 export function getMonthBySlug(slug: string): MonthData | undefined {
   return months.find((m) => m.slug === slug);

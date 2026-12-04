@@ -340,7 +340,7 @@ export default function Heritage2027KitPage() {
                 href="/blog/rbc-heritage-2026-travel-guide"
                 className="mt-4 inline-flex items-center gap-1.5 text-[12px] font-medium uppercase tracking-[0.18em] text-ink transition hover:text-sunset"
               >
-                Read the 2026 recap &rarr;
+                Read the Heritage travel guide &rarr;
               </Link>
             </aside>
           </div>

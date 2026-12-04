@@ -218,7 +218,7 @@ export default function Events2027Page() {
           <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-3 text-[12px] font-medium uppercase tracking-[0.18em] text-ink">
             <li>
               <Link href="/events" className="link-underline">
-                2026 events calendar
+                Events calendar
               </Link>
             </li>
             <li>

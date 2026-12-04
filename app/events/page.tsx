@@ -21,15 +21,15 @@ import { events2027 } from '@/data/events2027';
 import RelatedLinks from '@/components/ui/RelatedLinks';
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Hilton Head Events 2026: The Local Calendar',
+  title: 'Hilton Head Events 2027: The Local Calendar',
   description:
-    "A local's calendar of Hilton Head Island events for 2026: RBC Heritage, Wine & Food Festival, Concours d'Elegance, holiday lights, and weekly programs.",
+    "A local's calendar of Hilton Head Island events for 2027: RBC Heritage, Wine & Food Festival, Concours d'Elegance, holiday lights, and weekly programs.",
   path: '/events',
   keywords: [
-    'Hilton Head events 2026',
+    'Hilton Head events 2027',
     'Hilton Head event calendar',
     'Hilton Head festivals',
-    'RBC Heritage 2026',
+    'RBC Heritage 2027',
     'Hilton Head Wine and Food Festival',
     'Concours d’Elegance Hilton Head',
     'Harbour Town holiday lights',
@@ -191,7 +191,7 @@ export default function EventsPage() {
         {/* Hero */}
         <header className="mt-10 grid grid-cols-1 gap-10 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] md:gap-14">
           <div>
-            <span className="eyebrow-coral eyebrow">2026 calendar</span>
+            <span className="eyebrow-coral eyebrow">2027 calendar</span>
             <h1 className="display mt-5 text-balance text-[44px] leading-[1.02] tracking-[-0.025em] text-ink md:text-[64px] lg:text-[72px]">
               Hilton Head Events,{' '}
               <span className="display-italic text-coral">all year long.</span>

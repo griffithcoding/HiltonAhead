@@ -829,7 +829,7 @@ export const tripTypes: TripTypeLanding[] = [
       plain: 'Hilton Head winter long-stays,',
       italic: 'the quietest deal on the calendar.',
     },
-    seoTitle: 'Hilton Head Winter Rental: Monthly & Snowbird Stays 2026',
+    seoTitle: 'Hilton Head Winter Rental: Monthly & Snowbird Stays 2027',
     metaDescription:
       "A local's guide to winter and monthly Hilton Head rentals. 55-68°F days, 50% below peak rates, and the neighborhoods that stay alive off-season.",
     keywords: [
