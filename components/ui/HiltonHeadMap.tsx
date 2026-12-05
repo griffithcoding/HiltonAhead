@@ -210,7 +210,6 @@ export default function HiltonHeadMap({
         <g
           fill={ink}
           fontFamily="var(--font-display), Helvetica, sans-serif"
-          fontStyle="italic"
           opacity="0.55"
         >
           <text x="80" y="380" fontSize="22">Calibogue Sound</text>
@@ -280,7 +279,6 @@ export default function HiltonHeadMap({
                   opacity="0.6"
                   textAnchor={anchor}
                   fontFamily="var(--font-display), Helvetica, sans-serif"
-                  fontStyle="italic"
                 >
                   {route[i].time}
                 </text>

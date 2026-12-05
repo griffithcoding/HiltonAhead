@@ -71,7 +71,7 @@ export default async function BlogOGImage({
             />
             <span>Hilton Ahead — Local Guide</span>
           </div>
-          <span style={{ fontStyle: 'italic', fontSize: 18 }}>
+          <span style={{ fontSize: 18 }}>
             hiltonahead.com
           </span>
         </div>
@@ -185,7 +185,6 @@ export default async function BlogOGImage({
               fontSize: 40,
               lineHeight: 1,
               color: gold,
-              fontStyle: 'italic',
               display: 'flex',
             }}
           >
