@@ -18,7 +18,12 @@ const INDUSTRIES: ReadonlyArray<{ slug: string; label: string }> = [
   { slug: 'home-services', label: 'Home services' },
 ];
 
-export default function BusinessApplyForm() {
+export default function BusinessApplyForm({
+  initialBusinessName = '',
+}: {
+  /** Name typed into the claim search, so the owner does not type it twice. */
+  initialBusinessName?: string;
+}) {
   const [pending, setPending] = useState(false);
   const [done, setDone] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -60,7 +65,12 @@ export default function BusinessApplyForm() {
 
   return (
     <form onSubmit={onSubmit} className="flex flex-col gap-5">
-      <Field label="Business name" name="businessName" required />
+      <Field
+        label="Business name"
+        name="businessName"
+        required
+        defaultValue={initialBusinessName}
+      />
       <Field
         label="Your name"
         name="contactName"
@@ -127,6 +137,7 @@ function Field({
   required,
   autoComplete,
   placeholder,
+  defaultValue,
 }: {
   label: string;
   name: string;
@@ -134,6 +145,7 @@ function Field({
   required?: boolean;
   autoComplete?: string;
   placeholder?: string;
+  defaultValue?: string;
 }) {
   return (
     <label className="flex flex-col gap-1.5">
@@ -147,6 +159,7 @@ function Field({
         required={required}
         autoComplete={autoComplete}
         placeholder={placeholder}
+        defaultValue={defaultValue}
         className="rounded-sm border border-ink/20 bg-cream px-3 py-2.5 text-[14.5px] text-ink focus:border-ocean focus:outline-none focus:ring-2 focus:ring-ocean/30"
       />
     </label>

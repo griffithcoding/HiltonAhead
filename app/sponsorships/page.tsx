@@ -1,7 +1,11 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import Header from '@/components/sections/Header';
 import Footer from '@/components/sections/Footer';
+import PhotoHero from '@/components/glass/PhotoHero';
+import BusinessCtaLink from '@/components/business/BusinessCtaLink';
+import BusinessEnquirySection from '@/components/business/BusinessEnquirySection';
+import { forBusiness } from '@/data/forBusiness';
+import { photos } from '@/data/photos';
 import CheckoutButton from '@/components/CheckoutButton';
 import CalendlyButton from '@/components/CalendlyButton';
 import { SectionHead, Divider, TravelSeal } from '@/components/ui/Ornament';
@@ -49,38 +53,41 @@ export default function SponsorshipsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
       />
 
+      <PhotoHero photo={photos.marinaDawn} size="compact">
+        <SectionHead
+          as="h1"
+          number="№ 01"
+          eyebrow="Partner With Us"
+          plain="Reach Hilton Head travelers"
+          italic="in their 30-to-180-day booking window."
+          tone="cream"
+        />
+        <p className="on-photo-soft mt-6 max-w-[640px] text-[17px] leading-[1.7] md:text-[18px]">
+          We write for the people planning a Hilton Head trip: high income,
+          high intent, and not yet spent. Three partnership tiers, limited
+          slots per year, honest editorial.
+        </p>
+        <div data-hero-actions className="mt-8 flex flex-wrap items-center gap-3">
+          <BusinessCtaLink href={forBusiness.claimHref} location="offer_hero">
+            {forBusiness.cta.claim}
+          </BusinessCtaLink>
+          <CalendlyButton
+            url={brand.scheduling.calendly.url}
+            variant="outline"
+            className="!border-sand/60 !text-sand hover:!border-sand hover:!bg-sand hover:!text-ink"
+          >
+            Book a partner call
+          </CalendlyButton>
+          <a
+            href="#tiers"
+            className="link-underline inline-flex items-center gap-2 px-2 py-3 text-[12px] font-medium uppercase tracking-[0.22em] text-ink"
+          >
+            Or jump to the tiers ↓
+          </a>
+        </div>
+      </PhotoHero>
+
       <div className="mx-auto max-w-[1280px] px-5">
-        <Header />
-
-        <section className="mt-16 md:mt-20">
-          <SectionHead
-            as="h1"
-            number="№ 01"
-            eyebrow="Partner With Us"
-            plain="Reach Hilton Head travelers"
-            italic="in their 30-to-180-day booking window."
-          />
-          <p className="mt-6 max-w-[640px] text-[17px] leading-[1.7] text-ink-soft md:text-[18px]">
-            We write for the people planning a Hilton Head trip: high income,
-            high intent, and not yet spent. Three partnership tiers, limited
-            slots per year, honest editorial.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <CalendlyButton
-              url={brand.scheduling.calendly.url}
-              variant="primary"
-            >
-              Book a partner call
-            </CalendlyButton>
-            <a
-              href="#tiers"
-              className="link-underline inline-flex items-center gap-2 px-2 py-3 text-[12px] font-medium uppercase tracking-[0.22em] text-ink"
-            >
-              Or jump to the tiers ↓
-            </a>
-          </div>
-        </section>
-
         <Divider ornament="sailboat" className="my-20" />
 
         {/* ——— Why partner with us ——— */}
@@ -131,14 +138,17 @@ export default function SponsorshipsPage() {
 
         {/* ——— Heritage Week marquee — limited-window SKU ——— */}
         {heritageTier && (
-          <section className="mt-28 md:mt-36">
-            <div className="overflow-hidden rounded-md border-2 border-coral shadow-[0_24px_56px_-24px_rgba(178,34,52,0.3)]">
+          <section className="glass-wash mt-28 md:mt-36">
+            <div
+              data-tier-card
+              className="glass-card overflow-hidden border-2 border-coral"
+            >
               <div className="tartan-pill px-6 py-3 text-[10px] font-semibold uppercase tracking-[0.22em] text-ink">
                 <span className="hidden sm:inline">★&nbsp;&nbsp;</span>
                 Limited window · 4 slots · Apr 2027
                 <span className="hidden sm:inline">&nbsp;&nbsp;★</span>
               </div>
-              <div className="bg-cream px-6 py-10 md:px-12 md:py-14">
+              <div className="px-6 py-10 md:px-12 md:py-14">
                 <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1.2fr_minmax(0,1fr)] lg:gap-14">
                   <div>
                     <div className="eyebrow text-coral">RBC Heritage 2027 · Partner SKU</div>
@@ -206,7 +216,7 @@ export default function SponsorshipsPage() {
         )}
 
         {/* ——— Tiers ——— */}
-        <section id="tiers" className="mt-28 md:mt-36 scroll-mt-20">
+        <section id="tiers" className="glass-wash mt-28 md:mt-36 scroll-mt-20">
           <SectionHead
             number="№ 02"
             eyebrow="Tiers"
@@ -227,12 +237,13 @@ export default function SponsorshipsPage() {
               return (
                 <article
                   key={t.tier}
-                  className={`flex flex-col gap-6 p-8 md:p-10 ${
+                  data-tier-card
+                  className={`glass-card flex flex-col gap-6 p-8 md:p-10 ${
                     isPremium
-                      ? 'border-2 border-coral bg-sand-deep/30 shadow-[0_20px_50px_-15px_rgba(10,41,48,0.2)]'
+                      ? 'border-2 border-coral'
                       : isMid
-                        ? 'border border-ocean-deep/25 bg-sand-soft/50'
-                        : 'border border-ocean-deep/15'
+                        ? 'border-ocean-deep/25'
+                        : 'border-ocean-deep/15'
                   }`}
                 >
                   <header className="flex flex-col gap-3">
@@ -316,8 +327,10 @@ export default function SponsorshipsPage() {
           </div>
         </section>
 
+        <BusinessEnquirySection interest="sponsorship" source="sponsorships" />
+
         {/* ——— FAQ-style guardrails ——— */}
-        <section className="mt-28 md:mt-36">
+        <section data-faq className="mt-28 md:mt-36">
           <SectionHead
             number="№ 03"
             eyebrow="Guardrails"
@@ -380,7 +393,7 @@ export default function SponsorshipsPage() {
               <TravelSeal
                 size={88}
                 topText="PARTNER · HILTON AHEAD"
-                bottomText="· APPLICATIONS OPEN 2026 ·"
+                bottomText="· APPLICATIONS OPEN 2027 ·"
                 motif="compass"
                 className="text-ocean-deep mb-6"
               />

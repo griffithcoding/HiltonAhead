@@ -41,7 +41,7 @@ export default function LocalDirectoryPreview() {
           <li key={ind.slug}>
             <Link
               href={`/local/${ind.slug}`}
-              className="group flex h-full flex-col gap-3 rounded-2xl border border-ink/15 bg-cream/40 px-5 py-5 transition-all hover:border-coral hover:bg-cream hover:-translate-y-0.5"
+              className="group flex h-full flex-col gap-3 glass-card px-5 py-5 transition-all hover:border-coral hover:bg-cream hover:-translate-y-0.5"
             >
               <span aria-hidden="true" className="text-3xl">
                 {ind.icon}

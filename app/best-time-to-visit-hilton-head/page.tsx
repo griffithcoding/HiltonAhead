@@ -19,7 +19,7 @@ import { brand } from '@/data/brand';
 const PATH = '/best-time-to-visit-hilton-head';
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Best Time to Visit Hilton Head: Month-by-Month Guide (2026)',
+  title: 'Best Time to Visit Hilton Head: Month-by-Month Guide (2027)',
   description:
     "The best time to visit Hilton Head is mid-October: 73°F water, empty beaches, lodging 30-40% off summer peak. Rank all 12 months by what matters to you.",
   path: PATH,
@@ -104,7 +104,7 @@ const FAQS = [
   {
     question: 'Is Hilton Head crowded in October?',
     answer:
-      "No. Crowds drop noticeably after Labor Day and again after Columbus Day weekend. By mid-October, beach access is easy, you can get same-week dinner reservations at most A-tier restaurants, and the Cross Island Parkway moves freely. The only October crowd spike is Columbus Day weekend (Oct 12, 2026) for families using the long weekend.",
+      "No. Crowds drop noticeably after Labor Day and again after Columbus Day weekend. By mid-October, beach access is easy, you can get same-week dinner reservations at most A-tier restaurants, and the Cross Island Parkway moves freely. The only October crowd spike is Columbus Day weekend (Oct 11, 2027) for families using the long weekend.",
   },
 ];
 

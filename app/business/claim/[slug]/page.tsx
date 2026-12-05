@@ -6,6 +6,7 @@ import { SectionHead, Divider } from '@/components/ui/Ornament';
 import { generatePageMetadata } from '@/app/lib/metadata';
 import { allBusinesses } from '@/data/localBusinesses';
 import ClaimRequestForm from '@/components/business/ClaimRequestForm';
+import GlassPanel from '@/components/glass/GlassPanel';
 
 type Params = { slug: string };
 
@@ -51,7 +52,8 @@ export default async function ClaimBusinessPage({
     <div className="mx-auto max-w-[1280px] px-5">
       <Header />
 
-      <section className="mx-auto mt-16 max-w-[680px] md:mt-20">
+      <section className="glass-wash mx-auto mb-20 mt-16 max-w-[760px] md:mb-28 md:mt-20">
+        <GlassPanel className="p-6 sm:p-10">
         <SectionHead
           number="№ 01"
           eyebrow="Business Portal · Claim"
@@ -87,6 +89,7 @@ export default async function ClaimBusinessPage({
           suggestedEmail={suggestedEmail}
           hasContactOnFile={hasContactOnFile}
         />
+        </GlassPanel>
       </section>
 
       <Footer />

@@ -21,9 +21,6 @@ export const metadata: Metadata = generatePageMetadata({
 });
 
 const SEASONS = [
-  'Spring 2026',
-  'Summer 2026',
-  'Fall 2026',
   'Spring 2027',
   'Summer 2027',
   'Fall 2027',

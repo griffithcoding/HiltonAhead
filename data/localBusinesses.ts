@@ -123,7 +123,7 @@ export const industries: Industry[] = [
     name: 'Restaurants & Dining',
     icon: '🦞',
     tagline: "Hilton Head's best tables, from dockside to fine dining.",
-    seoTitle: 'Best Restaurants in Hilton Head Island, SC (2026)',
+    seoTitle: 'Best Restaurants in Hilton Head Island, SC (2027)',
     metaDescription:
       'The top 10 restaurants on Hilton Head Island — from waterfront seafood houses to French bistros and rooftop bars. Curated by locals who eat here every week.',
     h1: 'Best Restaurants in Hilton Head Island',
@@ -165,7 +165,7 @@ export const industries: Industry[] = [
     name: 'Golf Courses & Clubs',
     icon: '⛳',
     tagline: 'World-class fairways from Pete Dye to Jack Nicklaus.',
-    seoTitle: 'Best Golf Courses on Hilton Head Island, SC (2026)',
+    seoTitle: 'Best Golf Courses on Hilton Head Island, SC (2027)',
     metaDescription:
       'Top golf courses on Hilton Head Island — Harbour Town Golf Links, Palmetto Dunes, and the best public and semi-private courses. Ranked by locals.',
     h1: 'Best Golf Courses on Hilton Head Island',
@@ -207,7 +207,7 @@ export const industries: Industry[] = [
     name: 'Water Activities & Tours',
     icon: '🐬',
     tagline: 'Dolphin tours, kayaking, parasailing, and the best of Calibogue Sound.',
-    seoTitle: 'Best Water Activities & Tours on Hilton Head Island (2026)',
+    seoTitle: 'Best Water Activities & Tours on Hilton Head Island (2027)',
     metaDescription:
       'Top water activity operators on Hilton Head Island: dolphin tours, kayak tours, parasailing, paddleboarding, fishing charters, and sunset cruises.',
     h1: 'Best Water Activities & Tours on Hilton Head Island',
@@ -249,7 +249,7 @@ export const industries: Industry[] = [
     name: 'Weddings & Events',
     icon: '💍',
     tagline: 'Oceanfront ceremonies, Lowcountry receptions, and the best vendors on the island.',
-    seoTitle: 'Best Wedding Venues & Planners on Hilton Head Island (2026)',
+    seoTitle: 'Best Wedding Venues & Planners on Hilton Head Island (2027)',
     metaDescription:
       'Top wedding venues, planners, and photographers on Hilton Head Island — oceanfront resorts, private estates, and boutique planners who know the island.',
     h1: 'Best Wedding Venues & Planners on Hilton Head Island',
@@ -291,7 +291,7 @@ export const industries: Industry[] = [
     name: 'Spas & Wellness',
     icon: '🌿',
     tagline: 'From oceanfront resort spas to beloved local day spas.',
-    seoTitle: 'Best Spas & Wellness Centers on Hilton Head Island (2026)',
+    seoTitle: 'Best Spas & Wellness Centers on Hilton Head Island (2027)',
     metaDescription:
       'Top spas, massage studios, and wellness centers on Hilton Head Island. From the Westin\'s Heavenly Spa to boutique day spas and beach yoga specialists.',
     h1: 'Best Spas & Wellness on Hilton Head Island',
@@ -333,7 +333,7 @@ export const industries: Industry[] = [
     name: 'Vacation Rental Companies',
     icon: '🏡',
     tagline: 'Local management companies with the best villa inventory on the island.',
-    seoTitle: 'Best Vacation Rental Companies on Hilton Head Island (2026)',
+    seoTitle: 'Best Vacation Rental Companies on Hilton Head Island (2027)',
     metaDescription:
       'Top vacation rental companies on Hilton Head Island — who manages the best properties, their specialties, and what to know before booking direct.',
     h1: 'Best Vacation Rental Companies on Hilton Head Island',
@@ -374,7 +374,7 @@ export const industries: Industry[] = [
     name: 'Shopping & Boutiques',
     icon: '🛍️',
     tagline: 'Local boutiques, art galleries, and the island\'s best shopping corridors.',
-    seoTitle: 'Hilton Head Shopping: Best Boutiques & Local Stores (2026)',
+    seoTitle: 'Hilton Head Shopping: Best Boutiques & Local Stores (2027)',
     metaDescription:
       'The best shopping on Hilton Head Island — local boutiques, art galleries, surf shops, and specialty stores across Coligny Plaza, Harbour Town, and Shelter Cove.',
     h1: 'Best Shopping on Hilton Head Island',
@@ -416,7 +416,7 @@ export const industries: Industry[] = [
     name: 'Family & Kids Activities',
     icon: '🎡',
     tagline: 'Mini golf, water parks, nature centers, and genuine kid-rated fun.',
-    seoTitle: 'Best Family Activities for Kids on Hilton Head Island (2026)',
+    seoTitle: 'Best Family Activities for Kids on Hilton Head Island (2027)',
     metaDescription:
       'Top family and kids activities on Hilton Head Island — mini golf, the Coastal Discovery Museum, kayak tours, horseback rides, and the best nature programs.',
     h1: 'Best Family & Kids Activities on Hilton Head Island',
@@ -458,7 +458,7 @@ export const industries: Industry[] = [
     name: 'Pizza',
     icon: '🍕',
     tagline: "Wood-fired Neapolitan to NY-style slices, ranked.",
-    seoTitle: 'Best Pizza on Hilton Head Island & Bluffton (2026)',
+    seoTitle: 'Best Pizza on Hilton Head Island & Bluffton (2027)',
     metaDescription:
       "Pizza on Hilton Head Island and in Bluffton: 13 local spots ranked S to Skip, from wood-fired Neapolitan and NY-style to the only Detroit-square pop-up.",
     h1: 'Best Pizza on Hilton Head Island & Bluffton',
@@ -505,7 +505,7 @@ export const industries: Industry[] = [
     name: 'Transportation',
     icon: '🚐',
     tagline: 'Limos, taxis, bikes, golf carts, ferries — getting around the island.',
-    seoTitle: 'Hilton Head Transportation: Limos, Bikes & Golf Carts (2026)',
+    seoTitle: 'Hilton Head Transportation: Limos, Bikes & Golf Carts (2027)',
     metaDescription:
       'Hilton Head transportation directory — airport limos, local taxis, bike rentals with delivery, golf carts, water taxis to Daufuskie, and free seasonal trolleys.',
     h1: 'Transportation on Hilton Head Island',
@@ -553,7 +553,7 @@ export const industries: Industry[] = [
     name: 'Home Services',
     icon: '🏠',
     tagline: 'Property managers, cleaners, landscapers, and the rest of the trades.',
-    seoTitle: 'Hilton Head Home Services: Property Managers & Trades (2026)',
+    seoTitle: 'Hilton Head Home Services: Property Managers & Trades (2027)',
     metaDescription:
       'Hilton Head Island home services directory: vacation rental property managers, turnover cleaning crews, lawn care, pest control, pool care, and handymen.',
     h1: 'Hilton Head Home & Property Services',
@@ -597,7 +597,7 @@ export const industries: Industry[] = [
     icon: '🎣',
     tagline:
       'Inshore fly, nearshore reef, and Gulf Stream offshore — the captains we send clients to.',
-    seoTitle: 'Best Fishing Charters on Hilton Head Island (2026)',
+    seoTitle: 'Best Fishing Charters on Hilton Head Island (2027)',
     metaDescription:
       "Hilton Head fishing charters ranked by a local: inshore fly fishing for redfish, nearshore reefs for snapper, Gulf Stream offshore for marlin. 14 captains.",
     h1: 'Best Fishing Charters on Hilton Head Island',
@@ -649,7 +649,7 @@ export const industries: Industry[] = [
     name: 'Dolphin Tours & Eco Cruises',
     icon: '🐬',
     tagline: 'Classic watch cruises to private sandbar charters, ranked.',
-    seoTitle: 'Best Dolphin Tours on Hilton Head Island (2026)',
+    seoTitle: 'Best Dolphin Tours on Hilton Head Island (2027)',
     metaDescription:
       'Hilton Head dolphin tours ranked by a local. Classic 90-minute watches, sunset cruises, private sandbar charters, and naturalist-led eco-tours. 13 operators.',
     h1: 'Best Dolphin Tours on Hilton Head Island',
@@ -704,7 +704,7 @@ export const industries: Industry[] = [
     name: 'Photographers',
     icon: '📸',
     tagline: 'Family portraits, weddings, and golden-hour beach sessions.',
-    seoTitle: 'Best Photographers on Hilton Head Island, SC (2026)',
+    seoTitle: 'Best Photographers on Hilton Head Island, SC (2027)',
     metaDescription:
       'Top photographers on Hilton Head Island for family beach portraits, wedding photography, vacation sessions, and real estate imagery. Curated by locals.',
     h1: 'Best Photographers on Hilton Head Island',
@@ -750,7 +750,7 @@ export const industries: Industry[] = [
     name: 'Real Estate Agents',
     icon: '🏡',
     tagline: 'Buying, selling, and investing in Hilton Head Island property.',
-    seoTitle: 'Best Real Estate Agents on Hilton Head Island, SC (2026)',
+    seoTitle: 'Best Real Estate Agents on Hilton Head Island, SC (2027)',
     metaDescription:
       'Top real estate agents on Hilton Head Island for buying, selling, and vacation rental investment, with specialists in Sea Pines and Palmetto Dunes.',
     h1: 'Best Real Estate Agents on Hilton Head Island',
@@ -796,7 +796,7 @@ export const industries: Industry[] = [
     name: 'Lessons & Instructors',
     icon: '🎾',
     tagline: 'Tennis, surfing, golf, paddleboarding, and pickleball instruction.',
-    seoTitle: 'Best Lessons & Instructors on Hilton Head Island, SC (2026)',
+    seoTitle: 'Best Lessons & Instructors on Hilton Head Island, SC (2027)',
     metaDescription:
       'Top surf lessons, tennis clinics, golf instruction, and paddleboard classes on Hilton Head Island. Suitable for all skill levels, kids and adults.',
     h1: 'Best Lessons & Instructors on Hilton Head Island',

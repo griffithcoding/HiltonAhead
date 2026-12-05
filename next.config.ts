@@ -39,6 +39,14 @@ const nextConfig: NextConfig = {
         destination: '/best-time-to-visit-hilton-head',
         permanent: true,
       },
+      // Seasonal post, off-season: the "Last-Call July 2026" piece is past
+      // its date and is out of the posts array (data/posts.ts). Temporary
+      // redirect, not a 301, because the same URL relaunches for July 2027.
+      {
+        source: '/blog/last-call-july-hilton-head-villa-availability',
+        destination: '/vacation-rentals',
+        permanent: false,
+      },
     ];
   },
 };

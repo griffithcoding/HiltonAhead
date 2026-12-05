@@ -12,7 +12,7 @@ import type { Comparison } from '@/data/comparisons';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || brand.url;
 const PUBLISHED_AT = '2026-05-24';
-const UPDATED_AT = '2026-05-24';
+const UPDATED_AT = '2026-12-04';
 
 /**
  * Build Next.js metadata for a comparison page from the Comparison record.

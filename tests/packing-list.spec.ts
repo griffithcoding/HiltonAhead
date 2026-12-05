@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
+import { expectNoSeriousA11yViolations } from './helpers/axe';
 import { tripPlanningEnabled } from '../data/features';
 
 const PATH = '/hilton-head-packing-list';
@@ -101,18 +101,7 @@ test('a11y scan passes (axe-core, WCAG AA, 0 critical/serious)', async ({ page }
     page.getByRole('heading', { name: /Hilton Head.*Packing List/i, level: 1 }),
   ).toBeVisible();
 
-  const results = await new AxeBuilder({ page })
-    .withTags(['wcag2a', 'wcag2aa'])
-    .exclude('[aria-hidden="true"]')
-    .analyze();
-
-  const critical = results.violations.filter(
-    (v) => v.impact === 'critical' || v.impact === 'serious',
-  );
-  expect(
-    critical,
-    `Critical a11y violations: ${JSON.stringify(critical, null, 2)}`,
-  ).toHaveLength(0);
+  await expectNoSeriousA11yViolations(page);
 });
 
 test('schema JSON-LD includes Breadcrumb + ItemList + Speakable', async ({ page }) => {

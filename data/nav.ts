@@ -1,4 +1,5 @@
 import { servicesEnabled } from '@/data/features';
+import { forBusiness } from '@/data/forBusiness';
 
 type NavChild = {
   readonly href: string;
@@ -15,6 +16,8 @@ type Nav = {
   readonly links: ReadonlyArray<NavLink>;
   /** Always-visible entry to the business owner portal (/business). */
   readonly businessPortal: { readonly href: string; readonly label: string };
+  /** "List your business": the header and mobile-menu button into /for-business. */
+  readonly businessCta: { readonly href: string; readonly label: string };
   readonly statusPill: { readonly label: string };
 };
 
@@ -81,6 +84,7 @@ const baseNav: Nav = {
         { href: '/local/weddings', label: 'Wedding Venues' },
         { href: '/local/spas-wellness', label: 'Spas & Wellness' },
         { href: '/local/vacation-rentals', label: 'Vacation Rentals' },
+        { href: '/for-business', label: 'For Businesses' },
         { href: '/local/get-featured', label: 'Feature Your Business' },
         // Same target as businessPortal below. Header shows this item only
         // below xl, where the top-level pill doesn't fit; MobileMenu skips it
@@ -92,7 +96,8 @@ const baseNav: Nav = {
   ],
   // /business redirects to /business/login when the visitor isn't signed in.
   businessPortal: { href: '/business', label: 'Business Login' },
-  statusPill: { label: 'Booking Summer 2026' },
+  businessCta: { href: forBusiness.path, label: forBusiness.cta.list },
+  statusPill: { label: 'Booking Summer 2027' },
 };
 
 // The "Services" category (and its dropdown, which also held Packing List and

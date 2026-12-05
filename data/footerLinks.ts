@@ -80,6 +80,7 @@ const baseFooterLinks = {
         { href: '/itinerary', label: 'Request Itinerary' },
         { href: '/insider-club', label: 'Insider Club' },
         { href: '/partners', label: 'Partners' },
+        { href: '/for-business', label: 'For Businesses' },
         { href: '/sponsorships', label: 'Partner With Us' },
         { href: '/advertise', label: 'Advertise' },
         { href: '/press', label: 'Press' },

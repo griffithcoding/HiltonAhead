@@ -57,6 +57,26 @@ export function trackLead(source: string, leadType: TrackedLeadType): void {
   });
 }
 
+/** Steps a business owner takes before any form: button clicks and the claim search. */
+export type BusinessPathEvent =
+  | 'business_cta_click'
+  | 'claim_search_used'
+  | 'claim_search_match_selected'
+  | 'claim_search_add_business';
+
+/**
+ * Report a step on the business path, with the page it happened on.
+ * Callers pass ids and locations only. What a visitor types into the claim
+ * search is never passed here.
+ */
+export function trackBusinessPath(
+  event: BusinessPathEvent,
+  params: Record<string, string | number> = {},
+): void {
+  if (typeof window === 'undefined') return;
+  track(event, { ...params, page_path: window.location.pathname });
+}
+
 export function trackNewsletterSignup(source: string): void {
   track('sign_up', {
     event_category: 'engagement',

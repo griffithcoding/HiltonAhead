@@ -16,7 +16,17 @@ interface Props {
   tiers: Tier[];
   /** Optional href to the application form for application-only tiers. */
   applyHref?: string;
+  /**
+   * `default`: the solid card used on traveler pricing pages.
+   * `glass`: the light glass card used on the business offer pages.
+   */
+  surface?: 'default' | 'glass';
 }
+
+const SURFACE: Record<NonNullable<Props['surface']>, string> = {
+  default: 'rounded-md border bg-sand-soft',
+  glass: 'glass-card',
+};
 
 const ACCENT_RING: Record<NonNullable<Tier['accent']>, string> = {
   gold: 'border-gold/40',
@@ -39,21 +49,34 @@ const POPULAR_BG: Record<NonNullable<Tier['accent']>, string> = {
   ink: 'bg-ink text-cream',
 };
 
-export default function PricingTiers({ tiers, applyHref = '/itinerary' }: Props) {
+export default function PricingTiers({
+  tiers,
+  applyHref = '/itinerary',
+  surface = 'default',
+}: Props) {
   return (
     <div className="grid grid-cols-1 gap-6 md:gap-8 lg:grid-cols-3">
       {tiers.map((tier) => (
-        <TierCard key={tier.slug} tier={tier} applyHref={applyHref} />
+        <TierCard key={tier.slug} tier={tier} applyHref={applyHref} surface={surface} />
       ))}
     </div>
   );
 }
 
-function TierCard({ tier, applyHref }: { tier: Tier; applyHref: string }) {
+function TierCard({
+  tier,
+  applyHref,
+  surface,
+}: {
+  tier: Tier;
+  applyHref: string;
+  surface: NonNullable<Props['surface']>;
+}) {
   const accent = tier.accent;
   return (
     <article
-      className={`relative flex flex-col rounded-md border bg-sand-soft p-7 md:p-8 ${ACCENT_RING[accent]}`}
+      data-tier-card
+      className={`relative flex flex-col p-7 md:p-8 ${SURFACE[surface]} ${ACCENT_RING[accent]}`}
     >
       {tier.popular && (
         <span

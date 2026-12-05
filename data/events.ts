@@ -102,6 +102,7 @@ export const events: EventEntry[] = [
     description:
       "A month-long celebration of Gullah Geechee culture — language, foodways, music, and history. Events include the Taste of Gullah, Arts, Crafts & Food Expo, and the De Aarts ob We People showcase. Free and ticketed events both. One of the most distinctive cultural calendars in the Lowcountry.",
     recurring: true,
+    nextEditionSlug: 'gullah-celebration-2027',
   },
   {
     slug: 'hilton-head-seafood-festival-2026',
@@ -111,8 +112,9 @@ export const events: EventEntry[] = [
     location: 'Honey Horn',
     category: 'food',
     description:
-      "Three days of Lowcountry seafood, oyster roasts, live music, and craft vendors at the Honey Horn lawn. Friday is the Captain's Dinner; Saturday is the main festival; Sunday is the family-focused brunch. A genuine local gathering, not just a tourist event.",
+      "A week of Lowcountry seafood dinners and tastings built around a Saturday festival. Tickets go through the organizer; confirm the schedule on the official site. A genuine local gathering, not just a tourist event.",
     recurring: true,
+    nextEditionSlug: 'seafood-festival-2027',
   },
   {
     slug: 'wingfest-2026',

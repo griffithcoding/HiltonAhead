@@ -1,9 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import Header from '@/components/sections/Header';
 import Footer from '@/components/sections/Footer';
 import { SectionHead, Divider } from '@/components/ui/Ornament';
 import PricingTiers from '@/components/pricing/PricingTiers';
+import PhotoHero from '@/components/glass/PhotoHero';
+import BusinessCtaLink from '@/components/business/BusinessCtaLink';
+import BusinessEnquirySection from '@/components/business/BusinessEnquirySection';
+import { forBusiness } from '@/data/forBusiness';
+import { photos } from '@/data/photos';
 import {
   generatePageMetadata,
   getBreadcrumbSchema,
@@ -87,31 +91,35 @@ export default function GetFeaturedPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
+      {/* Hero */}
+      <PhotoHero photo={photos.lighthouse} size="compact">
+        <SectionHead
+          as="h1"
+          number="№ 01"
+          eyebrow="Local Directory"
+          plain="Put your business in front of"
+          italic="travelers already planning a Hilton Head trip."
+          tone="cream"
+        />
+        <p className="on-photo-soft mt-6 max-w-[620px] text-[17px] leading-[1.7] md:text-[18px]">
+          {brand.name} is where Hilton Head trip planners go to find the best
+          restaurants, villa companies, charters, and local services. A
+          listing here means your name is in the room when the decisions
+          happen — with real attribution data to prove it.
+        </p>
+        <p className="on-photo-soft mt-4 max-w-[560px] text-[15px] leading-[1.7]">
+          Listed and Featured tiers include a{' '}
+          <strong className="text-sand">14-day free trial</strong>. See the
+          results before you're charged.
+        </p>
+        <div data-hero-actions className="mt-8 flex flex-wrap items-center gap-3">
+          <BusinessCtaLink href={forBusiness.claimHref} location="offer_hero">
+            {forBusiness.cta.claim}
+          </BusinessCtaLink>
+        </div>
+      </PhotoHero>
+
       <div className="mx-auto max-w-[1280px] px-5">
-        <Header />
-
-        {/* Hero */}
-        <section className="mt-16 md:mt-20">
-          <SectionHead
-            as="h1"
-            number="№ 01"
-            eyebrow="Local Directory"
-            plain="Put your business in front of"
-            italic="travelers already planning a Hilton Head trip."
-          />
-          <p className="mt-6 max-w-[620px] text-[17px] leading-[1.7] text-ink-soft md:text-[18px]">
-            {brand.name} is where Hilton Head trip planners go to find the best
-            restaurants, villa companies, charters, and local services. A
-            listing here means your name is in the room when the decisions
-            happen — with real attribution data to prove it.
-          </p>
-          <p className="mt-4 max-w-[560px] text-[15px] leading-[1.7] text-ink-soft">
-            Listed and Featured tiers include a{' '}
-            <strong className="text-ink">14-day free trial</strong>. See the
-            results before you're charged.
-          </p>
-        </section>
-
         <Divider ornament="compass" className="my-16" />
 
         {/* Why */}
@@ -132,7 +140,7 @@ export default function GetFeaturedPage() {
         <Divider ornament="sailboat" className="my-16" />
 
         {/* Pricing */}
-        <section>
+        <section className="glass-wash">
           <SectionHead
             number="№ 02"
             eyebrow="Choose a tier"
@@ -145,13 +153,15 @@ export default function GetFeaturedPage() {
             capped at 8 partners per year.
           </p>
 
-          <PricingTiers tiers={B2B_TIERS} applyHref="/business/apply" />
+          <PricingTiers tiers={B2B_TIERS} applyHref="/business/apply" surface="glass" />
         </section>
+
+        <BusinessEnquirySection interest="directory-listing" source="get-featured" />
 
         <Divider ornament="compass" className="my-16" />
 
         {/* FAQ strip */}
-        <section className="mx-auto max-w-[720px]">
+        <section data-faq className="mx-auto max-w-[720px]">
           <h2 className="eyebrow text-coral">Common questions</h2>
           <dl className="mt-8 divide-y divide-ocean-deep/10">
             {GET_FEATURED_FAQS.map(({ q, a }) => (

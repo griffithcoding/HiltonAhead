@@ -88,13 +88,13 @@ export const COMPARISONS: ReadonlyArray<Comparison> = [
   // ───────────────────────────────────────── Hilton Head vs Kiawah Island
   {
     slug: 'hilton-head-vs-kiawah',
-    metaTitle: 'Hilton Head vs Kiawah: Honest 2026 Comparison',
+    metaTitle: 'Hilton Head vs Kiawah: Honest 2027 Comparison',
     metaDescription:
       'Hilton Head vs Kiawah Island — which to pick for golf, families, couples, dining, and price. A Hilton Head local walks through every dimension.',
     h1Plain: 'Hilton Head',
     h1Italic: 'vs. Kiawah.',
     h1: 'Hilton Head vs. Kiawah',
-    eyebrow: 'Comparison · 2026 · written by a Hilton Head local',
+    eyebrow: 'Comparison · 2027 · written by a Hilton Head local',
     tldr:
       "Pick Kiawah for a quieter, more remote golf-purist trip where one resort owns the island and the beach feels private. Pick Hilton Head for variety — 24 golf courses instead of 7, real downtown areas in Coligny and Harbour Town, hundreds of restaurants, and a wider lodging price range. Couples often choose Kiawah; families and groups usually pick Hilton Head.",
     options: [
@@ -220,13 +220,13 @@ export const COMPARISONS: ReadonlyArray<Comparison> = [
   // ───────────────────────────────────────── Hilton Head vs Charleston
   {
     slug: 'hilton-head-vs-charleston',
-    metaTitle: 'Hilton Head vs Charleston: 2026 Vacation Comparison',
+    metaTitle: 'Hilton Head vs Charleston: 2027 Vacation Comparison',
     metaDescription:
       'Hilton Head vs Charleston — beach vs city, golf vs historic district, family vs couples. A Hilton Head local walks through the trade-offs and how to do both.',
     h1Plain: 'Hilton Head',
     h1Italic: 'vs. Charleston.',
     h1: 'Hilton Head vs. Charleston',
-    eyebrow: 'Comparison · 2026 · written by a Hilton Head local',
+    eyebrow: 'Comparison · 2027 · written by a Hilton Head local',
     tldr:
       "Different products. Hilton Head is a beach-and-golf island; Charleston is a historic American city. Pick Hilton Head when the trip is centered on the water, the bike paths, or a tee sheet. Pick Charleston when it's centered on dinner reservations, walking tours, and antebellum architecture. Two hours apart by car — combining them on one trip is realistic and common.",
     options: [
@@ -344,13 +344,13 @@ export const COMPARISONS: ReadonlyArray<Comparison> = [
   // ───────────────────────────────────────── Hilton Head vs Myrtle Beach
   {
     slug: 'hilton-head-vs-myrtle-beach',
-    metaTitle: 'Hilton Head vs Myrtle Beach: Real Differences in 2026',
+    metaTitle: 'Hilton Head vs Myrtle Beach: Real Differences in 2027',
     metaDescription:
       'Hilton Head vs Myrtle Beach — beach, golf, family fit, price, vibe. Two completely different products at different price points. Here\'s how to pick.',
     h1Plain: 'Hilton Head',
     h1Italic: 'vs. Myrtle Beach.',
     h1: 'Hilton Head vs. Myrtle Beach',
-    eyebrow: 'Comparison · 2026 · written by a Hilton Head local',
+    eyebrow: 'Comparison · 2027 · written by a Hilton Head local',
     tldr:
       "Two completely different beach vacations. Myrtle Beach is louder, cheaper, and built around the strand, boardwalks, mini-golf, and live entertainment. Hilton Head is quieter, more polished, gated-community style, with bike paths and no neon. Myrtle averages roughly 40% cheaper per night. Pick Myrtle if the vacation is boardwalk-energy with kids; pick Hilton Head for a quieter, more design-controlled week.",
     options: [
@@ -463,13 +463,13 @@ export const COMPARISONS: ReadonlyArray<Comparison> = [
   // ───────────────────────────────────────── Sea Pines vs Palmetto Dunes
   {
     slug: 'sea-pines-vs-palmetto-dunes',
-    metaTitle: 'Sea Pines vs Palmetto Dunes: Honest 2026 Comparison',
+    metaTitle: 'Sea Pines vs Palmetto Dunes: Honest 2027 Comparison',
     metaDescription:
       'Sea Pines vs Palmetto Dunes: the two largest gated communities on Hilton Head, compared by a local. Beach access, golf, dining, gate fees, and who each fits.',
     h1Plain: 'Sea Pines',
     h1Italic: 'vs. Palmetto Dunes.',
     h1: 'Sea Pines vs. Palmetto Dunes',
-    eyebrow: 'Comparison · 2026 · written by a Hilton Head local',
+    eyebrow: 'Comparison · 2027 · written by a Hilton Head local',
     tldr:
       "Sea Pines is the original 1956 Charles Fraser plantation — 5,000 acres, Harbour Town Lighthouse, Harbour Town Golf Links, three architects-named courses, the polished side of Hilton Head. Palmetto Dunes is younger, beachier, more casual, with three courses of its own and longer lagoons for kayaking. Sea Pines for the iconic Hilton Head experience; Palmetto Dunes for a more relaxed beach-and-resort feel.",
     options: [
@@ -595,13 +595,13 @@ export const COMPARISONS: ReadonlyArray<Comparison> = [
   // ───────────────────────────────────────── Westin vs Omni Hilton Head
   {
     slug: 'westin-vs-omni-hilton-head',
-    metaTitle: 'Westin vs Omni Hilton Head: 2026 Honest Comparison',
+    metaTitle: 'Westin vs Omni Hilton Head: 2027 Honest Comparison',
     metaDescription:
       'The Westin vs Omni Hilton Head Oceanfront Resort — a local\'s honest comparison of rooms, beach, pools, dining, and which floors actually got renovated.',
     h1Plain: 'The Westin',
     h1Italic: 'vs. the Omni on Hilton Head.',
     h1: 'The Westin vs. the Omni',
-    eyebrow: 'Comparison · 2026 · written by a Hilton Head local',
+    eyebrow: 'Comparison · 2027 · written by a Hilton Head local',
     tldr:
       "The Westin Hilton Head Island Resort & Spa is the quieter pick — north-end Port Royal, three pools, full spa, refined Lowcountry dining. The Omni Hilton Head Oceanfront Resort sits inside Palmetto Dunes with three championship golf courses across the street, Shelter Cove Marina walkable, and a livelier pool scene. Westin for couples and a quieter feel; Omni for golf groups and families who want the lagoon-and-marina action of Palmetto Dunes.",
     options: [
@@ -731,7 +731,7 @@ export const COMPARISONS: ReadonlyArray<Comparison> = [
     h1Plain: 'Hilton Head resorts: Omni, Sonesta,',
     h1Italic: 'or Marriott.',
     h1: 'Omni, Sonesta, or Marriott',
-    eyebrow: 'Comparison · 2026 · 3 resorts · Hilton Head local',
+    eyebrow: 'Comparison · 2027 · 3 resorts · Hilton Head local',
     tldr:
       "Three different mid-island lodging options — Omni Hilton Head Oceanfront Resort (full-service resort inside Palmetto Dunes), Sonesta Resort Hilton Head (centrally located, set back from beach), and Marriott Grande Ocean (timeshare-style 2-bedroom villas inside Palmetto Dunes). Pick the Omni for resort amenities and pool scene, Sonesta for value and central location, and Marriott Grande Ocean for groups or families who want villa space with light resort coverage.",
     options: [

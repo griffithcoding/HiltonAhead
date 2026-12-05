@@ -15,14 +15,14 @@ import { posts } from '@/data/posts';
 export const revalidate = 3600;
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Local Guide: Hilton Head Island Travel Tips for 2026',
+  title: 'Local Guide: Hilton Head Island Travel Tips for 2027',
   description:
     'Local guides to Hilton Head neighborhoods, restaurants, golf, and beaches. Ranked tier lists and honest reviews from someone who actually lives here.',
   path: '/blog',
   keywords: [
     'Hilton Head travel guide',
     'Hilton Head local guide',
-    'best restaurants Hilton Head 2026',
+    'best restaurants Hilton Head 2027',
     'Hilton Head neighborhoods',
     'Sea Pines guide',
     'Palmetto Dunes guide',
@@ -93,7 +93,7 @@ export default function BlogIndexPage() {
                 priority
               />
               <span className="absolute left-4 top-4 bg-cream px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-ink">
-                Featured · 2026
+                Featured · 2027
               </span>
             </figure>
             <div className="flex flex-col justify-center">

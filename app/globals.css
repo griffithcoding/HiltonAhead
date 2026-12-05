@@ -62,6 +62,27 @@
   --lh-body:    1.7;
   --track-wide: 0.22em;
   --track-ui:   0.12em;
+
+  /* ——— Photo glass ———
+     Tinted glass sits on photographs, light glass on the sand page.
+     The three unitless numbers are read by tests/glass.spec.ts, which works
+     out the worst-case text contrast over a pure white photo. Lower any of
+     them only as far as that test allows. */
+  --glass-radius:         20px;
+  --glass-blur:           blur(20px) saturate(150%);
+  --glass-light-bg:       rgba(255, 255, 255, 0.62);
+  --glass-light-bg-solid: rgba(255, 254, 250, 0.96);
+  --glass-light-border:   rgba(255, 255, 255, 0.75);
+  --glass-light-shadow:   0 18px 50px -24px rgba(14, 42, 56, 0.28);
+  --glass-tint-alpha:     0.55;
+  --glass-tint-bg:        color-mix(in srgb, var(--ink) calc(var(--glass-tint-alpha) * 100%), transparent);
+  --glass-tint-bg-solid:  rgba(14, 42, 56, 0.96);
+  --glass-tint-border:    rgba(255, 255, 255, 0.22);
+  --hero-scrim-min:       0.30;
+  --hero-scrim-max:       0.62;
+  --on-photo:             #FFFFFF;
+  --on-photo-soft-alpha:  0.9;
+  --on-photo-soft:        color-mix(in srgb, var(--on-photo) calc(var(--on-photo-soft-alpha) * 100%), transparent);
 }
 
 @theme inline {
@@ -156,6 +177,133 @@ body {
 /* For eyebrows on the dark ink footer. A `text-*` utility cannot do this:
    `.eyebrow` is unlayered, so its colour beats Tailwind's layered utilities. */
 .eyebrow-cream { color: color-mix(in oklab, var(--cream) 60%, transparent); }
+
+/* ——— Photo glass surfaces ———
+   .glass       light glass, blurred: panels on the sand page
+   .glass-tint  ink-tinted glass, blurred: panels on a photograph
+   .glass-card  light surface, no blur: for cards that repeat in a grid
+   These sit in the components layer so a Tailwind utility on the same
+   element (a hover border, a different radius) still wins. */
+@layer components {
+  .glass,
+  .glass-tint,
+  .glass-card {
+    border-radius: var(--glass-radius);
+  }
+  .glass {
+    background: var(--glass-light-bg);
+    border: 1px solid var(--glass-light-border);
+    box-shadow: var(--glass-light-shadow);
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+  }
+  .glass-tint {
+    background: var(--glass-tint-bg);
+    border: 1px solid var(--glass-tint-border);
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+  }
+  .glass-card {
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid var(--glass-light-border);
+    box-shadow: var(--glass-light-shadow);
+  }
+}
+
+/* Text on a photograph or on tinted glass. These rules are unlayered on
+   purpose: `.display`, `.eyebrow` and `.link-underline` set their own colour
+   outside Tailwind's layers, so a `text-*` utility cannot turn them light. */
+.on-photo,
+.glass-tint {
+  color: var(--on-photo);
+}
+:is(.on-photo, .glass-tint) :is(.display, .link-underline) {
+  color: var(--on-photo);
+}
+:is(.on-photo, .glass-tint) .eyebrow,
+.on-photo-soft {
+  color: var(--on-photo-soft);
+}
+/* A solid island inside a photo surface (a dropdown, a drawer) goes back to
+   ink text. */
+:is(.on-photo, .glass-tint) .on-solid {
+  color: var(--ink);
+}
+:is(.on-photo, .glass-tint) .on-solid :is(.display, .link-underline) {
+  color: var(--ink);
+}
+:is(.on-photo, .glass-tint) .on-solid .eyebrow {
+  color: var(--ink-soft);
+}
+
+/* The postcard stamp's perforated mask is cut for the sand page and reads
+   as a dot grid over a photograph. There it becomes a plain outlined label. */
+:is(.on-photo, .glass-tint) .stamp {
+  background: transparent;
+  color: var(--on-photo);
+  border-color: var(--on-photo-soft);
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+/* Keyboard focus stays visible on every glass surface. */
+:is(.glass, .glass-card) :focus-visible {
+  outline: 2px solid var(--ocean-deep);
+  outline-offset: 3px;
+}
+:is(.on-photo, .glass-tint) :focus-visible {
+  outline: 2px solid var(--on-photo);
+  outline-offset: 3px;
+}
+:is(.on-photo, .glass-tint) :is(.on-solid, [role="listbox"]) :focus-visible {
+  outline-color: var(--ocean-deep);
+}
+
+/* Soft colour washes behind light glass, so the blur has something to blur. */
+.glass-wash {
+  position: relative;
+  isolation: isolate;
+}
+.glass-wash::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(700px 420px at 12% 18%, color-mix(in srgb, var(--ocean) 30%, transparent), transparent 70%),
+    radial-gradient(620px 420px at 88% 30%, color-mix(in srgb, var(--coral) 26%, transparent), transparent 70%),
+    radial-gradient(760px 460px at 55% 100%, color-mix(in srgb, var(--gold) 24%, transparent), transparent 70%);
+}
+
+/* Ink gradient over a hero photograph. Its lightest stop is --hero-scrim-min,
+   the figure the contrast test assumes. */
+.photo-hero-scrim {
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--ink) calc(var(--hero-scrim-max) * 100%), transparent) 0%,
+    color-mix(in srgb, var(--ink) calc(var(--hero-scrim-min) * 100%), transparent) 34%,
+    color-mix(in srgb, var(--ink) calc(var(--hero-scrim-min) * 100%), transparent) 62%,
+    color-mix(in srgb, var(--ink) calc(var(--hero-scrim-max) * 100%), transparent) 100%
+  );
+}
+
+/* Without backdrop blur, or when the visitor asks for less transparency,
+   glass becomes a solid surface. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass { background: var(--glass-light-bg-solid); }
+  .glass-tint { background: var(--glass-tint-bg-solid); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass,
+  .glass-tint {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .glass { background: var(--glass-light-bg-solid); }
+  .glass-tint { background: var(--glass-tint-bg-solid); }
+  .glass-card { background: var(--glass-light-bg-solid); }
+}
 
 .section-number {
   font-family: var(--font-display);

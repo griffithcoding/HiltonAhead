@@ -33,7 +33,7 @@ const STATIC_ROUTES: ReadonlyArray<{
   priority: number
   lastModified: string
 }> = [
-  { path: '/', changeFrequency: 'weekly', priority: 1.0, lastModified: '2026-11-17' },
+  { path: '/', changeFrequency: 'weekly', priority: 1.0, lastModified: '2026-12-04' },
   { path: '/services', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-11-15' },
   { path: '/about', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-03' },
   { path: '/faq', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-03' },
@@ -44,23 +44,23 @@ const STATIC_ROUTES: ReadonlyArray<{
   { path: '/hilton-head-by-the-numbers', changeFrequency: 'monthly', priority: 0.95, lastModified: '2026-12-03' },
   { path: '/marriott-bonvoy-stays-hilton-head', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-03' },
   { path: '/hilton-honors-stays-hilton-head', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-03' },
-  { path: '/blog', changeFrequency: 'weekly', priority: 0.8, lastModified: '2026-12-03' },
+  { path: '/blog', changeFrequency: 'weekly', priority: 0.8, lastModified: '2026-12-04' },
   { path: '/stories', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-03' },
-  { path: '/events', changeFrequency: 'weekly', priority: 0.85, lastModified: '2026-12-03' },
-  { path: '/hilton-head-weather', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-06-07' },
+  { path: '/events', changeFrequency: 'weekly', priority: 0.85, lastModified: '2026-12-04' },
+  { path: '/hilton-head-weather', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-04' },
   { path: '/hilton-head-tides', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-03' },
   { path: '/hilton-head-beach-day-planner', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-03' },
-  { path: '/hilton-head-tee-times', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-03' },
+  { path: '/hilton-head-tee-times', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-04' },
   { path: '/hilton-head-golf-courses', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-03' },
-  { path: '/hilton-head-stay-and-play', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-11-17' },
-  { path: '/hilton-head-hurricane-season', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-03' },
-  { path: '/best-time-to-visit-hilton-head', changeFrequency: 'monthly', priority: 0.92, lastModified: '2026-12-03' },
+  { path: '/hilton-head-stay-and-play', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-04' },
+  { path: '/hilton-head-hurricane-season', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-04' },
+  { path: '/best-time-to-visit-hilton-head', changeFrequency: 'monthly', priority: 0.92, lastModified: '2026-12-04' },
   { path: '/partners', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-12-03' },
-  { path: '/sponsorships', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-12-03' },
+  { path: '/sponsorships', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-12-04' },
   { path: '/founder', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-12-03' },
   { path: '/press', changeFrequency: 'monthly', priority: 0.6, lastModified: '2026-12-03' },
-  { path: '/guides/2027-rbc-heritage', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-03' },
-  { path: '/guides/2027-events', changeFrequency: 'weekly', priority: 0.85, lastModified: '2026-12-03' },
+  { path: '/guides/2027-rbc-heritage', changeFrequency: 'monthly', priority: 0.85, lastModified: '2026-12-04' },
+  { path: '/guides/2027-events', changeFrequency: 'weekly', priority: 0.85, lastModified: '2026-12-04' },
   { path: '/hilton-head-packing-list', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-03' },
   { path: '/move-to-hilton-head', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-03' },
   { path: '/sell-or-rent-your-villa', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-11-15' },
@@ -73,7 +73,8 @@ const STATIC_ROUTES: ReadonlyArray<{
   { path: '/vacation-rentals/mid-island', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-03' },
   // Indexable lead and business pages that are linked from the header and
   // footer but were never listed here.
-  { path: '/hilton-head-wedding-inquiry', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-12-03' },
+  { path: '/hilton-head-wedding-inquiry', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-12-04' },
+  { path: '/for-business', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-12-04' },
   { path: '/advertise', changeFrequency: 'monthly', priority: 0.6, lastModified: '2026-12-03' },
   { path: '/local/get-featured', changeFrequency: 'monthly', priority: 0.6, lastModified: '2026-12-03' },
   { path: '/business/apply', changeFrequency: 'monthly', priority: 0.5, lastModified: '2026-12-03' },
@@ -86,10 +87,10 @@ const STATIC_ROUTES: ReadonlyArray<{
  */
 const DATASET_UPDATED = {
   neighborhoods: '2026-12-03',
-  tripTypes: '2026-12-03',
+  tripTypes: '2026-12-04',
   months: MONTHS_UPDATED_AT,
-  local: '2026-12-03',
-  comparisons: '2026-12-03',
+  local: '2026-12-04',
+  comparisons: '2026-12-04',
   itineraryPacks: '2026-05-25',
 } as const
 
