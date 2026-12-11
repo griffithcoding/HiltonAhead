@@ -157,10 +157,33 @@ body {
   color: var(--ink);
 }
 
+/* Accent words inside a heading. Upright: the class name is left over from
+   when these were set in italics. Colour, where a page gives one, is what
+   sets them apart now. */
 .display-italic {
   font-family: var(--font-display);
-  font-style: italic;
+  font-style: normal;
   font-weight: 400;
+}
+
+/* ——— No italics ———
+   The site sets no text in italics (owner's rule, December 2026). The
+   italic cut of Instrument Sans is not loaded (app/layout.tsx), and these
+   rules close every other route to slanted text: elements that are italic
+   by default, Tailwind's `italic` class, and the browser's habit of
+   slanting upright letters when it has no italic file. They sit outside
+   any layer on purpose, so they win over Tailwind's utilities. Emphasis is
+   carried by weight and colour. tests/no-italics.spec.ts holds all of this. */
+html {
+  font-synthesis-style: none;
+}
+em, i, cite, dfn, address, var,
+.italic, [class*=":italic"] {
+  font-style: normal;
+}
+/* In running text <em> still has to read as emphasis. */
+:where(p, li, dd, blockquote, figcaption) em {
+  font-weight: 500;
 }
 
 /* ——— Editorial primitives ——— */
@@ -307,7 +330,7 @@ body {
 
 .section-number {
   font-family: var(--font-display);
-  font-style: italic;
+  font-style: normal;
   color: var(--coral);
   letter-spacing: -0.01em;
   line-height: 1;
@@ -361,7 +384,7 @@ body {
 .polaroid:hover { transform: translateY(-6px) rotate(0deg) scale(1.02); }
 .polaroid .polaroid-caption {
   font-family: var(--font-display);
-  font-style: italic;
+  font-style: normal;
   color: var(--ink-soft);
   text-align: center;
   font-size: 14px;
@@ -712,8 +735,9 @@ body {
 }
 .prose-blog h3:not(.heading-plain) {
   font-family: var(--font-display);
-  font-style: italic;
-  font-weight: 400;
+  font-style: normal;
+  /* Upright, so weight (not a slant) sets it apart from body text. */
+  font-weight: 500;
   font-size: 1.3rem;
   color: var(--ink);
   margin-top: 2rem;
@@ -761,12 +785,12 @@ body {
   position: absolute;
   left: 0; top: 0.1em;
   font-family: var(--font-display);
-  font-style: italic;
+  font-style: normal;
   font-size: 0.9em;
   color: var(--coral);
 }
 .prose-blog strong { color: var(--ink); font-weight: 600; }
-.prose-blog em { font-style: italic; }
+.prose-blog em { font-style: normal; font-weight: 500; }
 .prose-blog a {
   color: var(--ink);
   text-decoration: underline;

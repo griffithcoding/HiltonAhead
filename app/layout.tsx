@@ -10,7 +10,8 @@ const instrumentSans = Instrument_Sans({
   variable: '--font-sans', 
   subsets: ['latin'], 
   display: 'swap', 
-  style: ['normal', 'italic'], 
+  // Upright only: the site sets no text in italics (see app/globals.css).
+  style: ['normal'],
 })
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || brand.url

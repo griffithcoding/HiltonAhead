@@ -76,13 +76,24 @@ function loadBaseline(): Record<string, SeoFields> {
   return JSON.parse(fs.readFileSync(BASELINE, 'utf8'));
 }
 
+/**
+ * A countdown heading ("Heritage 2027 is 128 days away.") changes every day,
+ * so the number of days is left out of the comparison.
+ */
+function withoutCountdown(text: string): string {
+  return text.replace(/\b\d+ days? away\b/g, 'N days away');
+}
+
 /** Every item of `was` appears in `now`, in the same order. */
 function missingFromSequence(was: Heading[], now: Heading[]): Heading[] {
   const missing: Heading[] = [];
   let cursor = 0;
   for (const heading of was) {
     const found = now.findIndex(
-      (h, i) => i >= cursor && h.level === heading.level && h.text === heading.text,
+      (h, i) =>
+        i >= cursor &&
+        h.level === heading.level &&
+        withoutCountdown(h.text) === withoutCountdown(heading.text),
     );
     if (found === -1) missing.push(heading);
     else cursor = found + 1;
