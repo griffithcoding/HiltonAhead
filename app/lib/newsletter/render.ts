@@ -11,6 +11,7 @@
  */
 
 import type { TopicBundle, TopicPost, TopicEvent } from './topic-discovery';
+import { newsletter } from '../../../data/newsletter';
 
 // ——— brand palette (matches app/lib/email.ts) ————————————————————————
 const C = {
@@ -327,8 +328,8 @@ function renderSignoffSection(): string {
     <tr><td style="padding:32px 24px 0 24px;">
       <hr style="border:0;border-top:1px solid ${C.border};margin:0 0 20px 0;" />
       <p style="font-size:14px;line-height:1.7;color:${C.inkSoft};margin:0;">
-        That's the dispatch. Reply to this email if you're considering a trip
-        and want a sample plan — replies come straight to the operator inbox.
+        That's this issue. Reply to this email with a question or a
+        correction. Replies come straight to our inbox.
       </p>
       <p style="font-size:14px;line-height:1.7;color:${C.inkSoft};margin:12px 0 0 0;">
         — Hilton Ahead<br/>
@@ -343,7 +344,7 @@ function renderFooter(): string {
       <hr style="border:0;border-top:1px solid ${C.border};margin:0 0 16px 0;" />
       <div style="font-size:11px;line-height:1.7;color:${C.muted};">
         You're receiving this because you subscribed at hiltonahead.com.
-        One dispatch a week. <a href="{{UNSUBSCRIBE_URL}}" style="color:${C.muted};text-decoration:underline;">Unsubscribe</a> in one click.
+        ${newsletter.cadence} <a href="{{UNSUBSCRIBE_URL}}" style="color:${C.muted};text-decoration:underline;">Unsubscribe</a> in one click.
       </div>
       <div style="font-size:11px;line-height:1.7;color:${C.muted};margin-top:10px;">
         Hilton Ahead Travel Co · Hilton Head Island, SC 29928
@@ -418,7 +419,7 @@ function renderIssueText(b: TopicBundle, sponsor?: NewsletterSponsor): string {
 
   lines.push('---');
   lines.push(
-    'Reply to this email if you’re considering a trip and want a sample plan.',
+    'Reply to this email with a question or a correction. Replies come straight to our inbox.',
   );
   lines.push('— Hilton Ahead · hiltonahead.com');
   lines.push('');

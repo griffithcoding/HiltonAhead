@@ -127,7 +127,7 @@ export default function AboutPage() {
             )}
 
             <p className="mt-8 max-w-[600px] text-[15px] leading-[1.75] text-ink-soft">
-              Curious who&apos;s on the other end of those texts?{' '}
+              Curious who writes all this?{' '}
               <Link
                 href="/founder"
                 className="font-medium text-coral underline decoration-coral/30 underline-offset-4 transition-colors hover:decoration-coral"

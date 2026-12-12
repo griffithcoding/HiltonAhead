@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { brand } from '@/data/brand';
 import { footerLinks } from '@/data/footerLinks';
 import NewsletterSignup from '@/components/NewsletterSignup';
+import TrackedContactLink from '@/components/ui/TrackedContactLink';
 import { CompassRose } from '@/components/ui/Ornament';
 
 /**
@@ -54,12 +55,34 @@ export default function Footer() {
             </div>
           ))}
           <div>
-            <NewsletterSignup
-              variant="compact"
-              source="footer"
-              heading="The Insider Letter"
-              body="One dispatch a month. Villas the booking sites miss, openings, and the tee times that just dropped."
-            />
+            <NewsletterSignup variant="compact" source="footer" />
+            {(brand.contact.email || brand.contact.phone) && (
+              <div className="mt-8">
+                <div className="eyebrow eyebrow-cream">Contact</div>
+                <ul className="mt-3 space-y-2 text-[13px]">
+                  {brand.contact.email ? (
+                    <li>
+                      <TrackedContactLink
+                        method="email"
+                        value={brand.contact.email}
+                        location="footer"
+                        className="text-cream/85 underline decoration-cream/30 underline-offset-4 transition-colors hover:text-sunset"
+                      />
+                    </li>
+                  ) : null}
+                  {brand.contact.phone ? (
+                    <li>
+                      <TrackedContactLink
+                        method="phone"
+                        value={brand.contact.phone}
+                        location="footer"
+                        className="text-cream/85 underline decoration-cream/30 underline-offset-4 transition-colors hover:text-sunset"
+                      />
+                    </li>
+                  ) : null}
+                </ul>
+              </div>
+            )}
           </div>
         </div>
 

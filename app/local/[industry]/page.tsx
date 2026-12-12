@@ -15,6 +15,8 @@ import { createClient } from '@/utils/supabase/server'
 import BusinessCard from '@/components/local/BusinessCard'
 import IndustryNav from '@/components/local/IndustryNav'
 import SponsorSlot from '@/components/sponsorship/SponsorSlot'
+import NewsletterSignup from '@/components/NewsletterSignup'
+import { getActiveSponsor, getSlot } from '@/data/sponsorships'
 import AmazonProductGrid from '@/components/affiliate/AmazonProductGrid'
 import type { AmazonProductCategoryId } from '@/data/amazonProducts'
 
@@ -30,6 +32,10 @@ const INDUSTRY_TO_PRODUCT_CATEGORY: Partial<
   'lessons': 'water-sports',       // surf + paddleboard lessons share gear
   // 'fishing-charters': 'fishing-gear',  // enable once fishing-gear category exists
 }
+
+/** Listings shown before the unsold house ad: two full rows on a wide screen. */
+const LISTINGS_BEFORE_AD = 6
+const LISTING_GRID = 'grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3'
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || brand.url
 
@@ -178,6 +184,23 @@ export default async function IndustryPage({
       }
     })
 
+  const sponsorSlotId = `local-${slug}-pin`
+  const hasSponsor = Boolean(getActiveSponsor(sponsorSlotId))
+
+  const renderCard = (business: (typeof sortedBusinesses)[number]) => (
+    <BusinessCard
+      key={business.id}
+      business={business}
+      tier={
+        tierMap.get(business.id) as
+          | 'listed'
+          | 'featured'
+          | 'signature'
+          | undefined
+      }
+    />
+  )
+
   const breadcrumbs = [
     { name: 'Home', path: '/' },
     { name: 'Local Directory', path: '/local' },
@@ -257,12 +280,16 @@ export default async function IndustryPage({
 
       {/* Main content */}
       <div className="mx-auto max-w-6xl px-5 py-12 md:py-16">
-        {/* Direct sponsor slot — renders the active sponsor or a "your business
-            here" house ad. Returns null if no slot is registered for this
-            industry in data/sponsorships.ts. */}
-        <div className="mb-10">
-          <SponsorSlot id={`local-${slug}-pin`} />
-        </div>
+        {/* A paying sponsor keeps the top of the page. The unsold "your
+            business here" house ad is for owners, not travellers, so it sits
+            below the first listings instead (see further down). SponsorSlot
+            returns null if no slot is registered for this industry in
+            data/sponsorships.ts. */}
+        {hasSponsor && (
+          <div className="mb-10">
+            <SponsorSlot id={sponsorSlotId} />
+          </div>
+        )}
 
         {hasBusinesses ? (
           <>
@@ -276,21 +303,24 @@ export default async function IndustryPage({
               <h2 className="display mb-6 text-2xl font-medium text-ink md:text-3xl">
                 Top {industry.name.toLowerCase()} on Hilton Head Island
               </h2>
-              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                {sortedBusinesses.map((business) => (
-                  <BusinessCard
-                    key={business.id}
-                    business={business}
-                    tier={
-                      tierMap.get(business.id) as
-                        | 'listed'
-                        | 'featured'
-                        | 'signature'
-                        | undefined
-                    }
-                  />
-                ))}
+              <div className={LISTING_GRID}>
+                {sortedBusinesses.slice(0, LISTINGS_BEFORE_AD).map(renderCard)}
               </div>
+              {!hasSponsor && getSlot(sponsorSlotId) && (
+                <div className="my-8">
+                  <SponsorSlot id={sponsorSlotId} />
+                </div>
+              )}
+              {sortedBusinesses.length > LISTINGS_BEFORE_AD && (
+                <div className={LISTING_GRID}>
+                  {sortedBusinesses.slice(LISTINGS_BEFORE_AD).map(renderCard)}
+                </div>
+              )}
+            </div>
+
+            {/* Newsletter: the one thing a traveller can leave us on this page */}
+            <div className="mx-auto mb-16 max-w-3xl">
+              <NewsletterSignup variant="inline" source={`local_${slug}`} />
             </div>
           </>
         ) : (

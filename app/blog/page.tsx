@@ -115,6 +115,11 @@ export default function BlogIndexPage() {
           </Link>
         )}
 
+        {/* Newsletter: after the featured guide, before the full list */}
+        <div className="mt-20">
+          <NewsletterSignup variant="card" source="blog_index" />
+        </div>
+
         <Divider ornament="compass" className="my-20 text-gold" />
 
         {/* ——— All dispatches grid ——— */}
@@ -152,10 +157,6 @@ export default function BlogIndexPage() {
               </div>
             </Link>
           ))}
-        </div>
-
-        <div className="mt-20">
-          <NewsletterSignup variant="card" source="blog_index" />
         </div>
       </div>
 

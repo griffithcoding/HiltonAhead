@@ -266,7 +266,6 @@ export default function HiltonHeadStayAndPlayPage() {
             source="tool-page/stay-and-play"
             variant="inline"
             heading="Golf trip intel"
-            body="One dispatch a month — package deals, the weeks worth booking early, and the courses playing best right now."
           />
         </section>
       </div>

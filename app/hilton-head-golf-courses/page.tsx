@@ -257,7 +257,6 @@ export default function HiltonHeadGolfCoursesPage() {
             source="tool-page/golf-courses"
             variant="inline"
             heading="Golf intel for Hilton Head"
-            body="One dispatch a month — twilight deals, the courses playing best right now, and the weeks worth booking early."
           />
         </section>
       </div>

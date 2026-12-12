@@ -23,7 +23,12 @@ export const insiderProof = {
         { label: 'Years on island', value: '6' },
         { label: 'Neighborhood guides', value: String(neighborhoods.length) },
         { label: 'Local guides & sample itineraries', value: String(posts.length + stories.length) },
-        { label: 'Local businesses listed', value: String(allBusinesses.length) },
+        // Counted once per business: a few are listed under two categories.
+        // Matches the count on /for-business (getDirectoryCounts).
+        {
+          label: 'Local businesses listed',
+          value: String(new Set(allBusinesses.map((b) => b.id)).size),
+        },
       ],
   /**
    * `slug` matches an entry in `data/neighborhoods.ts` — every card on the

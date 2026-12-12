@@ -1,5 +1,6 @@
 'use client';
 
+import { trackDirectoryClick } from '@/app/lib/analytics';
 import {
   trackDirectoryEvent,
   withDirectoryUtm,
@@ -33,7 +34,10 @@ export default function TrackedWebsiteLink({
       rel="noopener noreferrer"
       className={className}
       aria-label={ariaLabel}
-      onClick={() => trackDirectoryEvent(businessId, industrySlug, 'website_click')}
+      onClick={() => {
+        trackDirectoryEvent(businessId, industrySlug, 'website_click');
+        trackDirectoryClick('website', businessId, industrySlug);
+      }}
     >
       {children}
     </a>

@@ -80,15 +80,14 @@ export default function Home() {
 
       <div className="mx-auto max-w-[1280px] px-5">
         <InsiderProof />
+        {/* Newsletter card: high on the page, right after who writes the guide */}
+        <div className="mt-20 md:mt-28">
+          <NewsletterSignup variant="card" source="homepage" />
+        </div>
         <LatestPosts />
         <LocalDirectoryPreview />
         <BusinessBand />
         <Faq />
-      </div>
-
-      {/* Newsletter card — breathing room before the final full-bleed CTA */}
-      <div className="mx-auto max-w-[1280px] px-5 mt-28 md:mt-36">
-        <NewsletterSignup variant="card" source="homepage" />
       </div>
 
       <FinalCta />

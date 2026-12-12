@@ -8,9 +8,14 @@
  * Uses GA4 recommended event names so reports auto-populate without manual
  * key-event configuration:
  *
- *   - generate_lead   (itinerary + business inquiry submissions)
+ *   - generate_lead   (contact, business inquiry, claim and application forms)
  *   - sign_up         (newsletter subscription)
  *   - purchase        (Stripe checkout success)
+ *
+ * Custom events, which need marking as key events by hand in GA:
+ *
+ *   - directory_phone_click / directory_website_click  (taps on a listing)
+ *   - contact_email_click / contact_phone_click        (taps on our own details)
  *
  * Recommended events have built-in semantic meaning in GA4 — they appear in
  * the Lead Generation, Engagement, and Monetization reports respectively.
@@ -44,6 +49,9 @@ function track(eventName: string, params?: Record<string, unknown>): void {
 export type TrackedLeadType =
   | 'itinerary'
   | 'business_inquiry'
+  | 'business_claim'
+  | 'business_application'
+  | 'contact'
   | 'relocation'
   | 'owner'
   | 'wedding';
@@ -75,6 +83,36 @@ export function trackBusinessPath(
 ): void {
   if (typeof window === 'undefined') return;
   track(event, { ...params, page_path: window.location.pathname });
+}
+
+/**
+ * A visitor tapped a listed business's phone number or website link.
+ * The same tap is also stored per business by trackDirectoryEvent; this copy
+ * lets GA show which pages and traffic sources the taps come from.
+ */
+export function trackDirectoryClick(
+  kind: 'phone' | 'website',
+  businessId: string,
+  industrySlug: string,
+): void {
+  if (typeof window === 'undefined') return;
+  track(kind === 'phone' ? 'directory_phone_click' : 'directory_website_click', {
+    business_id: businessId,
+    industry: industrySlug,
+    page_path: window.location.pathname,
+  });
+}
+
+/**
+ * A visitor tapped Hilton Ahead's own email address or phone number.
+ * `location` says where the link sits, e.g. "contact_page" or "footer".
+ */
+export function trackContactClick(method: 'email' | 'phone', location: string): void {
+  if (typeof window === 'undefined') return;
+  track(method === 'email' ? 'contact_email_click' : 'contact_phone_click', {
+    link_location: location,
+    page_path: window.location.pathname,
+  });
 }
 
 export function trackNewsletterSignup(source: string): void {

@@ -231,7 +231,7 @@ const post2026Stays: Post = {
     {
       kind: 'tier',
       label: 'S-Tier',
-      subtitle: 'The properties we fight to book first.',
+      subtitle: 'The properties we would book first.',
       accent: 'gold',
       items: [
         {
@@ -321,7 +321,7 @@ const post2026Stays: Post = {
     {
       kind: 'tier',
       label: 'Skip in 2026',
-      subtitle: "Previously defensible, now not. We'll explain on the phone.",
+      subtitle: 'Previously defensible, now not.',
       accent: 'rose',
       items: [
         {

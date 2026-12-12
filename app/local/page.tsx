@@ -98,7 +98,9 @@ export default function LocalDirectoryPage() {
       {/* Industry grid */}
       <section className="mx-auto max-w-6xl px-5 py-16 md:py-20">
         <div className="mb-10 text-center">
-          <p className="eyebrow mb-2 text-ocean">Eight categories</p>
+          <p className="eyebrow mb-2 text-ocean">
+            {industries.length} categories
+          </p>
           <h2 className="display text-3xl font-medium text-ink md:text-4xl">
             Browse by industry
           </h2>

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import Header from '@/components/sections/Header';
 import Footer from '@/components/sections/Footer';
 import FinalCta from '@/components/sections/FinalCta';
@@ -89,9 +90,12 @@ export default function FaqPage() {
             {faqAll.length} answers, no fluff.{' '}
             {tripPlanningEnabled
               ? 'Pricing, timing, lodging, golf, family travel, comparisons, logistics, and how the service itself works.'
-              : 'Timing, lodging, golf, family travel, comparisons, logistics, and about Hilton Ahead.'}
-            If your question isn&rsquo;t here, the contact form is the fastest
-            way to reach a real person on the island.
+              : 'Timing, lodging, golf, family travel, comparisons, logistics, and about Hilton Ahead.'}{' '}
+            If your question isn&rsquo;t here,{' '}
+            <Link href="/contact" className="link-underline text-ink">
+              the contact form
+            </Link>{' '}
+            is the fastest way to reach a real person on the island.
           </p>
 
           <nav

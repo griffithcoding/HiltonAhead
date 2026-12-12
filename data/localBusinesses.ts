@@ -128,7 +128,7 @@ export const industries: Industry[] = [
       'The top 10 restaurants on Hilton Head Island — from waterfront seafood houses to French bistros and rooftop bars. Curated by locals who eat here every week.',
     h1: 'Best Restaurants in Hilton Head Island',
     description:
-      "Hilton Head has more than 250 restaurants, but only a handful are worth planning your evening around. This is our working list of the ten we actually send clients to — the ones that have earned their reputation over years and still show up consistently. From Lowcountry classics on the docks to Italian fine dining and a rooftop bar with genuine sunset views, these are the tables that define eating well on the island.",
+      "Hilton Head has more than 250 restaurants, but only a handful are worth planning your evening around. This is our working list of the ten we would send a friend to — the ones that have earned their reputation over years and still show up consistently. From Lowcountry classics on the docks to Italian fine dining and a rooftop bar with genuine sunset views, these are the tables that define eating well on the island.",
     keywords: [
       'best restaurants hilton head island',
       'hilton head island dining',
@@ -596,7 +596,7 @@ export const industries: Industry[] = [
     name: 'Fishing Charters',
     icon: '🎣',
     tagline:
-      'Inshore fly, nearshore reef, and Gulf Stream offshore — the captains we send clients to.',
+      'Inshore fly, nearshore reef, and Gulf Stream offshore — the captains we would send a friend to.',
     seoTitle: 'Best Fishing Charters on Hilton Head Island (2027)',
     metaDescription:
       "Hilton Head fishing charters ranked by a local: inshore fly fishing for redfish, nearshore reefs for snapper, Gulf Stream offshore for marlin. 14 captains.",
@@ -967,7 +967,7 @@ const fbBusinesses: Business[] = [
     city: 'Hilton Head Island, SC 29928',
     phone: '(843) 785-9277', // TODO: VERIFY
     // website: '', // TODO: VERIFY if website exists
-    hours: 'Dinner Tue–Sat; closed Sun & Mon (seasonal — confirm)',
+    hours: 'Dinner Tue–Sat; closed Sun & Mon (hours vary by season)', // TODO: VERIFY
     heroImage: {
       src: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80&auto=format&fit=crop',
       alt: "Charlie's L'Etoile Verte French bistro, Hilton Head Island",
@@ -1013,7 +1013,7 @@ const fbBusinesses: Business[] = [
     city: 'Hilton Head Island, SC 29928',
     phone: '(843) 785-9273', // TODO: VERIFY
     website: 'https://www.hhibackyard.com',
-    hours: 'Lunch and dinner (seasonal hours — TODO: VERIFY)', // TODO: VERIFY
+    hours: 'Lunch and dinner (seasonal hours)', // TODO: VERIFY
     heroImage: {
       src: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80&auto=format&fit=crop',
       alt: 'A Lowcountry Backyard Restaurant, Hilton Head Island',
@@ -1061,7 +1061,7 @@ const fbBusinesses: Business[] = [
     city: 'Hilton Head Island, SC 29928',
     phone: '(843) 842-3600',
     website: 'https://www.gustohhi.com',
-    hours: 'Mon–Sat 5pm–10pm; closed Sun (seasonal — confirm)',
+    hours: 'Mon–Sat 5pm–10pm; closed Sun (hours vary by season)', // TODO: VERIFY
     heroImage: {
       src: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80&auto=format&fit=crop',
       alt: 'Gusto Ristorante Italian restaurant, Hilton Head Island',
