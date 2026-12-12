@@ -276,7 +276,6 @@ export default function HiltonHeadHurricaneSeasonPage() {
             source="tool-page/hurricane-season"
             variant="inline"
             heading="Hurricane-season intel"
-            body="One dispatch a month — storm-window guidance, the best refundable booking moves, and when the island is at its quiet, cheap best."
           />
         </section>
       </div>

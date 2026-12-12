@@ -4,6 +4,7 @@ import { consumerProductsEnabled, servicesEnabled, tripPlanningEnabled } from '@
 import Header from '@/components/sections/Header';
 import Footer from '@/components/sections/Footer';
 import NewsletterSignup from '@/components/NewsletterSignup';
+import { newsletter } from '@/data/newsletter';
 import RelatedLinks from '@/components/ui/RelatedLinks';
 import { SectionHead, Divider } from '@/components/ui/Ornament';
 import AffiliateCard from '@/components/affiliate/AffiliateCard';
@@ -139,7 +140,7 @@ export default function Heritage2027KitPage() {
                 variant="card"
                 headingLevel={2}
                 heading="Reserve your copy"
-                body="One email when the 2027 kit drops. We&rsquo;ll also send the monthly Insider Letter (villas the booking sites miss, restaurant openings, hurricane-season intel). Unsubscribe in two clicks."
+                body={`One email when the 2027 kit drops. You also get ${newsletter.name}: ${newsletter.promise}`}
               />
             </div>
 

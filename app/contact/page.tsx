@@ -5,7 +5,10 @@ import Header from '@/components/sections/Header';
 import Footer from '@/components/sections/Footer';
 import CalendlyButton from '@/components/CalendlyButton';
 import { tripPlanningEnabled } from '@/data/features';
+import ContactForm from '@/components/contact/ContactForm';
+import TrackedContactLink from '@/components/ui/TrackedContactLink';
 import { brand } from '@/data/brand';
+import { founder } from '@/data/founder';
 import { photos } from '@/data/photos';
 import { SectionHead } from '@/components/ui/Ornament';
 import RelatedLinks from '@/components/ui/RelatedLinks';
@@ -56,9 +59,15 @@ export default function ContactPage() {
         <div className="mt-14 grid grid-cols-1 gap-14 md:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] md:gap-20">
           <div>
             <p className="dropcap max-w-[560px] text-[17px] leading-[1.7] text-ink-soft md:text-[18px]">
-              Corrections, questions, partnership ideas, or a local business
-              you think belongs in the directory: email works best.
+              A question about the island, a correction, or a local business
+              you think belongs in the directory: write it here and it goes
+              straight to {founder.name}, who lives on Hilton Head and
+              writes the guide.
             </p>
+
+            <div className="mt-10 max-w-[560px]">
+              <ContactForm />
+            </div>
 
             <div className="mt-10 flex flex-wrap items-center gap-5">
               {tripPlanningEnabled && (
@@ -84,12 +93,26 @@ export default function ContactPage() {
               </CalendlyButton>
               )}
               {brand.contact.email ? (
-                <a
-                  href={`mailto:${brand.contact.email}`}
-                  className="link-underline text-[13px] font-medium text-ink"
-                >
-                  {brand.contact.email}
-                </a>
+                <p className="text-[14px] text-ink-soft">
+                  Prefer email?{' '}
+                  <TrackedContactLink
+                    method="email"
+                    value={brand.contact.email}
+                    location="contact_page"
+                    className="link-underline font-medium text-ink"
+                  />
+                </p>
+              ) : null}
+              {brand.contact.phone ? (
+                <p className="text-[14px] text-ink-soft">
+                  Or call{' '}
+                  <TrackedContactLink
+                    method="phone"
+                    value={brand.contact.phone}
+                    location="contact_page"
+                    className="link-underline font-medium text-ink"
+                  />
+                </p>
               ) : null}
             </div>
 
@@ -108,9 +131,8 @@ export default function ContactPage() {
               <div>
                 <div className="eyebrow text-sunset">Response time</div>
                 <p className="mt-4 text-[14px] leading-[1.7] text-ink-soft">
-                  One business day for new requests. Same-day for active
-                  clients. If your trip is within a week, call it out in the
-                  message and we&apos;ll prioritize.
+                  One business day. If your trip is within a week, say so
+                  in the message and it goes to the top of the list.
                 </p>
               </div>
             </div>

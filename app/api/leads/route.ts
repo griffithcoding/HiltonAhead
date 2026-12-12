@@ -3,11 +3,11 @@
  *
  * Body shape:
  *   {
- *     type: 'relocation' | 'owner' | 'wedding',
+ *     type: 'relocation' | 'owner' | 'wedding' | 'contact',
  *     email: string,                   // required
  *     fullName?: string,
  *     phone?: string,
- *     notes?: string,
+ *     notes?: string,                  // required when type is 'contact'
  *     details?: Record<string, unknown> // type-specific fields, sanitized + truncated
  *   }
  *
@@ -19,6 +19,8 @@
  *   - /move-to-hilton-head        → type=relocation
  *   - /sell-or-rent-your-villa    → type=owner
  *   - /hilton-head-wedding-inquiry → type=wedding
+ *   - /contact                    → type=contact (needs migration 028 to be
+ *                                   stored; emailed either way)
  */
 
 import { NextRequest, NextResponse } from 'next/server';
@@ -26,7 +28,7 @@ import { createClient } from '@/utils/supabase/server';
 import { sendLeadNotification, type LeadType } from '@/app/lib/email';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-const VALID_TYPES = new Set<LeadType>(['relocation', 'owner', 'wedding']);
+const VALID_TYPES = new Set<LeadType>(['relocation', 'owner', 'wedding', 'contact']);
 
 function clamp(s: unknown, max: number): string | undefined {
   if (typeof s !== 'string') return undefined;
@@ -80,6 +82,12 @@ export async function POST(req: NextRequest) {
 
   const input = body as Record<string, unknown>;
 
+  // Honeypot: a hidden "website" field no person fills in. Answer as if it
+  // worked so a bot learns nothing, and store and send nothing.
+  if (clamp(input.website, 200)) {
+    return NextResponse.json({ ok: true });
+  }
+
   const type = clamp(input.type, 30) as LeadType | undefined;
   if (!type || !VALID_TYPES.has(type)) {
     return NextResponse.json(
@@ -92,6 +100,14 @@ export async function POST(req: NextRequest) {
   if (!email || !EMAIL_RE.test(email)) {
     return NextResponse.json(
       { ok: false, error: 'A valid email is required.' },
+      { status: 400 },
+    );
+  }
+
+  // The contact form is nothing but its message, so an empty one is refused.
+  if (type === 'contact' && !clamp(input.notes, 4000)) {
+    return NextResponse.json(
+      { ok: false, error: 'Please write a message.' },
       { status: 400 },
     );
   }

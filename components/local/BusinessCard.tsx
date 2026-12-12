@@ -164,19 +164,6 @@ export default function BusinessCard({ business, tier }: Props) {
               {business.address}, {business.city}
             </span>
           </p>
-          {business.phone && (
-            <p className="flex items-center gap-1.5">
-              <span className="shrink-0 text-ocean">📞</span>
-              <TrackedPhoneLink
-                businessId={business.id}
-                industrySlug={business.industrySlug}
-                phone={business.phone}
-                className="transition-colors hover:text-coral"
-              >
-                {business.phone}
-              </TrackedPhoneLink>
-            </p>
-          )}
           {business.hours && (
             <p className="flex items-start gap-1.5">
               <span className="mt-0.5 shrink-0 text-ocean">🕐</span>
@@ -185,14 +172,44 @@ export default function BusinessCard({ business, tier }: Props) {
           )}
         </div>
 
-        {/* CTA */}
-        <div className="flex items-center gap-3">
+        {/* Call and website. Calling is the main action: the number is the
+            button, at a size a thumb can hit. */}
+        <div className="flex flex-wrap items-center gap-2">
+          {business.phone ? (
+            <TrackedPhoneLink
+              businessId={business.id}
+              industrySlug={business.industrySlug}
+              phone={business.phone}
+              ariaLabel={`Call ${business.phone}, ${business.name}`}
+              className="inline-flex min-h-11 items-center gap-2 rounded-full bg-ink px-4 py-2.5 text-sm font-semibold text-sand transition-colors duration-200 hover:bg-ocean"
+            >
+              <svg
+                className="h-4 w-4 shrink-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M3 5a2 2 0 012-2h2.3a1 1 0 01.95.68l1.2 3.6a1 1 0 01-.5 1.2l-1.8.9a11 11 0 005.5 5.5l.9-1.8a1 1 0 011.2-.5l3.6 1.2a1 1 0 01.68.95V19a2 2 0 01-2 2h-1C9.7 21 3 14.3 3 6V5z"
+                />
+              </svg>
+              Call {business.phone}
+            </TrackedPhoneLink>
+          ) : null}
           {business.website ? (
             <TrackedWebsiteLink
               businessId={business.id}
               industrySlug={business.industrySlug}
               url={business.website}
-              className="inline-flex items-center gap-1.5 rounded-full bg-ink px-4 py-2 text-xs font-semibold uppercase tracking-widest text-sand transition-colors duration-200 hover:bg-ocean"
+              className={`inline-flex min-h-11 items-center gap-1.5 rounded-full px-4 py-2.5 text-xs font-semibold uppercase tracking-widest transition-colors duration-200 ${
+                business.phone
+                  ? 'border border-ink/25 text-ink hover:border-ink'
+                  : 'bg-ink text-sand hover:bg-ocean'
+              }`}
             >
               Visit site
               <svg

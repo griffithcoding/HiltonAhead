@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { submitBusinessApplication } from '@/app/business/apply/actions';
+import { trackLead } from '@/app/lib/analytics';
 
 const INDUSTRIES: ReadonlyArray<{ slug: string; label: string }> = [
   { slug: 'restaurants', label: 'Restaurants' },
@@ -43,8 +44,10 @@ export default function BusinessApplyForm({
       message: String(fd.get('message') || '') || undefined,
     });
     setPending(false);
-    if (result.ok) setDone(true);
-    else setError(result.error);
+    if (result.ok) {
+      trackLead('business_apply_form', 'business_application');
+      setDone(true);
+    } else setError(result.error);
   }
 
   if (done) {

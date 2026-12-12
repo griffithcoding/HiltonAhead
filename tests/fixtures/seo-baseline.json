@@ -26,6 +26,10 @@
         "text": "Six pockets. Different island each time."
       },
       {
+        "level": 3,
+        "text": "Hilton Head news, by email."
+      },
+      {
         "level": 2,
         "text": "Ranked, reviewed, written by someone who lives here."
       },
@@ -40,10 +44,6 @@
       {
         "level": 2,
         "text": "Everything you want to know, and a few things you didn't."
-      },
-      {
-        "level": 3,
-        "text": "Intel you won't find on the first page of Google."
       }
     ],
     "jsonLd": [

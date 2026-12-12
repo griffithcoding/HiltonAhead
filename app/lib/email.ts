@@ -14,6 +14,7 @@
  */
 
 import { Resend } from 'resend';
+import { newsletter } from '../../data/newsletter';
 
 function getClient() {
   const key = process.env.RESEND_API_KEY;
@@ -258,9 +259,9 @@ export async function sendBusinessInquiryNotification(req: BusinessInquiryEmail)
   });
 }
 
-// ——— Lead inquiries (relocation / owner / wedding) ———
+// ——— Lead inquiries (relocation / owner / wedding / contact) ———
 
-export type LeadType = 'relocation' | 'owner' | 'wedding';
+export type LeadType = 'relocation' | 'owner' | 'wedding' | 'contact';
 
 export interface LeadNotificationPayload {
   type: LeadType;
@@ -288,6 +289,11 @@ const LEAD_LABELS: Record<LeadType, { eyebrow: string; subjectPrefix: string; co
     eyebrow: 'New wedding inquiry · /hilton-head-wedding-inquiry',
     subjectPrefix: 'New wedding lead',
     color: '#C44A2B',
+  },
+  contact: {
+    eyebrow: 'New message · /contact',
+    subjectPrefix: 'New contact message',
+    color: '#0A2930',
   },
 };
 
@@ -370,10 +376,11 @@ export async function sendLeadNotification(req: LeadNotificationPayload) {
 
 /**
  * Full welcome email. Fires immediately on subscribe via the newsletter API
- * route. Thanks the reader, orients them to Hilton Ahead and the island,
- * and offers three escalating next steps (plan a trip, read the guide,
- * see pricing). Designed to convert warm traffic into either a content
- * engagement or a lead within the first 60 seconds of subscribing.
+ * route. Thanks the reader, repeats what the letter promises
+ * (data/newsletter.ts) and points to three places to start: the guides, the
+ * directory and the events calendar. It describes the site as it is with
+ * trip planning switched off (data/features.ts); if that comes back, add
+ * the trip-planning step here again.
  */
 export async function sendNewsletterWelcome(to: string) {
   const siteUrl = 'https://www.hiltonahead.com';
@@ -391,15 +398,13 @@ export async function sendNewsletterWelcome(to: string) {
       You’re on the list.
     </h1>
     <p style="font-size:16px;line-height:1.7;color:#3D5860;margin:0 0 16px 0;">
-      Thanks for subscribing — we’re glad you’re here. Hilton
-      Ahead is a locally-run trip planning service for Hilton Head Island.
-      255+ trips advised, and every itinerary still written by hand. No
-      call centers, no franchise, no scripts — just an honest local read
-      on the place we actually live.
+      Thanks for subscribing. Hilton Ahead is an independent guide to
+      Hilton Head Island and a directory of its local businesses, written
+      by someone who lives here.
     </p>
     <p style="font-size:16px;line-height:1.7;color:#3D5860;margin:0;">
-      The first dispatch lands in a week or two. Until then, here’s
-      what’s already waiting.
+      ${esc(newsletter.promise)} ${esc(newsletter.cadence)} Until the next
+      issue, here is where to start.
     </p>
 
     <hr style="border:0;border-top:1px solid rgba(10,41,48,0.15);margin:32px 0;" />
@@ -435,19 +440,7 @@ export async function sendNewsletterWelcome(to: string) {
         <tr>
           <td style="padding:0 0 18px 0;">
             <div style="font-family:Georgia,serif;font-size:18px;color:#0A2930;margin-bottom:4px;">
-              1. <a href="${siteUrl}/itinerary" style="color:#0A2930;text-decoration:none;border-bottom:1px solid #C44A2B;">Tell us about your trip.</a>
-            </div>
-            <div style="font-size:14px;line-height:1.65;color:#3D5860;">
-              Three minutes of intake — dates, group size, what you want.
-              We come back inside one business day with a sample plan and
-              pricing. No commitment.
-            </div>
-          </td>
-        </tr>
-        <tr>
-          <td style="padding:0 0 18px 0;">
-            <div style="font-family:Georgia,serif;font-size:18px;color:#0A2930;margin-bottom:4px;">
-              2. <a href="${siteUrl}/blog" style="color:#0A2930;text-decoration:none;border-bottom:1px solid #C44A2B;">Read the local guide.</a>
+              1. <a href="${siteUrl}/blog" style="color:#0A2930;text-decoration:none;border-bottom:1px solid #C44A2B;">Read the local guides.</a>
             </div>
             <div style="font-size:14px;line-height:1.65;color:#3D5860;">
               Tier lists for restaurants, beaches, and stays. Neighborhood
@@ -457,14 +450,24 @@ export async function sendNewsletterWelcome(to: string) {
           </td>
         </tr>
         <tr>
-          <td style="padding:0;">
+          <td style="padding:0 0 18px 0;">
             <div style="font-family:Georgia,serif;font-size:18px;color:#0A2930;margin-bottom:4px;">
-              3. <a href="${siteUrl}/services" style="color:#0A2930;text-decoration:none;border-bottom:1px solid #C44A2B;">See how we work.</a>
+              2. <a href="${siteUrl}/local" style="color:#0A2930;text-decoration:none;border-bottom:1px solid #C44A2B;">Find a local business.</a>
             </div>
             <div style="font-size:14px;line-height:1.65;color:#3D5860;">
-              Three plans — Compass ($295) for a focused consult,
-              Charter ($895) for a full itinerary build, Heritage ($2,500+)
-              for snowbirds and Heritage Week. Pick what fits.
+              Restaurants, charters, golf, rentals and more, each with a
+              phone number and a link to the business itself.
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:0;">
+            <div style="font-family:Georgia,serif;font-size:18px;color:#0A2930;margin-bottom:4px;">
+              3. <a href="${siteUrl}/events" style="color:#0A2930;text-decoration:none;border-bottom:1px solid #C44A2B;">See what is on.</a>
+            </div>
+            <div style="font-size:14px;line-height:1.65;color:#3D5860;">
+              The events calendar, from the RBC Heritage to the smaller
+              festivals worth planning a trip around.
             </div>
           </td>
         </tr>
@@ -472,24 +475,24 @@ export async function sendNewsletterWelcome(to: string) {
     </table>
 
     <div style="margin:32px 0 0;text-align:center;">
-      <a href="${siteUrl}/itinerary" style="display:inline-block;background:#0A2930;color:#F5E8D0;padding:14px 28px;font-size:12px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;text-decoration:none;border-radius:999px;">
-        Plan my trip →
+      <a href="${siteUrl}/blog" style="display:inline-block;background:#0A2930;color:#F5E8D0;padding:14px 28px;font-size:12px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;text-decoration:none;border-radius:999px;">
+        Read the guides →
       </a>
     </div>
 
     <hr style="border:0;border-top:1px solid rgba(10,41,48,0.15);margin:36px 0 20px;" />
 
     <p style="font-size:14px;line-height:1.7;color:#3D5860;margin:0 0 10px 0;">
-      Reply to this email anytime — it goes straight to William, the
-      founder. Questions about the island, a specific villa, a tee time,
-      or the trip you’re considering: hit reply.
+      Reply to this email anytime. It goes straight to William, the
+      founder. A question about the island, or a correction to something
+      on the site: hit reply.
     </p>
     <p style="font-size:14px;line-height:1.7;color:#3D5860;margin:0 0 8px 0;">
       — William Griffith<br/>
       <span style="font-size:12px;color:#6B7280;">Founder, Hilton Ahead Travel Co.</span>
     </p>
     <p style="font-size:11px;color:#9CA3AF;line-height:1.6;margin:24px 0 0;">
-      Hilton Head Island, SC · One dispatch a month ·
+      Hilton Head Island, SC · ${esc(newsletter.cadence)}
       One-click unsubscribe in every issue.
     </p>
   </div>
@@ -499,28 +502,27 @@ export async function sendNewsletterWelcome(to: string) {
   const text = [
     `Welcome to The Insider Letter — Hilton Ahead`,
     ``,
-    `Thanks for subscribing — we're glad you're here.`,
+    `Thanks for subscribing.`,
     ``,
-    `Hilton Ahead is a locally-run trip planning service for Hilton Head`,
-    `Island. 255+ trips advised, and every itinerary still written by`,
-    `hand.`,
+    `Hilton Ahead is an independent guide to Hilton Head Island and a`,
+    `directory of its local businesses, written by someone who lives here.`,
     ``,
-    `The first dispatch lands in a week or two. Until then, here's`,
-    `what's already waiting:`,
+    `${newsletter.promise} ${newsletter.cadence}`,
     ``,
-    `1. Tell us about your trip — three minutes of intake, sample plan`,
-    `   back inside one business day, no commitment.`,
-    `   ${siteUrl}/itinerary`,
+    `Until the next issue, here is where to start:`,
     ``,
-    `2. Read the local guide — tier lists, neighborhood breakdowns,`,
+    `1. Read the local guides: tier lists, neighborhood breakdowns,`,
     `   honest reviews from someone who lives here.`,
     `   ${siteUrl}/blog`,
     ``,
-    `3. See how we work — Compass ($295), Charter ($895), Heritage`,
-    `   ($2,500+). Pick what fits.`,
-    `   ${siteUrl}/services`,
+    `2. Find a local business: restaurants, charters, golf, rentals and`,
+    `   more, each with a phone number and a link to the business itself.`,
+    `   ${siteUrl}/local`,
     ``,
-    `Reply to this email anytime — it goes straight to William, the`,
+    `3. See what is on: the events calendar.`,
+    `   ${siteUrl}/events`,
+    ``,
+    `Reply to this email anytime. It goes straight to William, the`,
     `founder.`,
     ``,
     `— William Griffith`,

@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { startBusinessClaim } from '@/app/business/claim/actions';
+import { trackLead } from '@/app/lib/analytics';
 
 export default function ClaimRequestForm({
   businessSlug,
@@ -30,8 +31,11 @@ export default function ClaimRequestForm({
       emailEnteredByUser: email,
     });
     setPending(false);
-    if (result.ok) setDone({ sentTo: result.sentTo });
-    else setError(result.error);
+    if (result.ok) {
+      // The listing id only. The email the owner typed is never sent to GA.
+      trackLead(`business_claim_form:${businessSlug}`, 'business_claim');
+      setDone({ sentTo: result.sentTo });
+    } else setError(result.error);
   }
 
   if (done) {

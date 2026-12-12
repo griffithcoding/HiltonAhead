@@ -260,7 +260,6 @@ export default function HiltonHeadTeeTimesPage() {
             source="tool-page/tee-times"
             variant="inline"
             heading="Tee times & golf deals"
-            body="One dispatch a month — twilight deals, the weeks worth booking early, and the courses playing best right now."
           />
         </section>
       </div>

@@ -461,8 +461,8 @@ export default function IslandFlyover() {
           <span className="display-italic text-gold">one aerial pass.</span>
         </h2>
         <p className="mt-4 max-w-[480px] text-[13px] leading-[1.65] text-white/90 md:text-[15px]">
-          From Harbour Town to Port Royal Sound, every villa we book and every
-          tee time we hold.
+          From Harbour Town to Port Royal Sound, the whole island in one
+          flight.
         </p>
       </div>
     </section>

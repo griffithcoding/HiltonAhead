@@ -283,7 +283,6 @@ export default function BestTimeToVisitHiltonHeadPage() {
             source="tool-page/best-time"
             variant="inline"
             heading="Know the best weeks first"
-            body="One dispatch a month — the value windows, the weeks to avoid, and the villa deals worth jumping on before they're gone."
           />
         </section>
       </div>

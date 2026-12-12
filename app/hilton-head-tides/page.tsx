@@ -278,7 +278,6 @@ export default function HiltonHeadTidesPage() {
             source="tool-page/tides"
             variant="inline"
             heading="Tide & beach intel"
-            body="One dispatch a month — the best beach windows, the shelling tides, and where locals go when the crowds hit Coligny."
           />
         </section>
       </div>
